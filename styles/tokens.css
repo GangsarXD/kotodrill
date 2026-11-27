@@ -1,0 +1,66 @@
+:root {
+  --bg: #f4efe6;
+  --surface: #faf7f2;
+  --surface-alt: #ece5d8;
+  --surface-hover: #e5dccb;
+  --border: #d6cdbd;
+  --border-strong: #1c1a17;
+
+  --text: #171614;
+  --text-muted: #5c574f;
+  --text-faint: #847d72;
+
+  --accent: #b8332a;
+  --accent-hover: #96261f;
+  --accent-soft: rgba(184, 51, 42, 0.09);
+
+  --indigo: #1f3a5f;
+  --indigo-hover: #162b47;
+  --indigo-soft: rgba(31, 58, 95, 0.09);
+
+  --matcha: #255c45;
+  --matcha-soft: rgba(37, 92, 69, 0.1);
+
+  --amber: #9e6313;
+  --amber-soft: rgba(158, 99, 19, 0.11);
+
+  --radius: 4px;
+  --radius-sm: 2px;
+
+  --font-display: "Newsreader", Georgia, "Times New Roman", serif;
+  --font-ui: "IBM Plex Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-jp: "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+  --font-jp-display: "Shippori Mincho", "Hiragino Mincho ProN", "Yu Mincho", Georgia, serif;
+}
+
+[data-theme="dark"] {
+  --bg: #131210;
+  --surface: #1b1917;
+  --surface-alt: #24211e;
+  --surface-hover: #2d2925;
+  --border: #332f29;
+  --border-strong: #c7bfb2;
+
+  --text: #efece6;
+  --text-muted: #a1998e;
+  --text-faint: #756e64;
+
+  --accent: #e05a4f;
+  --accent-hover: #eb7066;
+  --accent-soft: rgba(224, 90, 79, 0.15);
+
+  --indigo: #7ea8df;
+  --indigo-hover: #96baea;
+  --indigo-soft: rgba(126, 168, 223, 0.14);
+
+  --matcha: #54b889;
+  --matcha-soft: rgba(84, 184, 137, 0.15);
+
+  --amber: #e2a54b;
+  --amber-soft: rgba(226, 165, 75, 0.15);
+}
+
+[data-jp-font="serif"] {
+  --font-jp: "Shippori Mincho", "Hiragino Mincho ProN", "Yu Mincho", Georgia, serif;
+}

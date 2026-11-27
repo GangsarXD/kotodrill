@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#F4EFE6" />
+  <meta name="description" content="KotoDrill — Latihan Kanji (SRS) & Bunpou JLPT N5 & N4 (Bab 1–50)." />
+  <title>KotoDrill — Latihan Kanji &amp; Bunpou</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='6' fill='%23B8332A'/%3E%3Crect x='5' y='5' width='54' height='54' rx='3' fill='none' stroke='%23FAF7F2' stroke-width='2' stroke-opacity='0.6'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-size='34' fill='%23FAF7F2' font-family='serif' font-weight='700'%3E練%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Noto+Sans+JP:wght@400;500;700&family=Shippori+Mincho:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles/tokens.css" />
+  <link rel="stylesheet" href="./styles/base.css" />
+  <link rel="stylesheet" href="./styles/layout.css" />
+  <link rel="stylesheet" href="./styles/components.css" />
+  <link rel="stylesheet" href="./styles/dashboard.css" />
+  <link rel="stylesheet" href="./styles/picker.css" />
+  <link rel="stylesheet" href="./styles/study.css" />
+  <link rel="stylesheet" href="./styles/bunpou.css" />
+  <link rel="stylesheet" href="./styles/explorer.css" />
+  <link rel="stylesheet" href="./styles/settings.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <header class="topbar">
+      <div class="topbar-inner">
+        <button class="brand" data-nav="dashboard" aria-label="Beranda KotoDrill">
+          <span class="brand-hanko" aria-hidden="true">練</span>
+          <span class="brand-text">
+            <span class="brand-title">KotoDrill</span>
+            <span class="brand-sub">漢字・文法ドリル · N5 &amp; N4</span>
+          </span>
+        </button>
+
+        <nav class="desktop-nav" aria-label="Navigasi utama">
+          <button class="nav-btn" data-nav="dashboard">Beranda</button>
+          <button class="nav-btn" data-nav="decks">Kanji</button>
+          <button class="nav-btn" data-nav="bunpou">Bunpou</button>
+          <button class="nav-btn" data-nav="explorer">Kamus Kanji</button>
+          <button class="nav-btn" data-nav="settings">Pengaturan</button>
+        </nav>
+
+        <div class="topbar-actions">
+          <span id="streak-pill" class="streak-tag" title="Streak harian">
+            <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c.6 3.2-2.4 5-2.4 8 0 1.4 1.1 2.5 2.4 2.5 1.8 0 2.9-1.7 2.5-3.8 2 1.3 3.5 3.6 3.5 6.1A6 6 0 0 1 6 15.8C6 11.4 9.1 8 12 3Z"/></svg>
+            <span id="streak-count">0 hari</span>
+          </span>
+          <button id="theme-toggle" class="icon-btn" title="Ganti tema terang / gelap" aria-label="Ganti tema">
+            <span id="theme-icon" aria-hidden="true"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div id="vacation-banner" class="vacation-banner hidden" role="status">
+      <span class="vacation-banner-text">
+        <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 9v6M14 9v6"/></svg>
+        <span><strong>Mode Liburan Aktif</strong> — Jadwal review SRS sedang dijeda agar tidak menumpuk.</span>
+      </span>
+      <button id="resume-vacation-btn" class="btn btn-sm btn-outline">Matikan Jeda</button>
+    </div>
+
+    <main id="main-content" class="main-content" tabindex="-1">
+      <div class="loading-state">
+        <div class="spinner" aria-hidden="true"></div>
+        <p>Memuat daftar kosakata &amp; tata bahasa N5–N4...</p>
+      </div>
+    </main>
+
+    <nav class="mobile-nav" aria-label="Navigasi bawah">
+      <button class="mobile-nav-btn" data-nav="dashboard">
+        <svg class="mobile-nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5.5 9.5V20h13V9.5"/></svg>
+        <span>Beranda</span>
+      </button>
+      <button class="mobile-nav-btn" data-nav="decks">
+        <svg class="mobile-nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v17H6.5A2.5 2.5 0 0 0 4 22V5.5Z"/><path d="M4 18.5A2.5 2.5 0 0 1 6.5 16H20"/></svg>
+        <span>Kanji</span>
+      </button>
+      <button class="mobile-nav-btn" data-nav="bunpou">
+        <svg class="mobile-nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h7"/><path d="m15 17 2 2 4-4"/></svg>
+        <span>Bunpou</span>
+      </button>
+      <button class="mobile-nav-btn" data-nav="explorer">
+        <svg class="mobile-nav-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
+        <span>Kamus</span>
+      </button>
+      <button class="mobile-nav-btn" data-nav="settings">
+        <svg class="mobile-nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.2" fill="currentColor"/><circle cx="15" cy="17" r="2.2" fill="currentColor"/></svg>
+        <span>Atur</span>
+      </button>
+    </nav>
+  </div>
+
+  <div id="modal-backdrop" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="modal-title">Detail Kanji</h3>
+        <button id="modal-close" class="icon-btn" aria-label="Tutup">
+          <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>

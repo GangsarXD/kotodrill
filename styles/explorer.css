@@ -1,0 +1,166 @@
+.explorer-filters {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.55rem;
+  margin-bottom: 0.8rem;
+  padding: 0.9rem;
+}
+
+.search-field {
+  position: relative;
+}
+
+.search-icon {
+  position: absolute;
+  left: 0.7rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-muted);
+  display: inline-flex;
+  pointer-events: none;
+}
+
+.search-input {
+  padding-left: 2.2rem;
+}
+
+.explorer-count {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  margin-bottom: 0.65rem;
+}
+
+.lexicon-list {
+  padding: 0;
+  overflow: hidden;
+}
+
+.vocab-row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  padding: 1rem 1.15rem;
+  border-bottom: 1px solid var(--border);
+  transition: background 0.12s ease;
+}
+
+.vocab-row:last-child {
+  border-bottom: none;
+}
+
+.vocab-row:hover {
+  background: var(--bg);
+}
+
+.vocab-head-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 0.65rem;
+}
+
+.vocab-status-col {
+  flex-shrink: 0;
+}
+
+.vocab-word-line {
+  display: flex;
+  align-items: baseline;
+  gap: 0.65rem;
+  flex-wrap: wrap;
+}
+
+.vocab-kanji {
+  font-size: 1.38rem;
+  font-weight: 700;
+}
+
+.vocab-reading {
+  color: var(--indigo);
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+.vocab-meaning {
+  font-weight: 500;
+  margin: 0.12rem 0 0.4rem;
+}
+
+.vocab-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.vocab-kanji-breakdown {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.45rem;
+  padding-top: 0.65rem;
+  border-top: 1px dashed var(--border);
+}
+
+.kanji-bd-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+}
+
+.kanji-bd-item .kanji-chip {
+  flex-shrink: 0;
+  width: 32px;
+  height: 32px;
+  font-size: 1rem;
+}
+
+.kanji-bd-body {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 0.65rem;
+  min-width: 0;
+  padding-top: 0.15rem;
+}
+
+.kanji-bd-meaning {
+  font-size: 0.86rem;
+  font-weight: 500;
+  color: var(--text);
+}
+
+.kanji-bd-readings {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem 0.6rem;
+}
+
+.reading-tag {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.3rem;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+.reading-tag abbr {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  color: var(--text-faint);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 0 0.3rem;
+  line-height: 1.45;
+  text-decoration: none;
+}
+
+.reading-tag .jp-text {
+  color: var(--indigo);
+  font-weight: 500;
+}

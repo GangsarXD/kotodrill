@@ -1,0 +1,7668 @@
+[
+  {
+    "id": "n4-l26-001",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 26,
+    "section": "kotoba",
+    "kanji": "見ます",
+    "kanji_variants": [
+      "見ます"
+    ],
+    "reading": "みます",
+    "dictionary_form": "見る",
+    "meaning_id": "memeriksa, melihat (dokter/dll.)",
+    "context_hint": null,
+    "word_type": "verb_2",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "見"
+    ]
+  },
+  {
+    "id": "n4-l26-002",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 26,
+    "section": "kotoba",
+    "kanji": "探します",
+    "kanji_variants": [
+      "探します",
+      "捜します"
+    ],
+    "reading": "さがします",
+    "dictionary_form": "探す",
+    "meaning_id": "mencari",
+    "context_hint": null,
+    "word_type": "verb_1",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "探",
+      "捜"
+    ]
+  },
+  {
+    "id": "n4-l26-003",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 26,
+    "section": "kotoba",
+    "kanji": "遅れます",
+    "kanji_variants": [
+      "遅れます"
+    ],
+    "reading": "おくれます",
+    "dictionary_form": "遅れる",
+    "meaning_id": "terlambat [pada waktu]",
+    "context_hint": "[時間に~]",
+    "word_type": "verb_2",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "遅"
+    ]
+  },
+  {
+    "id": "n4-l26-004",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 26,
+    "section": "kotoba",
+    "kanji": "間に合います",
+    "kanji_variants": [
+      "間に合います"
+    ],
+    "reading": "まにあいます",
+    "dictionary_form": "間に合う",
+    "meaning_id": "sempat, tepat waktu",
+    "context_hint": "[時間に~]",
+    "word_type": "verb_1",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "間",
+      "合"
+    ]
+  },
+  {
+    "id": "n4-l26-005",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 26,
+    "section": "kotoba",
+    "kanji": "参加します",
+    "kanji_variants": [
+      "参加します"
+    ],
+    "reading": "さんかします",
+    "dictionary_form": "参加する",
+    "meaning_id": "ikut serta, berpartisipasi",
+    "context_hint": "[パーティーに~]",
+    "word_type": "verb_3",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "参",
+      "加"
+    ]
+  },
+  {
+    "id": "n4-l26-006",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 26,
+    "section": "kotoba",
+    "kanji": "申し込みます",
+    "kanji_variants": [
+      "申し込みます"
+    ],
+    "reading": "もうしこみます",
+    "dictionary_form": "申し込む",
+    "meaning_id": "mendaftar, mengajukan",
+    "context_hint": null,
+    "word_type": "verb_1",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "申",
+      "込"
+    ]
+  },
+  {
+    "id": "n4-l26-007",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 26,
+    "section": "kotoba",
+    "kanji": "都合がいい",
+    "kanji_variants": [
+      "都合がいい"
+    ],
+    "reading": "つごうがいい",
+    "dictionary_form": null,
+    "meaning_id": "waktunya cocok/luang",
+    "context_hint": null,
+    "word_type": "expression",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "都",
+      "合"
+    ]
+  },
+  {
+    "id": "n4-l26-008",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 26,
+    "section": "kotoba",
+    "kanji": "気分がいい",
+    "kanji_variants": [
+      "気分がいい"
+    ],
+    "reading": "きぶんがいい",
+    "dictionary_form": null,
+    "meaning_id": "perasaan/badan terasa enak",
+    "context_hint": null,
+    "word_type": "expression",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "気",
+      "分"
+    ]
+  },
+  {
+    "id": "n4-l26-009",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 26,
+    "section": "kotoba",
+    "kanji": "新聞社",
+    "kanji_variants": [
+      "新聞社"
+    ],
+    "reading": "しんぶんしゃ",
+    "dictionary_form": null,
+    "meaning_id": "perusahaan surat kabar",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "新",
+      "聞",
+      "社"
+    ]
+  },
+  {
+    "id": "n4-l26-010",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 26,
+    "section": "kotoba",
+    "kanji": "柔道",
+    "kanji_variants": [
+      "柔道"
+    ],
+    "reading": "じゅうどう",
+    "dictionary_form": null,
+    "meaning_id": "judo",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "柔",
+      "道"
+    ]
+  },
+  {
+    "id": "n4-l26-011",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 26,
+    "section": "kotoba",
+    "kanji": "運動会",
+    "kanji_variants": [
+      "運動会"
+    ],
+    "reading": "うんどうかい",
+    "dictionary_form": null,
+    "meaning_id": "lomba olahraga",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "運",
+      "動",
+      "会"
+    ]
+  },
+  {
+    "id": "n4-l26-012",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 26,
+    "section": "kotoba",
+    "kanji": "場所",
+    "kanji_variants": [
+      "場所"
+    ],
+    "reading": "ばしょ",
+    "dictionary_form": null,
+    "meaning_id": "tempat",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "場",
+      "所"
+    ]
+  },
+  {
+    "id": "n4-l26-013",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 26,
+    "section": "kotoba",
+    "kanji": "連絡します",
+    "kanji_variants": [
+      "連絡します"
+    ],
+    "reading": "れんらくします",
+    "dictionary_form": "連絡する",
+    "meaning_id": "menghubungi",
+    "context_hint": null,
+    "word_type": "verb_3",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "連",
+      "絡"
+    ]
+  },
+  {
+    "id": "n4-l26-014",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 26,
+    "section": "yomimono",
+    "kanji": "宇宙",
+    "kanji_variants": [
+      "宇宙"
+    ],
+    "reading": "うちゅう",
+    "dictionary_form": null,
+    "meaning_id": "luar angkasa",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "宇",
+      "宙"
+    ]
+  },
+  {
+    "id": "n4-l26-015",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 26,
+    "section": "yomimono",
+    "kanji": "宇宙飛行士",
+    "kanji_variants": [
+      "宇宙飛行士"
+    ],
+    "reading": "うちゅうひこうし",
+    "dictionary_form": null,
+    "meaning_id": "astronaut",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "宇",
+      "宙",
+      "飛",
+      "行",
+      "士"
+    ]
+  },
+  {
+    "id": "n4-l27-001",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 27,
+    "section": "kotoba",
+    "kanji": "飼います",
+    "kanji_variants": [
+      "飼います"
+    ],
+    "reading": "かいます",
+    "dictionary_form": "飼う",
+    "meaning_id": "memelihara [hewan]",
+    "context_hint": null,
+    "word_type": "verb_1",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "飼"
+    ]
+  },
+  {
+    "id": "n4-l27-002",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 27,
+    "section": "kotoba",
+    "kanji": "走ります",
+    "kanji_variants": [
+      "走ります"
+    ],
+    "reading": "はしります",
+    "dictionary_form": "走る",
+    "meaning_id": "berlari [di jalan]",
+    "context_hint": "[道を~]",
+    "word_type": "verb_1",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "走"
+    ]
+  },
+  {
+    "id": "n4-l27-003",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 27,
+    "section": "kotoba",
+    "kanji": "見えます",
+    "kanji_variants": [
+      "見えます"
+    ],
+    "reading": "みえます",
+    "dictionary_form": "見える",
+    "meaning_id": "terlihat [gunung]",
+    "context_hint": "[山が~]",
+    "word_type": "verb_2",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "見"
+    ]
+  },
+  {
+    "id": "n4-l27-004",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 27,
+    "section": "kotoba",
+    "kanji": "聞こえます",
+    "kanji_variants": [
+      "聞こえます"
+    ],
+    "reading": "きこえます",
+    "dictionary_form": "聞こえる",
+    "meaning_id": "terdengar [suara]",
+    "context_hint": "[音が~]",
+    "word_type": "verb_2",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "聞"
+    ]
+  },
+  {
+    "id": "n4-l27-005",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 27,
+    "section": "kotoba",
+    "kanji": "開きます",
+    "kanji_variants": [
+      "開きます"
+    ],
+    "reading": "ひらきます",
+    "dictionary_form": "開く",
+    "meaning_id": "membuka [kelas]",
+    "context_hint": "[教室を~]",
+    "word_type": "verb_1",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "開"
+    ]
+  },
+  {
+    "id": "n4-l27-006",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 27,
+    "section": "kotoba",
+    "kanji": "鳥",
+    "kanji_variants": [
+      "鳥"
+    ],
+    "reading": "とり",
+    "dictionary_form": null,
+    "meaning_id": "burung",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "鳥"
+    ]
+  },
+  {
+    "id": "n4-l27-007",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 27,
+    "section": "kotoba",
+    "kanji": "声",
+    "kanji_variants": [
+      "声"
+    ],
+    "reading": "こえ",
+    "dictionary_form": null,
+    "meaning_id": "suara (makhluk hidup)",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "声"
+    ]
+  },
+  {
+    "id": "n4-l27-008",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 27,
+    "section": "kotoba",
+    "kanji": "波",
+    "kanji_variants": [
+      "波"
+    ],
+    "reading": "なみ",
+    "dictionary_form": null,
+    "meaning_id": "ombak",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "波"
+    ]
+  },
+  {
+    "id": "n4-l27-009",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 27,
+    "section": "kotoba",
+    "kanji": "花火",
+    "kanji_variants": [
+      "花火"
+    ],
+    "reading": "はなび",
+    "dictionary_form": null,
+    "meaning_id": "kembang api",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "花",
+      "火"
+    ]
+  },
+  {
+    "id": "n4-l27-010",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 27,
+    "section": "kotoba",
+    "kanji": "道具",
+    "kanji_variants": [
+      "道具"
+    ],
+    "reading": "どうぐ",
+    "dictionary_form": null,
+    "meaning_id": "alat, perkakas",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "道",
+      "具"
+    ]
+  },
+  {
+    "id": "n4-l27-011",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 27,
+    "section": "kotoba",
+    "kanji": "家具",
+    "kanji_variants": [
+      "家具"
+    ],
+    "reading": "かぐ",
+    "dictionary_form": null,
+    "meaning_id": "perabotan rumah tangga",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "家",
+      "具"
+    ]
+  },
+  {
+    "id": "n4-l27-012",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 27,
+    "section": "yomimono",
+    "kanji": "将来",
+    "kanji_variants": [
+      "将来"
+    ],
+    "reading": "しょうらい",
+    "dictionary_form": null,
+    "meaning_id": "masa depan",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "将",
+      "来"
+    ]
+  },
+  {
+    "id": "n4-l27-013",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 27,
+    "section": "yomimono",
+    "kanji": "不思議",
+    "kanji_variants": [
+      "不思議"
+    ],
+    "reading": "ふしぎ",
+    "dictionary_form": null,
+    "meaning_id": "aneh, ajaib",
+    "context_hint": "[な]",
+    "word_type": "adj_na",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "不",
+      "思",
+      "議"
+    ]
+  },
+  {
+    "id": "n4-l28-001",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 28,
+    "section": "kotoba",
+    "kanji": "売れます",
+    "kanji_variants": [
+      "売れます"
+    ],
+    "reading": "うれます",
+    "dictionary_form": "売れる",
+    "meaning_id": "terjual, laku [roti]",
+    "context_hint": "[パンが~]",
+    "word_type": "verb_2",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "売"
+    ]
+  },
+  {
+    "id": "n4-l28-002",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 28,
+    "section": "kotoba",
+    "kanji": "踊ります",
+    "kanji_variants": [
+      "踊ります"
+    ],
+    "reading": "おどります",
+    "dictionary_form": "踊る",
+    "meaning_id": "menari",
+    "context_hint": null,
+    "word_type": "verb_1",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "踊"
+    ]
+  },
+  {
+    "id": "n4-l28-003",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 28,
+    "section": "kotoba",
+    "kanji": "選びます",
+    "kanji_variants": [
+      "選びます"
+    ],
+    "reading": "えらびます",
+    "dictionary_form": "選ぶ",
+    "meaning_id": "memilih",
+    "context_hint": null,
+    "word_type": "verb_1",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "選"
+    ]
+  },
+  {
+    "id": "n4-l28-004",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 28,
+    "section": "kotoba",
+    "kanji": "通います",
+    "kanji_variants": [
+      "通います"
+    ],
+    "reading": "かよいます",
+    "dictionary_form": "通う",
+    "meaning_id": "pulang-pergi rutin [ke universitas]",
+    "context_hint": "[大学に~]",
+    "word_type": "verb_1",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "通"
+    ]
+  },
+  {
+    "id": "n4-l28-005",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 28,
+    "section": "kotoba",
+    "kanji": "真面目",
+    "kanji_variants": [
+      "真面目"
+    ],
+    "reading": "まじめ",
+    "dictionary_form": null,
+    "meaning_id": "rajin, serius",
+    "context_hint": "[な]",
+    "word_type": "adj_na",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "真",
+      "面",
+      "目"
+    ]
+  },
+  {
+    "id": "n4-l28-006",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 28,
+    "section": "kotoba",
+    "kanji": "熱心",
+    "kanji_variants": [
+      "熱心"
+    ],
+    "reading": "ねっしん",
+    "dictionary_form": null,
+    "meaning_id": "tekun, antusias",
+    "context_hint": "[な]",
+    "word_type": "adj_na",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "熱",
+      "心"
+    ]
+  },
+  {
+    "id": "n4-l28-007",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 28,
+    "section": "kotoba",
+    "kanji": "優しい",
+    "kanji_variants": [
+      "優しい"
+    ],
+    "reading": "やさしい",
+    "dictionary_form": null,
+    "meaning_id": "baik hati, lembut",
+    "context_hint": null,
+    "word_type": "adj_i",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "優"
+    ]
+  },
+  {
+    "id": "n4-l28-008",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 28,
+    "section": "kotoba",
+    "kanji": "偉い",
+    "kanji_variants": [
+      "偉い"
+    ],
+    "reading": "えらい",
+    "dictionary_form": null,
+    "meaning_id": "hebat, terhormat",
+    "context_hint": null,
+    "word_type": "adj_i",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "偉"
+    ]
+  },
+  {
+    "id": "n4-l28-009",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 28,
+    "section": "kotoba",
+    "kanji": "習慣",
+    "kanji_variants": [
+      "習慣"
+    ],
+    "reading": "しゅうかん",
+    "dictionary_form": null,
+    "meaning_id": "kebiasaan, adat",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "習",
+      "慣"
+    ]
+  },
+  {
+    "id": "n4-l28-010",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 28,
+    "section": "kotoba",
+    "kanji": "経験",
+    "kanji_variants": [
+      "経験"
+    ],
+    "reading": "けいけん",
+    "dictionary_form": null,
+    "meaning_id": "pengalaman",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "経",
+      "験"
+    ]
+  },
+  {
+    "id": "n4-l28-011",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 28,
+    "section": "kotoba",
+    "kanji": "力",
+    "kanji_variants": [
+      "力"
+    ],
+    "reading": "ちから",
+    "dictionary_form": null,
+    "meaning_id": "tenaga, kekuatan",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "力"
+    ]
+  },
+  {
+    "id": "n4-l28-012",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 28,
+    "section": "kotoba",
+    "kanji": "人気",
+    "kanji_variants": [
+      "人気"
+    ],
+    "reading": "にんき",
+    "dictionary_form": null,
+    "meaning_id": "popularitas",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "人",
+      "気"
+    ]
+  },
+  {
+    "id": "n4-l28-013",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 28,
+    "section": "kotoba",
+    "kanji": "形",
+    "kanji_variants": [
+      "形"
+    ],
+    "reading": "かたち",
+    "dictionary_form": null,
+    "meaning_id": "bentuk",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "形"
+    ]
+  },
+  {
+    "id": "n4-l28-014",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 28,
+    "section": "kotoba",
+    "kanji": "色",
+    "kanji_variants": [
+      "色"
+    ],
+    "reading": "いろ",
+    "dictionary_form": null,
+    "meaning_id": "warna",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "色"
+    ]
+  },
+  {
+    "id": "n4-l28-015",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 28,
+    "section": "kotoba",
+    "kanji": "味",
+    "kanji_variants": [
+      "味"
+    ],
+    "reading": "あじ",
+    "dictionary_form": null,
+    "meaning_id": "rasa",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "味"
+    ]
+  },
+  {
+    "id": "n4-l28-016",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 28,
+    "section": "kotoba",
+    "kanji": "給料",
+    "kanji_variants": [
+      "給料"
+    ],
+    "reading": "きゅうりょう",
+    "dictionary_form": null,
+    "meaning_id": "gaji",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "給",
+      "料"
+    ]
+  },
+  {
+    "id": "n4-l29-001",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 29,
+    "section": "kotoba",
+    "kanji": "開きます",
+    "kanji_variants": [
+      "開きます"
+    ],
+    "reading": "あきます",
+    "dictionary_form": "開く",
+    "meaning_id": "terbuka [pintu]",
+    "context_hint": "[ドアが~]",
+    "word_type": "verb_1",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "開"
+    ]
+  },
+  {
+    "id": "n4-l29-002",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 29,
+    "section": "kotoba",
+    "kanji": "閉まります",
+    "kanji_variants": [
+      "閉まります"
+    ],
+    "reading": "しまります",
+    "dictionary_form": "閉まる",
+    "meaning_id": "tertutup [pintu]",
+    "context_hint": "[ドアが~]",
+    "word_type": "verb_1",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "閉"
+    ]
+  },
+  {
+    "id": "n4-l29-003",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 29,
+    "section": "kotoba",
+    "kanji": "消えます",
+    "kanji_variants": [
+      "消えます"
+    ],
+    "reading": "きえます",
+    "dictionary_form": "消える",
+    "meaning_id": "padam, mati [lampu]",
+    "context_hint": "[電気が~]",
+    "word_type": "verb_2",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "消"
+    ]
+  },
+  {
+    "id": "n4-l29-004",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 29,
+    "section": "kotoba",
+    "kanji": "込みます",
+    "kanji_variants": [
+      "込みます"
+    ],
+    "reading": "こみます",
+    "dictionary_form": "込む",
+    "meaning_id": "macet, penuh sesak [jalan]",
+    "context_hint": "[道が~]",
+    "word_type": "verb_1",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "込"
+    ]
+  },
+  {
+    "id": "n4-l29-005",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 29,
+    "section": "kotoba",
+    "kanji": "壊れます",
+    "kanji_variants": [
+      "壊れます"
+    ],
+    "reading": "こわれます",
+    "dictionary_form": "壊れる",
+    "meaning_id": "rusak [kursi]",
+    "context_hint": "[いすが~]",
+    "word_type": "verb_2",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "壊"
+    ]
+  },
+  {
+    "id": "n4-l29-006",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 29,
+    "section": "kotoba",
+    "kanji": "割れます",
+    "kanji_variants": [
+      "割れます"
+    ],
+    "reading": "われます",
+    "dictionary_form": "割れる",
+    "meaning_id": "pecah [gelas]",
+    "context_hint": "[コップが~]",
+    "word_type": "verb_2",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "割"
+    ]
+  },
+  {
+    "id": "n4-l29-007",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 29,
+    "section": "kotoba",
+    "kanji": "折れます",
+    "kanji_variants": [
+      "折れます"
+    ],
+    "reading": "おれます",
+    "dictionary_form": "折れる",
+    "meaning_id": "patah [pohon/dahan]",
+    "context_hint": "[木が~]",
+    "word_type": "verb_2",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "折"
+    ]
+  },
+  {
+    "id": "n4-l29-008",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 29,
+    "section": "kotoba",
+    "kanji": "破れます",
+    "kanji_variants": [
+      "破れます"
+    ],
+    "reading": "やぶれます",
+    "dictionary_form": "破れる",
+    "meaning_id": "robek [kertas]",
+    "context_hint": "[紙が~]",
+    "word_type": "verb_2",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "破"
+    ]
+  },
+  {
+    "id": "n4-l29-009",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 29,
+    "section": "kotoba",
+    "kanji": "汚れます",
+    "kanji_variants": [
+      "汚れます"
+    ],
+    "reading": "よごれます",
+    "dictionary_form": "汚れる",
+    "meaning_id": "menjadi kotor [baju]",
+    "context_hint": "[服が~]",
+    "word_type": "verb_2",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "汚"
+    ]
+  },
+  {
+    "id": "n4-l29-010",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 29,
+    "section": "kotoba",
+    "kanji": "間違えます",
+    "kanji_variants": [
+      "間違えます"
+    ],
+    "reading": "まちがえます",
+    "dictionary_form": "間違える",
+    "meaning_id": "salah, keliru",
+    "context_hint": null,
+    "word_type": "verb_2",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "間",
+      "違"
+    ]
+  },
+  {
+    "id": "n4-l29-011",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 29,
+    "section": "kotoba",
+    "kanji": "落とします",
+    "kanji_variants": [
+      "落とします"
+    ],
+    "reading": "おとします",
+    "dictionary_form": "落とす",
+    "meaning_id": "menjatuhkan, kehilangan",
+    "context_hint": null,
+    "word_type": "verb_1",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "落"
+    ]
+  },
+  {
+    "id": "n4-l29-012",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 29,
+    "section": "kotoba",
+    "kanji": "財布",
+    "kanji_variants": [
+      "財布"
+    ],
+    "reading": "さいふ",
+    "dictionary_form": null,
+    "meaning_id": "dompet",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "財",
+      "布"
+    ]
+  },
+  {
+    "id": "n4-l29-013",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 29,
+    "section": "kotoba",
+    "kanji": "忘れ物",
+    "kanji_variants": [
+      "忘れ物"
+    ],
+    "reading": "わすれもの",
+    "dictionary_form": null,
+    "meaning_id": "barang yang tertinggal",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "忘",
+      "物"
+    ]
+  },
+  {
+    "id": "n4-l29-014",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 29,
+    "section": "yomimono",
+    "kanji": "地震",
+    "kanji_variants": [
+      "地震"
+    ],
+    "reading": "じしん",
+    "dictionary_form": null,
+    "meaning_id": "gempa bumi",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "地",
+      "震"
+    ]
+  },
+  {
+    "id": "n4-l30-001",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 30,
+    "section": "kotoba",
+    "kanji": "貼ります",
+    "kanji_variants": [
+      "貼ります"
+    ],
+    "reading": "はります",
+    "dictionary_form": "貼る",
+    "meaning_id": "menempelkan",
+    "context_hint": null,
+    "word_type": "verb_1",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "貼"
+    ]
+  },
+  {
+    "id": "n4-l30-002",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 30,
+    "section": "kotoba",
+    "kanji": "飾ります",
+    "kanji_variants": [
+      "飾ります"
+    ],
+    "reading": "かざります",
+    "dictionary_form": "飾る",
+    "meaning_id": "menghias",
+    "context_hint": null,
+    "word_type": "verb_1",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "飾"
+    ]
+  },
+  {
+    "id": "n4-l30-003",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 30,
+    "section": "kotoba",
+    "kanji": "並べます",
+    "kanji_variants": [
+      "並べます"
+    ],
+    "reading": "ならべます",
+    "dictionary_form": "並べる",
+    "meaning_id": "menata, menyusun",
+    "context_hint": null,
+    "word_type": "verb_2",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "並"
+    ]
+  },
+  {
+    "id": "n4-l30-004",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 30,
+    "section": "kotoba",
+    "kanji": "植えます",
+    "kanji_variants": [
+      "植えます"
+    ],
+    "reading": "うえます",
+    "dictionary_form": "植える",
+    "meaning_id": "menanam",
+    "context_hint": null,
+    "word_type": "verb_2",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "植"
+    ]
+  },
+  {
+    "id": "n4-l30-005",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 30,
+    "section": "kotoba",
+    "kanji": "戻します",
+    "kanji_variants": [
+      "戻します"
+    ],
+    "reading": "もどします",
+    "dictionary_form": "戻す",
+    "meaning_id": "mengembalikan ke tempat semula",
+    "context_hint": null,
+    "word_type": "verb_1",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "戻"
+    ]
+  },
+  {
+    "id": "n4-l30-006",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 30,
+    "section": "kotoba",
+    "kanji": "片づけます",
+    "kanji_variants": [
+      "片づけます"
+    ],
+    "reading": "かたづけます",
+    "dictionary_form": "片づける",
+    "meaning_id": "membereskan, merapikan",
+    "context_hint": null,
+    "word_type": "verb_2",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "片"
+    ]
+  },
+  {
+    "id": "n4-l30-007",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 30,
+    "section": "kotoba",
+    "kanji": "決めます",
+    "kanji_variants": [
+      "決めます"
+    ],
+    "reading": "きめます",
+    "dictionary_form": "決める",
+    "meaning_id": "memutuskan",
+    "context_hint": null,
+    "word_type": "verb_2",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "決"
+    ]
+  },
+  {
+    "id": "n4-l30-008",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 30,
+    "section": "kotoba",
+    "kanji": "予習します",
+    "kanji_variants": [
+      "予習します"
+    ],
+    "reading": "よしゅうします",
+    "dictionary_form": "予習する",
+    "meaning_id": "mempelajari materi sebelumnya",
+    "context_hint": null,
+    "word_type": "verb_3",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "予",
+      "習"
+    ]
+  },
+  {
+    "id": "n4-l30-009",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 30,
+    "section": "kotoba",
+    "kanji": "復習します",
+    "kanji_variants": [
+      "復習します"
+    ],
+    "reading": "ふくしゅうします",
+    "dictionary_form": "復習する",
+    "meaning_id": "mengulang pelajaran",
+    "context_hint": null,
+    "word_type": "verb_3",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "復",
+      "習"
+    ]
+  },
+  {
+    "id": "n4-l30-010",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 30,
+    "section": "kotoba",
+    "kanji": "授業",
+    "kanji_variants": [
+      "授業"
+    ],
+    "reading": "じゅぎょう",
+    "dictionary_form": null,
+    "meaning_id": "pelajaran, kuliah",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "授",
+      "業"
+    ]
+  },
+  {
+    "id": "n4-l30-011",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 30,
+    "section": "kotoba",
+    "kanji": "講義",
+    "kanji_variants": [
+      "講義"
+    ],
+    "reading": "こうぎ",
+    "dictionary_form": null,
+    "meaning_id": "kuliah (ceramah)",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "講",
+      "義"
+    ]
+  },
+  {
+    "id": "n4-l30-012",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 30,
+    "section": "kotoba",
+    "kanji": "予定",
+    "kanji_variants": [
+      "予定"
+    ],
+    "reading": "よてい",
+    "dictionary_form": null,
+    "meaning_id": "rencana, jadwal",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "予",
+      "定"
+    ]
+  },
+  {
+    "id": "n4-l30-013",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 30,
+    "section": "kotoba",
+    "kanji": "非常口",
+    "kanji_variants": [
+      "非常口"
+    ],
+    "reading": "ひじょうぐち",
+    "dictionary_form": null,
+    "meaning_id": "pintu darurat",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "非",
+      "常",
+      "口"
+    ]
+  },
+  {
+    "id": "n4-l30-014",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 30,
+    "section": "yomimono",
+    "kanji": "非常袋",
+    "kanji_variants": [
+      "非常袋"
+    ],
+    "reading": "ひじょうぶくろ",
+    "dictionary_form": null,
+    "meaning_id": "tas darurat bencana",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "非",
+      "常",
+      "袋"
+    ]
+  },
+  {
+    "id": "n4-l31-001",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 31,
+    "section": "kotoba",
+    "kanji": "続けます",
+    "kanji_variants": [
+      "続けます"
+    ],
+    "reading": "つづけます",
+    "dictionary_form": "続ける",
+    "meaning_id": "melanjutkan",
+    "context_hint": null,
+    "word_type": "verb_2",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "続"
+    ]
+  },
+  {
+    "id": "n4-l31-002",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 31,
+    "section": "kotoba",
+    "kanji": "見つけます",
+    "kanji_variants": [
+      "見つけます"
+    ],
+    "reading": "みつけます",
+    "dictionary_form": "見つける",
+    "meaning_id": "menemukan",
+    "context_hint": null,
+    "word_type": "verb_2",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "見"
+    ]
+  },
+  {
+    "id": "n4-l31-003",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 31,
+    "section": "kotoba",
+    "kanji": "取ります",
+    "kanji_variants": [
+      "取ります"
+    ],
+    "reading": "とります",
+    "dictionary_form": "取る",
+    "meaning_id": "mengambil [cuti/libur]",
+    "context_hint": "[休みを~]",
+    "word_type": "verb_1",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "取"
+    ]
+  },
+  {
+    "id": "n4-l31-004",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 31,
+    "section": "kotoba",
+    "kanji": "受けます",
+    "kanji_variants": [
+      "受けます"
+    ],
+    "reading": "うけます",
+    "dictionary_form": "受ける",
+    "meaning_id": "mengikuti [ujian]",
+    "context_hint": "[試験を~]",
+    "word_type": "verb_2",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "受"
+    ]
+  },
+  {
+    "id": "n4-l31-005",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 31,
+    "section": "kotoba",
+    "kanji": "休憩します",
+    "kanji_variants": [
+      "休憩します"
+    ],
+    "reading": "きゅうけいします",
+    "dictionary_form": "休憩する",
+    "meaning_id": "beristirahat sejenak",
+    "context_hint": null,
+    "word_type": "verb_3",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "休",
+      "憩"
+    ]
+  },
+  {
+    "id": "n4-l31-006",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 31,
+    "section": "kotoba",
+    "kanji": "作文",
+    "kanji_variants": [
+      "作文"
+    ],
+    "reading": "さくぶん",
+    "dictionary_form": null,
+    "meaning_id": "karangan",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "作",
+      "文"
+    ]
+  },
+  {
+    "id": "n4-l31-007",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 31,
+    "section": "kotoba",
+    "kanji": "発表",
+    "kanji_variants": [
+      "発表"
+    ],
+    "reading": "はっぴょう",
+    "dictionary_form": null,
+    "meaning_id": "presentasi, pengumuman",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "発",
+      "表"
+    ]
+  },
+  {
+    "id": "n4-l31-008",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 31,
+    "section": "kotoba",
+    "kanji": "展覧会",
+    "kanji_variants": [
+      "展覧会"
+    ],
+    "reading": "てんらんかい",
+    "dictionary_form": null,
+    "meaning_id": "pameran",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "展",
+      "覧",
+      "会"
+    ]
+  },
+  {
+    "id": "n4-l31-009",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 31,
+    "section": "kotoba",
+    "kanji": "結婚式",
+    "kanji_variants": [
+      "結婚式"
+    ],
+    "reading": "けっこんしき",
+    "dictionary_form": null,
+    "meaning_id": "upacara pernikahan",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "結",
+      "婚",
+      "式"
+    ]
+  },
+  {
+    "id": "n4-l31-010",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 31,
+    "section": "kotoba",
+    "kanji": "本社",
+    "kanji_variants": [
+      "本社"
+    ],
+    "reading": "ほんしゃ",
+    "dictionary_form": null,
+    "meaning_id": "kantor pusat",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "本",
+      "社"
+    ]
+  },
+  {
+    "id": "n4-l31-011",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 31,
+    "section": "kotoba",
+    "kanji": "支店",
+    "kanji_variants": [
+      "支店"
+    ],
+    "reading": "してん",
+    "dictionary_form": null,
+    "meaning_id": "kantor cabang",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "支",
+      "店"
+    ]
+  },
+  {
+    "id": "n4-l31-012",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 31,
+    "section": "kotoba",
+    "kanji": "教会",
+    "kanji_variants": [
+      "教会"
+    ],
+    "reading": "きょうかい",
+    "dictionary_form": null,
+    "meaning_id": "gereja",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "教",
+      "会"
+    ]
+  },
+  {
+    "id": "n4-l31-013",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 31,
+    "section": "kotoba",
+    "kanji": "大学院",
+    "kanji_variants": [
+      "大学院"
+    ],
+    "reading": "だいがくいん",
+    "dictionary_form": null,
+    "meaning_id": "pascasarjana",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "大",
+      "学",
+      "院"
+    ]
+  },
+  {
+    "id": "n4-l31-014",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 31,
+    "section": "kotoba",
+    "kanji": "動物園",
+    "kanji_variants": [
+      "動物園"
+    ],
+    "reading": "どうぶつえん",
+    "dictionary_form": null,
+    "meaning_id": "kebun binatang",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "動",
+      "物",
+      "園"
+    ]
+  },
+  {
+    "id": "n4-l31-015",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 31,
+    "section": "kotoba",
+    "kanji": "温泉",
+    "kanji_variants": [
+      "温泉"
+    ],
+    "reading": "おんせん",
+    "dictionary_form": null,
+    "meaning_id": "pemandian air panas",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "温",
+      "泉"
+    ]
+  },
+  {
+    "id": "n4-l32-001",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 32,
+    "section": "kotoba",
+    "kanji": "運動します",
+    "kanji_variants": [
+      "運動します"
+    ],
+    "reading": "うんどうします",
+    "dictionary_form": "運動する",
+    "meaning_id": "berolahraga",
+    "context_hint": null,
+    "word_type": "verb_3",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "運",
+      "動"
+    ]
+  },
+  {
+    "id": "n4-l32-002",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 32,
+    "section": "kotoba",
+    "kanji": "成功します",
+    "kanji_variants": [
+      "成功します"
+    ],
+    "reading": "せいこうします",
+    "dictionary_form": "成功する",
+    "meaning_id": "berhasil, sukses",
+    "context_hint": null,
+    "word_type": "verb_3",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "成",
+      "功"
+    ]
+  },
+  {
+    "id": "n4-l32-003",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 32,
+    "section": "kotoba",
+    "kanji": "失敗します",
+    "kanji_variants": [
+      "失敗します"
+    ],
+    "reading": "しっぱいします",
+    "dictionary_form": "失敗する",
+    "meaning_id": "gagal [ujian]",
+    "context_hint": "[試験に~]",
+    "word_type": "verb_3",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "失",
+      "敗"
+    ]
+  },
+  {
+    "id": "n4-l32-004",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 32,
+    "section": "kotoba",
+    "kanji": "合格します",
+    "kanji_variants": [
+      "合格します"
+    ],
+    "reading": "ごうかくします",
+    "dictionary_form": "合格する",
+    "meaning_id": "lulus [ujian]",
+    "context_hint": "[試験に~]",
+    "word_type": "verb_3",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "合",
+      "格"
+    ]
+  },
+  {
+    "id": "n4-l32-005",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 32,
+    "section": "kotoba",
+    "kanji": "止みます",
+    "kanji_variants": [
+      "止みます"
+    ],
+    "reading": "やみます",
+    "dictionary_form": "止む",
+    "meaning_id": "berhenti, reda [hujan]",
+    "context_hint": "[雨が~]",
+    "word_type": "verb_1",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "止"
+    ]
+  },
+  {
+    "id": "n4-l32-006",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 32,
+    "section": "kotoba",
+    "kanji": "晴れます",
+    "kanji_variants": [
+      "晴れます"
+    ],
+    "reading": "はれます",
+    "dictionary_form": "晴れる",
+    "meaning_id": "menjadi cerah",
+    "context_hint": null,
+    "word_type": "verb_2",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "晴"
+    ]
+  },
+  {
+    "id": "n4-l32-007",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 32,
+    "section": "kotoba",
+    "kanji": "曇ります",
+    "kanji_variants": [
+      "曇ります"
+    ],
+    "reading": "くもります",
+    "dictionary_form": "曇る",
+    "meaning_id": "menjadi mendung",
+    "context_hint": null,
+    "word_type": "verb_1",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "曇"
+    ]
+  },
+  {
+    "id": "n4-l32-008",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 32,
+    "section": "kotoba",
+    "kanji": "続きます",
+    "kanji_variants": [
+      "続きます"
+    ],
+    "reading": "つづきます",
+    "dictionary_form": "続く",
+    "meaning_id": "berlanjut [demam]",
+    "context_hint": "[熱が~]",
+    "word_type": "verb_1",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "続"
+    ]
+  },
+  {
+    "id": "n4-l32-009",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 32,
+    "section": "kotoba",
+    "kanji": "冷やします",
+    "kanji_variants": [
+      "冷やします"
+    ],
+    "reading": "ひやします",
+    "dictionary_form": "冷やす",
+    "meaning_id": "mendinginkan",
+    "context_hint": null,
+    "word_type": "verb_1",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "冷"
+    ]
+  },
+  {
+    "id": "n4-l32-010",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 32,
+    "section": "kotoba",
+    "kanji": "十分",
+    "kanji_variants": [
+      "十分"
+    ],
+    "reading": "じゅうぶん",
+    "dictionary_form": null,
+    "meaning_id": "cukup",
+    "context_hint": "[な]",
+    "word_type": "adj_na",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "十",
+      "分"
+    ]
+  },
+  {
+    "id": "n4-l32-011",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 32,
+    "section": "kotoba",
+    "kanji": "天気予報",
+    "kanji_variants": [
+      "天気予報"
+    ],
+    "reading": "てんきよほう",
+    "dictionary_form": null,
+    "meaning_id": "prakiraan cuaca",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "天",
+      "気",
+      "予",
+      "報"
+    ]
+  },
+  {
+    "id": "n4-l32-012",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 32,
+    "section": "kotoba",
+    "kanji": "太陽",
+    "kanji_variants": [
+      "太陽"
+    ],
+    "reading": "たいよう",
+    "dictionary_form": null,
+    "meaning_id": "matahari",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "太",
+      "陽"
+    ]
+  },
+  {
+    "id": "n4-l32-013",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 32,
+    "section": "kotoba",
+    "kanji": "星",
+    "kanji_variants": [
+      "星"
+    ],
+    "reading": "ほし",
+    "dictionary_form": null,
+    "meaning_id": "bintang",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "星"
+    ]
+  },
+  {
+    "id": "n4-l32-014",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 32,
+    "section": "kotoba",
+    "kanji": "風",
+    "kanji_variants": [
+      "風"
+    ],
+    "reading": "かぜ",
+    "dictionary_form": null,
+    "meaning_id": "angin",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "風"
+    ]
+  },
+  {
+    "id": "n4-l32-015",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 32,
+    "section": "kotoba",
+    "kanji": "水道",
+    "kanji_variants": [
+      "水道"
+    ],
+    "reading": "すいどう",
+    "dictionary_form": null,
+    "meaning_id": "saluran air ledeng",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "水",
+      "道"
+    ]
+  },
+  {
+    "id": "n4-l33-001",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 33,
+    "section": "kotoba",
+    "kanji": "逃げます",
+    "kanji_variants": [
+      "逃げます"
+    ],
+    "reading": "にげます",
+    "dictionary_form": "逃げる",
+    "meaning_id": "melarikan diri",
+    "context_hint": null,
+    "word_type": "verb_2",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "逃"
+    ]
+  },
+  {
+    "id": "n4-l33-002",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 33,
+    "section": "kotoba",
+    "kanji": "騒ぎます",
+    "kanji_variants": [
+      "騒ぎます"
+    ],
+    "reading": "さわぎます",
+    "dictionary_form": "騒ぐ",
+    "meaning_id": "membuat gaduh, ribut",
+    "context_hint": null,
+    "word_type": "verb_1",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "騒"
+    ]
+  },
+  {
+    "id": "n4-l33-003",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 33,
+    "section": "kotoba",
+    "kanji": "投げます",
+    "kanji_variants": [
+      "投げます"
+    ],
+    "reading": "なげます",
+    "dictionary_form": "投げる",
+    "meaning_id": "melempar",
+    "context_hint": null,
+    "word_type": "verb_2",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "投"
+    ]
+  },
+  {
+    "id": "n4-l33-004",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 33,
+    "section": "kotoba",
+    "kanji": "守ります",
+    "kanji_variants": [
+      "守ります"
+    ],
+    "reading": "まもります",
+    "dictionary_form": "守る",
+    "meaning_id": "mematuhi [aturan], melindungi",
+    "context_hint": null,
+    "word_type": "verb_1",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "守"
+    ]
+  },
+  {
+    "id": "n4-l33-005",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 33,
+    "section": "kotoba",
+    "kanji": "伝えます",
+    "kanji_variants": [
+      "伝えます"
+    ],
+    "reading": "つたえます",
+    "dictionary_form": "伝える",
+    "meaning_id": "menyampaikan",
+    "context_hint": null,
+    "word_type": "verb_2",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "伝"
+    ]
+  },
+  {
+    "id": "n4-l33-006",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 33,
+    "section": "kotoba",
+    "kanji": "注意します",
+    "kanji_variants": [
+      "注意します"
+    ],
+    "reading": "ちゅういします",
+    "dictionary_form": "注意する",
+    "meaning_id": "berhati-hati, memperhatikan [mobil]",
+    "context_hint": "[車に~]",
+    "word_type": "verb_3",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "注",
+      "意"
+    ]
+  },
+  {
+    "id": "n4-l33-007",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 33,
+    "section": "kotoba",
+    "kanji": "席",
+    "kanji_variants": [
+      "席"
+    ],
+    "reading": "せき",
+    "dictionary_form": null,
+    "meaning_id": "tempat duduk",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "席"
+    ]
+  },
+  {
+    "id": "n4-l33-008",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 33,
+    "section": "kotoba",
+    "kanji": "使用禁止",
+    "kanji_variants": [
+      "使用禁止"
+    ],
+    "reading": "しようきんし",
+    "dictionary_form": null,
+    "meaning_id": "dilarang menggunakan",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "使",
+      "用",
+      "禁",
+      "止"
+    ]
+  },
+  {
+    "id": "n4-l33-009",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 33,
+    "section": "kotoba",
+    "kanji": "立入禁止",
+    "kanji_variants": [
+      "立入禁止"
+    ],
+    "reading": "たちいりきんし",
+    "dictionary_form": null,
+    "meaning_id": "dilarang masuk",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "立",
+      "入",
+      "禁",
+      "止"
+    ]
+  },
+  {
+    "id": "n4-l33-010",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 33,
+    "section": "kotoba",
+    "kanji": "入口",
+    "kanji_variants": [
+      "入口"
+    ],
+    "reading": "いりぐち",
+    "dictionary_form": null,
+    "meaning_id": "pintu masuk",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "入",
+      "口"
+    ]
+  },
+  {
+    "id": "n4-l33-011",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 33,
+    "section": "kotoba",
+    "kanji": "出口",
+    "kanji_variants": [
+      "出口"
+    ],
+    "reading": "でぐち",
+    "dictionary_form": null,
+    "meaning_id": "pintu keluar",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "出",
+      "口"
+    ]
+  },
+  {
+    "id": "n4-l33-012",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 33,
+    "section": "kotoba",
+    "kanji": "無料",
+    "kanji_variants": [
+      "無料"
+    ],
+    "reading": "むりょう",
+    "dictionary_form": null,
+    "meaning_id": "gratis",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "無",
+      "料"
+    ]
+  },
+  {
+    "id": "n4-l33-013",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 33,
+    "section": "kotoba",
+    "kanji": "割引",
+    "kanji_variants": [
+      "割引"
+    ],
+    "reading": "わりびき",
+    "dictionary_form": null,
+    "meaning_id": "diskon, potongan harga",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "割",
+      "引"
+    ]
+  },
+  {
+    "id": "n4-l33-014",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 33,
+    "section": "kotoba",
+    "kanji": "営業中",
+    "kanji_variants": [
+      "営業中"
+    ],
+    "reading": "えいぎょうちゅう",
+    "dictionary_form": null,
+    "meaning_id": "sedang buka",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "営",
+      "業",
+      "中"
+    ]
+  },
+  {
+    "id": "n4-l33-015",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 33,
+    "section": "kotoba",
+    "kanji": "警察",
+    "kanji_variants": [
+      "警察"
+    ],
+    "reading": "けいさつ",
+    "dictionary_form": null,
+    "meaning_id": "polisi, kantor polisi",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "警",
+      "察"
+    ]
+  },
+  {
+    "id": "n4-l33-016",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 33,
+    "section": "kotoba",
+    "kanji": "罰金",
+    "kanji_variants": [
+      "罰金"
+    ],
+    "reading": "ばっきん",
+    "dictionary_form": null,
+    "meaning_id": "denda",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "罰",
+      "金"
+    ]
+  },
+  {
+    "id": "n4-l34-001",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 34,
+    "section": "kotoba",
+    "kanji": "磨きます",
+    "kanji_variants": [
+      "磨きます"
+    ],
+    "reading": "みがきます",
+    "dictionary_form": "磨く",
+    "meaning_id": "menggosok [gigi]",
+    "context_hint": "[歯を~]",
+    "word_type": "verb_1",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "磨"
+    ]
+  },
+  {
+    "id": "n4-l34-002",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 34,
+    "section": "kotoba",
+    "kanji": "組み立てます",
+    "kanji_variants": [
+      "組み立てます"
+    ],
+    "reading": "くみたてます",
+    "dictionary_form": "組み立てる",
+    "meaning_id": "merakit",
+    "context_hint": null,
+    "word_type": "verb_2",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "組",
+      "立"
+    ]
+  },
+  {
+    "id": "n4-l34-003",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 34,
+    "section": "kotoba",
+    "kanji": "折ります",
+    "kanji_variants": [
+      "折ります"
+    ],
+    "reading": "おります",
+    "dictionary_form": "折る",
+    "meaning_id": "melipat, mematahkan",
+    "context_hint": null,
+    "word_type": "verb_1",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "折"
+    ]
+  },
+  {
+    "id": "n4-l34-004",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 34,
+    "section": "kotoba",
+    "kanji": "気がつきます",
+    "kanji_variants": [
+      "気がつきます"
+    ],
+    "reading": "きがつきます",
+    "dictionary_form": "気がつく",
+    "meaning_id": "menyadari [barang tertinggal]",
+    "context_hint": "[忘れ物に~]",
+    "word_type": "verb_1",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "気"
+    ]
+  },
+  {
+    "id": "n4-l34-005",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 34,
+    "section": "kotoba",
+    "kanji": "質問します",
+    "kanji_variants": [
+      "質問します"
+    ],
+    "reading": "しつもんします",
+    "dictionary_form": "質問する",
+    "meaning_id": "bertanya",
+    "context_hint": null,
+    "word_type": "verb_3",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "質",
+      "問"
+    ]
+  },
+  {
+    "id": "n4-l34-006",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 34,
+    "section": "kotoba",
+    "kanji": "細い",
+    "kanji_variants": [
+      "細い"
+    ],
+    "reading": "ほそい",
+    "dictionary_form": null,
+    "meaning_id": "tipis, ramping, kecil (diameter)",
+    "context_hint": null,
+    "word_type": "adj_i",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "細"
+    ]
+  },
+  {
+    "id": "n4-l34-007",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 34,
+    "section": "kotoba",
+    "kanji": "太い",
+    "kanji_variants": [
+      "太い"
+    ],
+    "reading": "ふとい",
+    "dictionary_form": null,
+    "meaning_id": "tebal, gemuk, besar (diameter)",
+    "context_hint": null,
+    "word_type": "adj_i",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "太"
+    ]
+  },
+  {
+    "id": "n4-l34-008",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 34,
+    "section": "kotoba",
+    "kanji": "説明書",
+    "kanji_variants": [
+      "説明書"
+    ],
+    "reading": "せつめいしょ",
+    "dictionary_form": null,
+    "meaning_id": "buku petunjuk",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "説",
+      "明",
+      "書"
+    ]
+  },
+  {
+    "id": "n4-l34-009",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 34,
+    "section": "kotoba",
+    "kanji": "図",
+    "kanji_variants": [
+      "図"
+    ],
+    "reading": "ず",
+    "dictionary_form": null,
+    "meaning_id": "gambar, diagram",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "図"
+    ]
+  },
+  {
+    "id": "n4-l34-010",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 34,
+    "section": "kotoba",
+    "kanji": "線",
+    "kanji_variants": [
+      "線"
+    ],
+    "reading": "せん",
+    "dictionary_form": null,
+    "meaning_id": "garis",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "線"
+    ]
+  },
+  {
+    "id": "n4-l34-011",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 34,
+    "section": "kotoba",
+    "kanji": "矢印",
+    "kanji_variants": [
+      "矢印"
+    ],
+    "reading": "やじるし",
+    "dictionary_form": null,
+    "meaning_id": "tanda panah",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "矢",
+      "印"
+    ]
+  },
+  {
+    "id": "n4-l34-012",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 34,
+    "section": "kotoba",
+    "kanji": "黒",
+    "kanji_variants": [
+      "黒"
+    ],
+    "reading": "くろ",
+    "dictionary_form": null,
+    "meaning_id": "hitam",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "黒"
+    ]
+  },
+  {
+    "id": "n4-l34-013",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 34,
+    "section": "kotoba",
+    "kanji": "白",
+    "kanji_variants": [
+      "白"
+    ],
+    "reading": "しろ",
+    "dictionary_form": null,
+    "meaning_id": "putih",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "白"
+    ]
+  },
+  {
+    "id": "n4-l34-014",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 34,
+    "section": "kotoba",
+    "kanji": "赤",
+    "kanji_variants": [
+      "赤"
+    ],
+    "reading": "あか",
+    "dictionary_form": null,
+    "meaning_id": "merah",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "赤"
+    ]
+  },
+  {
+    "id": "n4-l34-015",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 34,
+    "section": "kotoba",
+    "kanji": "青",
+    "kanji_variants": [
+      "青"
+    ],
+    "reading": "あお",
+    "dictionary_form": null,
+    "meaning_id": "biru",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "青"
+    ]
+  },
+  {
+    "id": "n4-l34-016",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 34,
+    "section": "kotoba",
+    "kanji": "醤油",
+    "kanji_variants": [
+      "醤油"
+    ],
+    "reading": "しょうゆ",
+    "dictionary_form": null,
+    "meaning_id": "kecap asin Jepang",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "醤",
+      "油"
+    ]
+  },
+  {
+    "id": "n4-l35-001",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 35,
+    "section": "kotoba",
+    "kanji": "咲きます",
+    "kanji_variants": [
+      "咲きます"
+    ],
+    "reading": "さきます",
+    "dictionary_form": "咲く",
+    "meaning_id": "mekar [bunga]",
+    "context_hint": "[花が~]",
+    "word_type": "verb_1",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "咲"
+    ]
+  },
+  {
+    "id": "n4-l35-002",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 35,
+    "section": "kotoba",
+    "kanji": "変わります",
+    "kanji_variants": [
+      "変わります"
+    ],
+    "reading": "かわります",
+    "dictionary_form": "変わる",
+    "meaning_id": "berubah [warna]",
+    "context_hint": "[色が~]",
+    "word_type": "verb_1",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "変"
+    ]
+  },
+  {
+    "id": "n4-l35-003",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 35,
+    "section": "kotoba",
+    "kanji": "困ります",
+    "kanji_variants": [
+      "困ります"
+    ],
+    "reading": "こまります",
+    "dictionary_form": "困る",
+    "meaning_id": "susah, bingung, kerepotan",
+    "context_hint": null,
+    "word_type": "verb_1",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "困"
+    ]
+  },
+  {
+    "id": "n4-l35-004",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 35,
+    "section": "kotoba",
+    "kanji": "拾います",
+    "kanji_variants": [
+      "拾います"
+    ],
+    "reading": "ひろいます",
+    "dictionary_form": "拾う",
+    "meaning_id": "memungut",
+    "context_hint": null,
+    "word_type": "verb_1",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "拾"
+    ]
+  },
+  {
+    "id": "n4-l35-005",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 35,
+    "section": "kotoba",
+    "kanji": "正しい",
+    "kanji_variants": [
+      "正しい"
+    ],
+    "reading": "ただしい",
+    "dictionary_form": null,
+    "meaning_id": "benar, tepat",
+    "context_hint": null,
+    "word_type": "adj_i",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "正"
+    ]
+  },
+  {
+    "id": "n4-l35-006",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 35,
+    "section": "kotoba",
+    "kanji": "珍しい",
+    "kanji_variants": [
+      "珍しい"
+    ],
+    "reading": "めずらしい",
+    "dictionary_form": null,
+    "meaning_id": "langka, jarang",
+    "context_hint": null,
+    "word_type": "adj_i",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "珍"
+    ]
+  },
+  {
+    "id": "n4-l35-007",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 35,
+    "section": "kotoba",
+    "kanji": "向こう",
+    "kanji_variants": [
+      "向こう"
+    ],
+    "reading": "むこう",
+    "dictionary_form": null,
+    "meaning_id": "seberang, sebelah sana",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "向"
+    ]
+  },
+  {
+    "id": "n4-l35-008",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 35,
+    "section": "kotoba",
+    "kanji": "島",
+    "kanji_variants": [
+      "島"
+    ],
+    "reading": "しま",
+    "dictionary_form": null,
+    "meaning_id": "pulau",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "島"
+    ]
+  },
+  {
+    "id": "n4-l35-009",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 35,
+    "section": "kotoba",
+    "kanji": "村",
+    "kanji_variants": [
+      "村"
+    ],
+    "reading": "むら",
+    "dictionary_form": null,
+    "meaning_id": "desa",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "村"
+    ]
+  },
+  {
+    "id": "n4-l35-010",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 35,
+    "section": "kotoba",
+    "kanji": "港",
+    "kanji_variants": [
+      "港"
+    ],
+    "reading": "みなと",
+    "dictionary_form": null,
+    "meaning_id": "pelabuhan",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "港"
+    ]
+  },
+  {
+    "id": "n4-l35-011",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 35,
+    "section": "kotoba",
+    "kanji": "近所",
+    "kanji_variants": [
+      "近所"
+    ],
+    "reading": "きんじょ",
+    "dictionary_form": null,
+    "meaning_id": "tetangga, lingkungan sekitar",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "近",
+      "所"
+    ]
+  },
+  {
+    "id": "n4-l35-012",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 35,
+    "section": "kotoba",
+    "kanji": "屋上",
+    "kanji_variants": [
+      "屋上"
+    ],
+    "reading": "おくじょう",
+    "dictionary_form": null,
+    "meaning_id": "atap gedung",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "屋",
+      "上"
+    ]
+  },
+  {
+    "id": "n4-l35-013",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 35,
+    "section": "kotoba",
+    "kanji": "海外",
+    "kanji_variants": [
+      "海外"
+    ],
+    "reading": "かいがい",
+    "dictionary_form": null,
+    "meaning_id": "luar negeri",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "海",
+      "外"
+    ]
+  },
+  {
+    "id": "n4-l35-014",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 35,
+    "section": "kotoba",
+    "kanji": "山登り",
+    "kanji_variants": [
+      "山登り"
+    ],
+    "reading": "やまのぼり",
+    "dictionary_form": null,
+    "meaning_id": "mendaki gunung",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "山",
+      "登"
+    ]
+  },
+  {
+    "id": "n4-l35-015",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 35,
+    "section": "kotoba",
+    "kanji": "歴史",
+    "kanji_variants": [
+      "歴史"
+    ],
+    "reading": "れきし",
+    "dictionary_form": null,
+    "meaning_id": "sejarah",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "歴",
+      "史"
+    ]
+  },
+  {
+    "id": "n4-l35-016",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 35,
+    "section": "kotoba",
+    "kanji": "機会",
+    "kanji_variants": [
+      "機会"
+    ],
+    "reading": "きかい",
+    "dictionary_form": null,
+    "meaning_id": "kesempatan",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "機",
+      "会"
+    ]
+  },
+  {
+    "id": "n4-l35-017",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 35,
+    "section": "yomimono",
+    "kanji": "昔話",
+    "kanji_variants": [
+      "昔話"
+    ],
+    "reading": "むかしばなし",
+    "dictionary_form": null,
+    "meaning_id": "cerita rakyat, dongeng kuno",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "昔",
+      "話"
+    ]
+  },
+  {
+    "id": "n4-l36-001",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 36,
+    "section": "kotoba",
+    "kanji": "届きます",
+    "kanji_variants": [
+      "届きます"
+    ],
+    "reading": "とどきます",
+    "dictionary_form": "届く",
+    "meaning_id": "sampai, tiba [barang/paket]",
+    "context_hint": "[荷物が~]",
+    "word_type": "verb_1",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "届"
+    ]
+  },
+  {
+    "id": "n4-l36-002",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 36,
+    "section": "kotoba",
+    "kanji": "出ます",
+    "kanji_variants": [
+      "出ます"
+    ],
+    "reading": "でます",
+    "dictionary_form": "出る",
+    "meaning_id": "mengikuti [pertandingan]",
+    "context_hint": "[試合に~]",
+    "word_type": "verb_2",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "出"
+    ]
+  },
+  {
+    "id": "n4-l36-003",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 36,
+    "section": "kotoba",
+    "kanji": "打ちます",
+    "kanji_variants": [
+      "打ちます"
+    ],
+    "reading": "うちます",
+    "dictionary_form": "打つ",
+    "meaning_id": "mengetik, memukul",
+    "context_hint": "[ワープロを~]",
+    "word_type": "verb_1",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "打"
+    ]
+  },
+  {
+    "id": "n4-l36-004",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 36,
+    "section": "kotoba",
+    "kanji": "貯金します",
+    "kanji_variants": [
+      "貯金します"
+    ],
+    "reading": "ちょきんします",
+    "dictionary_form": "貯金する",
+    "meaning_id": "menabung",
+    "context_hint": null,
+    "word_type": "verb_3",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "貯",
+      "金"
+    ]
+  },
+  {
+    "id": "n4-l36-005",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 36,
+    "section": "kotoba",
+    "kanji": "太ります",
+    "kanji_variants": [
+      "太ります"
+    ],
+    "reading": "ふとります",
+    "dictionary_form": "太る",
+    "meaning_id": "menjadi gemuk",
+    "context_hint": null,
+    "word_type": "verb_1",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "太"
+    ]
+  },
+  {
+    "id": "n4-l36-006",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 36,
+    "section": "kotoba",
+    "kanji": "過ぎます",
+    "kanji_variants": [
+      "過ぎます"
+    ],
+    "reading": "すぎます",
+    "dictionary_form": "過ぎる",
+    "meaning_id": "melewati [pukul 7]",
+    "context_hint": "[7時を~]",
+    "word_type": "verb_2",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "過"
+    ]
+  },
+  {
+    "id": "n4-l36-007",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 36,
+    "section": "kotoba",
+    "kanji": "慣れます",
+    "kanji_variants": [
+      "慣れます"
+    ],
+    "reading": "なれます",
+    "dictionary_form": "慣れる",
+    "meaning_id": "terbiasa [dengan kebiasaan]",
+    "context_hint": "[習慣に~]",
+    "word_type": "verb_2",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "慣"
+    ]
+  },
+  {
+    "id": "n4-l36-008",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 36,
+    "section": "kotoba",
+    "kanji": "硬い",
+    "kanji_variants": [
+      "硬い",
+      "固い"
+    ],
+    "reading": "かたい",
+    "dictionary_form": null,
+    "meaning_id": "keras",
+    "context_hint": null,
+    "word_type": "adj_i",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "硬",
+      "固"
+    ]
+  },
+  {
+    "id": "n4-l36-009",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 36,
+    "section": "kotoba",
+    "kanji": "軟らかい",
+    "kanji_variants": [
+      "軟らかい",
+      "柔らかい"
+    ],
+    "reading": "やわらかい",
+    "dictionary_form": null,
+    "meaning_id": "lunak, empuk",
+    "context_hint": null,
+    "word_type": "adj_i",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "軟",
+      "柔"
+    ]
+  },
+  {
+    "id": "n4-l36-010",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 36,
+    "section": "kotoba",
+    "kanji": "電子",
+    "kanji_variants": [
+      "電子"
+    ],
+    "reading": "でんし",
+    "dictionary_form": null,
+    "meaning_id": "elektronik",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "電",
+      "子"
+    ]
+  },
+  {
+    "id": "n4-l36-011",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 36,
+    "section": "kotoba",
+    "kanji": "携帯",
+    "kanji_variants": [
+      "携帯"
+    ],
+    "reading": "けいたい",
+    "dictionary_form": null,
+    "meaning_id": "ponsel, telepon genggam",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "携",
+      "帯"
+    ]
+  },
+  {
+    "id": "n4-l36-012",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 36,
+    "section": "kotoba",
+    "kanji": "工場",
+    "kanji_variants": [
+      "工場"
+    ],
+    "reading": "こうじょう",
+    "dictionary_form": null,
+    "meaning_id": "pabrik",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "工",
+      "場"
+    ]
+  },
+  {
+    "id": "n4-l36-013",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 36,
+    "section": "kotoba",
+    "kanji": "健康",
+    "kanji_variants": [
+      "健康"
+    ],
+    "reading": "けんこう",
+    "dictionary_form": null,
+    "meaning_id": "kesehatan",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "健",
+      "康"
+    ]
+  },
+  {
+    "id": "n4-l36-014",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 36,
+    "section": "kotoba",
+    "kanji": "毎日",
+    "kanji_variants": [
+      "毎日"
+    ],
+    "reading": "まいにち",
+    "dictionary_form": null,
+    "meaning_id": "setiap hari",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "毎",
+      "日"
+    ]
+  },
+  {
+    "id": "n4-l36-015",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 36,
+    "section": "kotoba",
+    "kanji": "毎週",
+    "kanji_variants": [
+      "毎週"
+    ],
+    "reading": "まいしゅう",
+    "dictionary_form": null,
+    "meaning_id": "setiap minggu",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "毎",
+      "週"
+    ]
+  },
+  {
+    "id": "n4-l37-001",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 37,
+    "section": "kotoba",
+    "kanji": "褒めます",
+    "kanji_variants": [
+      "褒めます"
+    ],
+    "reading": "ほめます",
+    "dictionary_form": "褒める",
+    "meaning_id": "memuji",
+    "context_hint": null,
+    "word_type": "verb_2",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "褒"
+    ]
+  },
+  {
+    "id": "n4-l37-002",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 37,
+    "section": "kotoba",
+    "kanji": "誘います",
+    "kanji_variants": [
+      "誘います"
+    ],
+    "reading": "さそいます",
+    "dictionary_form": "誘う",
+    "meaning_id": "mengajak",
+    "context_hint": null,
+    "word_type": "verb_1",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "誘"
+    ]
+  },
+  {
+    "id": "n4-l37-003",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 37,
+    "section": "kotoba",
+    "kanji": "招待します",
+    "kanji_variants": [
+      "招待します"
+    ],
+    "reading": "しょうたいします",
+    "dictionary_form": "招待する",
+    "meaning_id": "mengundang",
+    "context_hint": null,
+    "word_type": "verb_3",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "招",
+      "待"
+    ]
+  },
+  {
+    "id": "n4-l37-004",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 37,
+    "section": "kotoba",
+    "kanji": "頼みます",
+    "kanji_variants": [
+      "頼みます"
+    ],
+    "reading": "たのみます",
+    "dictionary_form": "頼む",
+    "meaning_id": "meminta tolong",
+    "context_hint": null,
+    "word_type": "verb_1",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "頼"
+    ]
+  },
+  {
+    "id": "n4-l37-005",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 37,
+    "section": "kotoba",
+    "kanji": "注意します",
+    "kanji_variants": [
+      "注意します"
+    ],
+    "reading": "ちゅういします",
+    "dictionary_form": "注意する",
+    "meaning_id": "menegur, memperingatkan",
+    "context_hint": null,
+    "word_type": "verb_3",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "注",
+      "意"
+    ]
+  },
+  {
+    "id": "n4-l37-006",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 37,
+    "section": "kotoba",
+    "kanji": "盗みます",
+    "kanji_variants": [
+      "盗みます"
+    ],
+    "reading": "ぬすみます",
+    "dictionary_form": "盗む",
+    "meaning_id": "mencuri",
+    "context_hint": null,
+    "word_type": "verb_1",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "盗"
+    ]
+  },
+  {
+    "id": "n4-l37-007",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 37,
+    "section": "kotoba",
+    "kanji": "踏みます",
+    "kanji_variants": [
+      "踏みます"
+    ],
+    "reading": "ふみます",
+    "dictionary_form": "踏む",
+    "meaning_id": "menginjak",
+    "context_hint": null,
+    "word_type": "verb_1",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "踏"
+    ]
+  },
+  {
+    "id": "n4-l37-008",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 37,
+    "section": "kotoba",
+    "kanji": "壊します",
+    "kanji_variants": [
+      "壊します"
+    ],
+    "reading": "こわします",
+    "dictionary_form": "壊す",
+    "meaning_id": "merusak",
+    "context_hint": null,
+    "word_type": "verb_1",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "壊"
+    ]
+  },
+  {
+    "id": "n4-l37-009",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 37,
+    "section": "kotoba",
+    "kanji": "汚します",
+    "kanji_variants": [
+      "汚します"
+    ],
+    "reading": "よごします",
+    "dictionary_form": "汚す",
+    "meaning_id": "mengotori",
+    "context_hint": null,
+    "word_type": "verb_1",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "汚"
+    ]
+  },
+  {
+    "id": "n4-l37-010",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 37,
+    "section": "kotoba",
+    "kanji": "行います",
+    "kanji_variants": [
+      "行います"
+    ],
+    "reading": "おこないます",
+    "dictionary_form": "行う",
+    "meaning_id": "mengadakan, menyelenggarakan",
+    "context_hint": null,
+    "word_type": "verb_1",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "行"
+    ]
+  },
+  {
+    "id": "n4-l37-011",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 37,
+    "section": "kotoba",
+    "kanji": "輸出します",
+    "kanji_variants": [
+      "輸出します"
+    ],
+    "reading": "ゆしゅつします",
+    "dictionary_form": "輸出する",
+    "meaning_id": "mengekspor",
+    "context_hint": null,
+    "word_type": "verb_3",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "輸",
+      "出"
+    ]
+  },
+  {
+    "id": "n4-l37-012",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 37,
+    "section": "kotoba",
+    "kanji": "輸入します",
+    "kanji_variants": [
+      "輸入します"
+    ],
+    "reading": "ゆにゅうします",
+    "dictionary_form": "輸入する",
+    "meaning_id": "mengimpor",
+    "context_hint": null,
+    "word_type": "verb_3",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "輸",
+      "入"
+    ]
+  },
+  {
+    "id": "n4-l37-013",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 37,
+    "section": "kotoba",
+    "kanji": "翻訳します",
+    "kanji_variants": [
+      "翻訳します"
+    ],
+    "reading": "ほんやくします",
+    "dictionary_form": "翻訳する",
+    "meaning_id": "menerjemahkan (teks)",
+    "context_hint": null,
+    "word_type": "verb_3",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "翻",
+      "訳"
+    ]
+  },
+  {
+    "id": "n4-l37-014",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 37,
+    "section": "kotoba",
+    "kanji": "発明します",
+    "kanji_variants": [
+      "発明します"
+    ],
+    "reading": "はつめいします",
+    "dictionary_form": "発明する",
+    "meaning_id": "menemukan (menciptakan hal baru)",
+    "context_hint": null,
+    "word_type": "verb_3",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "発",
+      "明"
+    ]
+  },
+  {
+    "id": "n4-l37-015",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 37,
+    "section": "kotoba",
+    "kanji": "発見します",
+    "kanji_variants": [
+      "発見します"
+    ],
+    "reading": "はっけんします",
+    "dictionary_form": "発見する",
+    "meaning_id": "menemukan (hal yang sudah ada)",
+    "context_hint": null,
+    "word_type": "verb_3",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "発",
+      "見"
+    ]
+  },
+  {
+    "id": "n4-l37-016",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 37,
+    "section": "kotoba",
+    "kanji": "米",
+    "kanji_variants": [
+      "米"
+    ],
+    "reading": "こめ",
+    "dictionary_form": null,
+    "meaning_id": "beras",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "米"
+    ]
+  },
+  {
+    "id": "n4-l37-017",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 37,
+    "section": "kotoba",
+    "kanji": "麦",
+    "kanji_variants": [
+      "麦"
+    ],
+    "reading": "むぎ",
+    "dictionary_form": null,
+    "meaning_id": "gandum",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "麦"
+    ]
+  },
+  {
+    "id": "n4-l37-018",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 37,
+    "section": "kotoba",
+    "kanji": "石油",
+    "kanji_variants": [
+      "石油"
+    ],
+    "reading": "せきゆ",
+    "dictionary_form": null,
+    "meaning_id": "minyak bumi",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "石",
+      "油"
+    ]
+  },
+  {
+    "id": "n4-l37-019",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 37,
+    "section": "kotoba",
+    "kanji": "原料",
+    "kanji_variants": [
+      "原料"
+    ],
+    "reading": "げんりょう",
+    "dictionary_form": null,
+    "meaning_id": "bahan baku",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "原",
+      "料"
+    ]
+  },
+  {
+    "id": "n4-l38-001",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 38,
+    "section": "kotoba",
+    "kanji": "育てます",
+    "kanji_variants": [
+      "育てます"
+    ],
+    "reading": "そだてます",
+    "dictionary_form": "育てる",
+    "meaning_id": "memelihara, membesarkan",
+    "context_hint": null,
+    "word_type": "verb_2",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "育"
+    ]
+  },
+  {
+    "id": "n4-l38-002",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 38,
+    "section": "kotoba",
+    "kanji": "運びます",
+    "kanji_variants": [
+      "運びます"
+    ],
+    "reading": "はこびます",
+    "dictionary_form": "運ぶ",
+    "meaning_id": "mengangkut, membawa",
+    "context_hint": null,
+    "word_type": "verb_1",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "運"
+    ]
+  },
+  {
+    "id": "n4-l38-003",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 38,
+    "section": "kotoba",
+    "kanji": "亡くなります",
+    "kanji_variants": [
+      "亡くなります"
+    ],
+    "reading": "なくなります",
+    "dictionary_form": "亡くなる",
+    "meaning_id": "meninggal dunia",
+    "context_hint": null,
+    "word_type": "verb_1",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "亡"
+    ]
+  },
+  {
+    "id": "n4-l38-004",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 38,
+    "section": "kotoba",
+    "kanji": "入院します",
+    "kanji_variants": [
+      "入院します"
+    ],
+    "reading": "にゅういんします",
+    "dictionary_form": "入院する",
+    "meaning_id": "masuk rumah sakit (rawat inap)",
+    "context_hint": null,
+    "word_type": "verb_3",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "入",
+      "院"
+    ]
+  },
+  {
+    "id": "n4-l38-005",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 38,
+    "section": "kotoba",
+    "kanji": "退院します",
+    "kanji_variants": [
+      "退院します"
+    ],
+    "reading": "たいいんします",
+    "dictionary_form": "退院する",
+    "meaning_id": "keluar rumah sakit",
+    "context_hint": null,
+    "word_type": "verb_3",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "退",
+      "院"
+    ]
+  },
+  {
+    "id": "n4-l38-006",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 38,
+    "section": "kotoba",
+    "kanji": "気持ちがいい",
+    "kanji_variants": [
+      "気持ちがいい"
+    ],
+    "reading": "きもちがいい",
+    "dictionary_form": null,
+    "meaning_id": "terasa nyaman/segar",
+    "context_hint": null,
+    "word_type": "expression",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "気",
+      "持"
+    ]
+  },
+  {
+    "id": "n4-l38-007",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 38,
+    "section": "kotoba",
+    "kanji": "大きい",
+    "kanji_variants": [
+      "大きい"
+    ],
+    "reading": "おおきい",
+    "dictionary_form": null,
+    "meaning_id": "besar (volume/ukuran)",
+    "context_hint": null,
+    "word_type": "adj_i",
+    "is_proper_noun": false,
+    "is_starred": true,
+    "kanji_chars": [
+      "大"
+    ]
+  },
+  {
+    "id": "n4-l38-008",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 38,
+    "section": "kotoba",
+    "kanji": "赤ちゃん",
+    "kanji_variants": [
+      "赤ちゃん"
+    ],
+    "reading": "あかちゃん",
+    "dictionary_form": null,
+    "meaning_id": "bayi",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "赤"
+    ]
+  },
+  {
+    "id": "n4-l38-009",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 38,
+    "section": "kotoba",
+    "kanji": "小学校",
+    "kanji_variants": [
+      "小学校"
+    ],
+    "reading": "しょうがっこう",
+    "dictionary_form": null,
+    "meaning_id": "sekolah dasar (SD)",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "小",
+      "学",
+      "校"
+    ]
+  },
+  {
+    "id": "n4-l38-010",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 38,
+    "section": "kotoba",
+    "kanji": "中学校",
+    "kanji_variants": [
+      "中学校"
+    ],
+    "reading": "ちゅうがっこう",
+    "dictionary_form": null,
+    "meaning_id": "sekolah menengah pertama (SMP)",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "中",
+      "学",
+      "校"
+    ]
+  },
+  {
+    "id": "n4-l38-011",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 38,
+    "section": "kotoba",
+    "kanji": "駅前",
+    "kanji_variants": [
+      "駅前"
+    ],
+    "reading": "えきまえ",
+    "dictionary_form": null,
+    "meaning_id": "depan stasiun",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "駅",
+      "前"
+    ]
+  },
+  {
+    "id": "n4-l38-012",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 38,
+    "section": "kotoba",
+    "kanji": "海岸",
+    "kanji_variants": [
+      "海岸"
+    ],
+    "reading": "かいがん",
+    "dictionary_form": null,
+    "meaning_id": "pantai, pesisir",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "海",
+      "岸"
+    ]
+  },
+  {
+    "id": "n4-l38-013",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 38,
+    "section": "kotoba",
+    "kanji": "整理します",
+    "kanji_variants": [
+      "整理します"
+    ],
+    "reading": "せいりします",
+    "dictionary_form": "整理する",
+    "meaning_id": "merapikan, menyusun",
+    "context_hint": null,
+    "word_type": "verb_3",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "整",
+      "理"
+    ]
+  },
+  {
+    "id": "n4-l38-014",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 38,
+    "section": "yomimono",
+    "kanji": "押印",
+    "kanji_variants": [
+      "押印"
+    ],
+    "reading": "おういん",
+    "dictionary_form": null,
+    "meaning_id": "membubuhkan cap",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "押",
+      "印"
+    ]
+  },
+  {
+    "id": "n4-l39-001",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 39,
+    "section": "kotoba",
+    "kanji": "答えます",
+    "kanji_variants": [
+      "答えます"
+    ],
+    "reading": "こたえます",
+    "dictionary_form": "答える",
+    "meaning_id": "menjawab [pertanyaan]",
+    "context_hint": "[質問に~]",
+    "word_type": "verb_2",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "答"
+    ]
+  },
+  {
+    "id": "n4-l39-002",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 39,
+    "section": "kotoba",
+    "kanji": "倒れます",
+    "kanji_variants": [
+      "倒れます"
+    ],
+    "reading": "たおれます",
+    "dictionary_form": "倒れる",
+    "meaning_id": "roboh, tumbang [gedung]",
+    "context_hint": "[ビルが~]",
+    "word_type": "verb_2",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "倒"
+    ]
+  },
+  {
+    "id": "n4-l39-003",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 39,
+    "section": "kotoba",
+    "kanji": "通ります",
+    "kanji_variants": [
+      "通ります"
+    ],
+    "reading": "とおります",
+    "dictionary_form": "通る",
+    "meaning_id": "melewati, melalui [jalan]",
+    "context_hint": "[道を~]",
+    "word_type": "verb_1",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "通"
+    ]
+  },
+  {
+    "id": "n4-l39-004",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 39,
+    "section": "kotoba",
+    "kanji": "死にます",
+    "kanji_variants": [
+      "死にます"
+    ],
+    "reading": "しにます",
+    "dictionary_form": "死ぬ",
+    "meaning_id": "mati, meninggal",
+    "context_hint": null,
+    "word_type": "verb_1",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "死"
+    ]
+  },
+  {
+    "id": "n4-l39-005",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 39,
+    "section": "kotoba",
+    "kanji": "安心します",
+    "kanji_variants": [
+      "安心します"
+    ],
+    "reading": "あんしんします",
+    "dictionary_form": "安心する",
+    "meaning_id": "merasa lega",
+    "context_hint": null,
+    "word_type": "verb_3",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "安",
+      "心"
+    ]
+  },
+  {
+    "id": "n4-l39-006",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 39,
+    "section": "kotoba",
+    "kanji": "離婚します",
+    "kanji_variants": [
+      "離婚します"
+    ],
+    "reading": "りこんします",
+    "dictionary_form": "離婚する",
+    "meaning_id": "bercerai",
+    "context_hint": null,
+    "word_type": "verb_3",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "離",
+      "婚"
+    ]
+  },
+  {
+    "id": "n4-l39-007",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 39,
+    "section": "kotoba",
+    "kanji": "複雑",
+    "kanji_variants": [
+      "複雑"
+    ],
+    "reading": "ふくざつ",
+    "dictionary_form": null,
+    "meaning_id": "rumit, kompleks",
+    "context_hint": "[な]",
+    "word_type": "adj_na",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "複",
+      "雑"
+    ]
+  },
+  {
+    "id": "n4-l39-008",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 39,
+    "section": "kotoba",
+    "kanji": "邪魔",
+    "kanji_variants": [
+      "邪魔"
+    ],
+    "reading": "じゃま",
+    "dictionary_form": null,
+    "meaning_id": "mengganggu, menghalangi",
+    "context_hint": "[な]",
+    "word_type": "adj_na",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "邪",
+      "魔"
+    ]
+  },
+  {
+    "id": "n4-l39-009",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 39,
+    "section": "kotoba",
+    "kanji": "硬い",
+    "kanji_variants": [
+      "硬い"
+    ],
+    "reading": "かたい",
+    "dictionary_form": null,
+    "meaning_id": "kaku, keras",
+    "context_hint": null,
+    "word_type": "adj_i",
+    "is_proper_noun": false,
+    "is_starred": true,
+    "kanji_chars": [
+      "硬"
+    ]
+  },
+  {
+    "id": "n4-l39-010",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 39,
+    "section": "kotoba",
+    "kanji": "汚い",
+    "kanji_variants": [
+      "汚い"
+    ],
+    "reading": "きたない",
+    "dictionary_form": null,
+    "meaning_id": "kotor",
+    "context_hint": null,
+    "word_type": "adj_i",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "汚"
+    ]
+  },
+  {
+    "id": "n4-l39-011",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 39,
+    "section": "kotoba",
+    "kanji": "嬉しい",
+    "kanji_variants": [
+      "嬉しい"
+    ],
+    "reading": "うれしい",
+    "dictionary_form": null,
+    "meaning_id": "senang, gembira",
+    "context_hint": null,
+    "word_type": "adj_i",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "嬉"
+    ]
+  },
+  {
+    "id": "n4-l39-012",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 39,
+    "section": "kotoba",
+    "kanji": "悲しい",
+    "kanji_variants": [
+      "悲しい"
+    ],
+    "reading": "かなしい",
+    "dictionary_form": null,
+    "meaning_id": "sedih",
+    "context_hint": null,
+    "word_type": "adj_i",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "悲"
+    ]
+  },
+  {
+    "id": "n4-l39-013",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 39,
+    "section": "kotoba",
+    "kanji": "恥ずかしい",
+    "kanji_variants": [
+      "恥ずかしい"
+    ],
+    "reading": "はずかしい",
+    "dictionary_form": null,
+    "meaning_id": "malu",
+    "context_hint": null,
+    "word_type": "adj_i",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "恥"
+    ]
+  },
+  {
+    "id": "n4-l39-014",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 39,
+    "section": "kotoba",
+    "kanji": "台風",
+    "kanji_variants": [
+      "台風"
+    ],
+    "reading": "たいふう",
+    "dictionary_form": null,
+    "meaning_id": "angin topan",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "台",
+      "風"
+    ]
+  },
+  {
+    "id": "n4-l39-015",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 39,
+    "section": "kotoba",
+    "kanji": "火事",
+    "kanji_variants": [
+      "火事"
+    ],
+    "reading": "かじ",
+    "dictionary_form": null,
+    "meaning_id": "kebakaran",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "火",
+      "事"
+    ]
+  },
+  {
+    "id": "n4-l39-016",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 39,
+    "section": "kotoba",
+    "kanji": "事故",
+    "kanji_variants": [
+      "事故"
+    ],
+    "reading": "じこ",
+    "dictionary_form": null,
+    "meaning_id": "kecelakaan",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "事",
+      "故"
+    ]
+  },
+  {
+    "id": "n4-l40-001",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 40,
+    "section": "kotoba",
+    "kanji": "数えます",
+    "kanji_variants": [
+      "数えます"
+    ],
+    "reading": "かぞえます",
+    "dictionary_form": "数える",
+    "meaning_id": "menghitung",
+    "context_hint": null,
+    "word_type": "verb_2",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "数"
+    ]
+  },
+  {
+    "id": "n4-l40-002",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 40,
+    "section": "kotoba",
+    "kanji": "測ります",
+    "kanji_variants": [
+      "測ります",
+      "量ります"
+    ],
+    "reading": "はかります",
+    "dictionary_form": "測る",
+    "meaning_id": "mengukur, menimbang",
+    "context_hint": null,
+    "word_type": "verb_1",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "測",
+      "量"
+    ]
+  },
+  {
+    "id": "n4-l40-003",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 40,
+    "section": "kotoba",
+    "kanji": "確かめます",
+    "kanji_variants": [
+      "確かめます"
+    ],
+    "reading": "たしかめます",
+    "dictionary_form": "確かめる",
+    "meaning_id": "memastikan",
+    "context_hint": null,
+    "word_type": "verb_2",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "確"
+    ]
+  },
+  {
+    "id": "n4-l40-004",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 40,
+    "section": "kotoba",
+    "kanji": "合います",
+    "kanji_variants": [
+      "合います"
+    ],
+    "reading": "あいます",
+    "dictionary_form": "合う",
+    "meaning_id": "cocok, pas [ukuran]",
+    "context_hint": "[サイズが~]",
+    "word_type": "verb_1",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "合"
+    ]
+  },
+  {
+    "id": "n4-l40-005",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 40,
+    "section": "kotoba",
+    "kanji": "出発します",
+    "kanji_variants": [
+      "出発します"
+    ],
+    "reading": "しゅっぱつします",
+    "dictionary_form": "出発する",
+    "meaning_id": "berangkat",
+    "context_hint": null,
+    "word_type": "verb_3",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "出",
+      "発"
+    ]
+  },
+  {
+    "id": "n4-l40-006",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 40,
+    "section": "kotoba",
+    "kanji": "到着します",
+    "kanji_variants": [
+      "到着します"
+    ],
+    "reading": "とうちゃくします",
+    "dictionary_form": "到着する",
+    "meaning_id": "tiba, sampai",
+    "context_hint": null,
+    "word_type": "verb_3",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "到",
+      "着"
+    ]
+  },
+  {
+    "id": "n4-l40-007",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 40,
+    "section": "kotoba",
+    "kanji": "酔います",
+    "kanji_variants": [
+      "酔います"
+    ],
+    "reading": "よいます",
+    "dictionary_form": "酔う",
+    "meaning_id": "mabuk",
+    "context_hint": null,
+    "word_type": "verb_1",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "酔"
+    ]
+  },
+  {
+    "id": "n4-l40-008",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 40,
+    "section": "kotoba",
+    "kanji": "危険",
+    "kanji_variants": [
+      "危険"
+    ],
+    "reading": "きけん",
+    "dictionary_form": null,
+    "meaning_id": "berbahaya",
+    "context_hint": "[な]",
+    "word_type": "adj_na",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "危",
+      "険"
+    ]
+  },
+  {
+    "id": "n4-l40-009",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 40,
+    "section": "kotoba",
+    "kanji": "必要",
+    "kanji_variants": [
+      "必要"
+    ],
+    "reading": "ひつよう",
+    "dictionary_form": null,
+    "meaning_id": "perlu, dibutuhkan",
+    "context_hint": "[な]",
+    "word_type": "adj_na",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "必",
+      "要"
+    ]
+  },
+  {
+    "id": "n4-l40-010",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 40,
+    "section": "kotoba",
+    "kanji": "地球",
+    "kanji_variants": [
+      "地球"
+    ],
+    "reading": "ちきゅう",
+    "dictionary_form": null,
+    "meaning_id": "bumi",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "地",
+      "球"
+    ]
+  },
+  {
+    "id": "n4-l40-011",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 40,
+    "section": "kotoba",
+    "kanji": "忘年会",
+    "kanji_variants": [
+      "忘年会"
+    ],
+    "reading": "ぼうねんかい",
+    "dictionary_form": null,
+    "meaning_id": "pesta akhir tahun",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "忘",
+      "年",
+      "会"
+    ]
+  },
+  {
+    "id": "n4-l40-012",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 40,
+    "section": "kotoba",
+    "kanji": "新年会",
+    "kanji_variants": [
+      "新年会"
+    ],
+    "reading": "しんねんかい",
+    "dictionary_form": null,
+    "meaning_id": "pesta tahun baru",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "新",
+      "年",
+      "会"
+    ]
+  },
+  {
+    "id": "n4-l40-013",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 40,
+    "section": "kotoba",
+    "kanji": "大会",
+    "kanji_variants": [
+      "大会"
+    ],
+    "reading": "たいかい",
+    "dictionary_form": null,
+    "meaning_id": "kompetisi, turnamen",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "大",
+      "会"
+    ]
+  },
+  {
+    "id": "n4-l40-014",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 40,
+    "section": "kotoba",
+    "kanji": "成績",
+    "kanji_variants": [
+      "成績"
+    ],
+    "reading": "せいせき",
+    "dictionary_form": null,
+    "meaning_id": "nilai, hasil prestasi",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "成",
+      "績"
+    ]
+  },
+  {
+    "id": "n4-l41-001",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 41,
+    "section": "kotoba",
+    "kanji": "預かります",
+    "kanji_variants": [
+      "預かります"
+    ],
+    "reading": "あずかります",
+    "dictionary_form": "預かる",
+    "meaning_id": "menitipkan / menerima titipan",
+    "context_hint": null,
+    "word_type": "verb_1",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "預"
+    ]
+  },
+  {
+    "id": "n4-l41-002",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 41,
+    "section": "kotoba",
+    "kanji": "お祝い",
+    "kanji_variants": [
+      "お祝い"
+    ],
+    "reading": "おいわい",
+    "dictionary_form": null,
+    "meaning_id": "hadiah perayaan",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "祝"
+    ]
+  },
+  {
+    "id": "n4-l41-003",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 41,
+    "section": "kotoba",
+    "kanji": "お年玉",
+    "kanji_variants": [
+      "お年玉"
+    ],
+    "reading": "おとしだま",
+    "dictionary_form": null,
+    "meaning_id": "angpau tahun baru Jepang",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "年",
+      "玉"
+    ]
+  },
+  {
+    "id": "n4-l41-004",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 41,
+    "section": "kotoba",
+    "kanji": "見舞い",
+    "kanji_variants": [
+      "見舞い"
+    ],
+    "reading": "みまい",
+    "dictionary_form": null,
+    "meaning_id": "menjenguk orang sakit",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "見",
+      "舞"
+    ]
+  },
+  {
+    "id": "n4-l41-005",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 41,
+    "section": "kotoba",
+    "kanji": "興味",
+    "kanji_variants": [
+      "興味"
+    ],
+    "reading": "きょうみ",
+    "dictionary_form": null,
+    "meaning_id": "minat, ketertarikan",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "興",
+      "味"
+    ]
+  },
+  {
+    "id": "n4-l41-006",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 41,
+    "section": "kotoba",
+    "kanji": "情報",
+    "kanji_variants": [
+      "情報"
+    ],
+    "reading": "じょうほう",
+    "dictionary_form": null,
+    "meaning_id": "informasi",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "情",
+      "報"
+    ]
+  },
+  {
+    "id": "n4-l41-007",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 41,
+    "section": "kotoba",
+    "kanji": "文法",
+    "kanji_variants": [
+      "文法"
+    ],
+    "reading": "ぶんぽう",
+    "dictionary_form": null,
+    "meaning_id": "tata bahasa",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "文",
+      "法"
+    ]
+  },
+  {
+    "id": "n4-l41-008",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 41,
+    "section": "kotoba",
+    "kanji": "発音",
+    "kanji_variants": [
+      "発音"
+    ],
+    "reading": "はつおん",
+    "dictionary_form": null,
+    "meaning_id": "pelafalan",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "発",
+      "音"
+    ]
+  },
+  {
+    "id": "n4-l41-009",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 41,
+    "section": "kotoba",
+    "kanji": "猿",
+    "kanji_variants": [
+      "猿"
+    ],
+    "reading": "さる",
+    "dictionary_form": null,
+    "meaning_id": "monyet",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "猿"
+    ]
+  },
+  {
+    "id": "n4-l41-010",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 41,
+    "section": "kotoba",
+    "kanji": "餌",
+    "kanji_variants": [
+      "餌"
+    ],
+    "reading": "えさ",
+    "dictionary_form": null,
+    "meaning_id": "makanan hewan",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "餌"
+    ]
+  },
+  {
+    "id": "n4-l41-011",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 41,
+    "section": "kotoba",
+    "kanji": "絵本",
+    "kanji_variants": [
+      "絵本"
+    ],
+    "reading": "えほん",
+    "dictionary_form": null,
+    "meaning_id": "buku bergambar",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "絵",
+      "本"
+    ]
+  },
+  {
+    "id": "n4-l41-012",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 41,
+    "section": "kotoba",
+    "kanji": "絵葉書",
+    "kanji_variants": [
+      "絵葉書"
+    ],
+    "reading": "えはがき",
+    "dictionary_form": null,
+    "meaning_id": "kartu pos bergambar",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "絵",
+      "葉",
+      "書"
+    ]
+  },
+  {
+    "id": "n4-l42-001",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 42,
+    "section": "kotoba",
+    "kanji": "包みます",
+    "kanji_variants": [
+      "包みます"
+    ],
+    "reading": "つつみます",
+    "dictionary_form": "包む",
+    "meaning_id": "membungkus",
+    "context_hint": null,
+    "word_type": "verb_1",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "包"
+    ]
+  },
+  {
+    "id": "n4-l42-002",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 42,
+    "section": "kotoba",
+    "kanji": "沸かします",
+    "kanji_variants": [
+      "沸かします"
+    ],
+    "reading": "わかします",
+    "dictionary_form": "沸かす",
+    "meaning_id": "merebus, mendidihkan",
+    "context_hint": null,
+    "word_type": "verb_1",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "沸"
+    ]
+  },
+  {
+    "id": "n4-l42-003",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 42,
+    "section": "kotoba",
+    "kanji": "混ぜます",
+    "kanji_variants": [
+      "混ぜます"
+    ],
+    "reading": "まぜます",
+    "dictionary_form": "混ぜる",
+    "meaning_id": "mencampur",
+    "context_hint": null,
+    "word_type": "verb_2",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "混"
+    ]
+  },
+  {
+    "id": "n4-l42-004",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 42,
+    "section": "kotoba",
+    "kanji": "計算します",
+    "kanji_variants": [
+      "計算します"
+    ],
+    "reading": "けいさんします",
+    "dictionary_form": "計算する",
+    "meaning_id": "menghitung (matematika)",
+    "context_hint": null,
+    "word_type": "verb_3",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "計",
+      "算"
+    ]
+  },
+  {
+    "id": "n4-l42-005",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 42,
+    "section": "kotoba",
+    "kanji": "厚い",
+    "kanji_variants": [
+      "厚い"
+    ],
+    "reading": "あつい",
+    "dictionary_form": null,
+    "meaning_id": "tebal",
+    "context_hint": null,
+    "word_type": "adj_i",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "厚"
+    ]
+  },
+  {
+    "id": "n4-l42-006",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 42,
+    "section": "kotoba",
+    "kanji": "薄い",
+    "kanji_variants": [
+      "薄い"
+    ],
+    "reading": "うすい",
+    "dictionary_form": null,
+    "meaning_id": "tipis",
+    "context_hint": null,
+    "word_type": "adj_i",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "薄"
+    ]
+  },
+  {
+    "id": "n4-l42-007",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 42,
+    "section": "kotoba",
+    "kanji": "弁護士",
+    "kanji_variants": [
+      "弁護士"
+    ],
+    "reading": "べんごし",
+    "dictionary_form": null,
+    "meaning_id": "pengacara",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "弁",
+      "護",
+      "士"
+    ]
+  },
+  {
+    "id": "n4-l42-008",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 42,
+    "section": "kotoba",
+    "kanji": "音楽家",
+    "kanji_variants": [
+      "音楽家"
+    ],
+    "reading": "おんがくか",
+    "dictionary_form": null,
+    "meaning_id": "musisi",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "音",
+      "楽",
+      "家"
+    ]
+  },
+  {
+    "id": "n4-l42-009",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 42,
+    "section": "kotoba",
+    "kanji": "教育",
+    "kanji_variants": [
+      "教育"
+    ],
+    "reading": "きょういく",
+    "dictionary_form": null,
+    "meaning_id": "pendidikan",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "教",
+      "育"
+    ]
+  },
+  {
+    "id": "n4-l42-010",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 42,
+    "section": "kotoba",
+    "kanji": "文化",
+    "kanji_variants": [
+      "文化"
+    ],
+    "reading": "ぶんか",
+    "dictionary_form": null,
+    "meaning_id": "budaya",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "文",
+      "化"
+    ]
+  },
+  {
+    "id": "n4-l42-011",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 42,
+    "section": "kotoba",
+    "kanji": "社会",
+    "kanji_variants": [
+      "社会"
+    ],
+    "reading": "しゃかい",
+    "dictionary_form": null,
+    "meaning_id": "masyarakat",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "社",
+      "会"
+    ]
+  },
+  {
+    "id": "n4-l42-012",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 42,
+    "section": "kotoba",
+    "kanji": "法律",
+    "kanji_variants": [
+      "法律"
+    ],
+    "reading": "ほうりつ",
+    "dictionary_form": null,
+    "meaning_id": "hukum, undang-undang",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "法",
+      "律"
+    ]
+  },
+  {
+    "id": "n4-l42-013",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 42,
+    "section": "kotoba",
+    "kanji": "戦争",
+    "kanji_variants": [
+      "戦争"
+    ],
+    "reading": "せんそう",
+    "dictionary_form": null,
+    "meaning_id": "perang",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "戦",
+      "争"
+    ]
+  },
+  {
+    "id": "n4-l42-014",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 42,
+    "section": "kotoba",
+    "kanji": "平和",
+    "kanji_variants": [
+      "平和"
+    ],
+    "reading": "へいわ",
+    "dictionary_form": null,
+    "meaning_id": "perdamaian",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "平",
+      "和"
+    ]
+  },
+  {
+    "id": "n4-l42-015",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 42,
+    "section": "kotoba",
+    "kanji": "目的",
+    "kanji_variants": [
+      "目的"
+    ],
+    "reading": "もくてき",
+    "dictionary_form": null,
+    "meaning_id": "tujuan",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "目",
+      "的"
+    ]
+  },
+  {
+    "id": "n4-l42-016",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 42,
+    "section": "kotoba",
+    "kanji": "安全",
+    "kanji_variants": [
+      "安全"
+    ],
+    "reading": "あんぜん",
+    "dictionary_form": null,
+    "meaning_id": "aman, keselamatan",
+    "context_hint": "[な]",
+    "word_type": "adj_na",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "安",
+      "全"
+    ]
+  },
+  {
+    "id": "n4-l43-001",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 43,
+    "section": "kotoba",
+    "kanji": "増えます",
+    "kanji_variants": [
+      "増えます"
+    ],
+    "reading": "ふえます",
+    "dictionary_form": "増える",
+    "meaning_id": "bertambah [ekspor]",
+    "context_hint": "[輸出が~]",
+    "word_type": "verb_2",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "増"
+    ]
+  },
+  {
+    "id": "n4-l43-002",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 43,
+    "section": "kotoba",
+    "kanji": "減ります",
+    "kanji_variants": [
+      "減ります"
+    ],
+    "reading": "へります",
+    "dictionary_form": "減る",
+    "meaning_id": "berkurang [ekspor]",
+    "context_hint": "[輸出が~]",
+    "word_type": "verb_1",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "減"
+    ]
+  },
+  {
+    "id": "n4-l43-003",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 43,
+    "section": "kotoba",
+    "kanji": "上がります",
+    "kanji_variants": [
+      "上がります"
+    ],
+    "reading": "あがります",
+    "dictionary_form": "上がる",
+    "meaning_id": "naik [harga]",
+    "context_hint": "[値段が~]",
+    "word_type": "verb_1",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "上"
+    ]
+  },
+  {
+    "id": "n4-l43-004",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 43,
+    "section": "kotoba",
+    "kanji": "下がります",
+    "kanji_variants": [
+      "下がります"
+    ],
+    "reading": "さがります",
+    "dictionary_form": "下がる",
+    "meaning_id": "turun [harga]",
+    "context_hint": "[値段が~]",
+    "word_type": "verb_1",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "下"
+    ]
+  },
+  {
+    "id": "n4-l43-005",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 43,
+    "section": "kotoba",
+    "kanji": "切れます",
+    "kanji_variants": [
+      "切れます"
+    ],
+    "reading": "きれます",
+    "dictionary_form": "切れる",
+    "meaning_id": "putus [tali]",
+    "context_hint": "[ひもが~]",
+    "word_type": "verb_2",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "切"
+    ]
+  },
+  {
+    "id": "n4-l43-006",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 43,
+    "section": "kotoba",
+    "kanji": "落ちます",
+    "kanji_variants": [
+      "落ちます"
+    ],
+    "reading": "おちます",
+    "dictionary_form": "落ちる",
+    "meaning_id": "jatuh [barang]",
+    "context_hint": "[荷物が~]",
+    "word_type": "verb_2",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "落"
+    ]
+  },
+  {
+    "id": "n4-l43-007",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 43,
+    "section": "kotoba",
+    "kanji": "無くなります",
+    "kanji_variants": [
+      "無くなります"
+    ],
+    "reading": "なくなります",
+    "dictionary_form": "無くなる",
+    "meaning_id": "habis [bensin]",
+    "context_hint": "[ガソリンが~]",
+    "word_type": "verb_1",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "無"
+    ]
+  },
+  {
+    "id": "n4-l43-008",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 43,
+    "section": "kotoba",
+    "kanji": "変",
+    "kanji_variants": [
+      "変"
+    ],
+    "reading": "へん",
+    "dictionary_form": null,
+    "meaning_id": "aneh",
+    "context_hint": "[な]",
+    "word_type": "adj_na",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "変"
+    ]
+  },
+  {
+    "id": "n4-l43-009",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 43,
+    "section": "kotoba",
+    "kanji": "幸せ",
+    "kanji_variants": [
+      "幸せ"
+    ],
+    "reading": "しあわせ",
+    "dictionary_form": null,
+    "meaning_id": "bahagia",
+    "context_hint": "[な]",
+    "word_type": "adj_na",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "幸"
+    ]
+  },
+  {
+    "id": "n4-l43-010",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 43,
+    "section": "kotoba",
+    "kanji": "楽",
+    "kanji_variants": [
+      "楽"
+    ],
+    "reading": "らく",
+    "dictionary_form": null,
+    "meaning_id": "nyaman, santai, mudah",
+    "context_hint": "[な]",
+    "word_type": "adj_na",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "楽"
+    ]
+  },
+  {
+    "id": "n4-l43-011",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 43,
+    "section": "kotoba",
+    "kanji": "薔薇",
+    "kanji_variants": [
+      "薔薇"
+    ],
+    "reading": "ばら",
+    "dictionary_form": null,
+    "meaning_id": "bunga mawar",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": true,
+    "kanji_chars": [
+      "薔",
+      "薇"
+    ]
+  },
+  {
+    "id": "n4-l43-012",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 43,
+    "section": "yomimono",
+    "kanji": "理由",
+    "kanji_variants": [
+      "理由"
+    ],
+    "reading": "りゆう",
+    "dictionary_form": null,
+    "meaning_id": "alasan",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "理",
+      "由"
+    ]
+  },
+  {
+    "id": "n4-l44-001",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 44,
+    "section": "kotoba",
+    "kanji": "泣きます",
+    "kanji_variants": [
+      "泣きます"
+    ],
+    "reading": "なきます",
+    "dictionary_form": "泣く",
+    "meaning_id": "menangis",
+    "context_hint": null,
+    "word_type": "verb_1",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "泣"
+    ]
+  },
+  {
+    "id": "n4-l44-002",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 44,
+    "section": "kotoba",
+    "kanji": "笑います",
+    "kanji_variants": [
+      "笑います"
+    ],
+    "reading": "わらいます",
+    "dictionary_form": "笑う",
+    "meaning_id": "tertawa",
+    "context_hint": null,
+    "word_type": "verb_1",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "笑"
+    ]
+  },
+  {
+    "id": "n4-l44-003",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 44,
+    "section": "kotoba",
+    "kanji": "乾きます",
+    "kanji_variants": [
+      "乾きます"
+    ],
+    "reading": "かわきます",
+    "dictionary_form": "乾く",
+    "meaning_id": "menjadi kering",
+    "context_hint": null,
+    "word_type": "verb_1",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "乾"
+    ]
+  },
+  {
+    "id": "n4-l44-004",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 44,
+    "section": "kotoba",
+    "kanji": "濡れます",
+    "kanji_variants": [
+      "濡れます"
+    ],
+    "reading": "ぬれます",
+    "dictionary_form": "濡れる",
+    "meaning_id": "menjadi basah",
+    "context_hint": null,
+    "word_type": "verb_2",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "濡"
+    ]
+  },
+  {
+    "id": "n4-l44-005",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 44,
+    "section": "kotoba",
+    "kanji": "滑ります",
+    "kanji_variants": [
+      "滑ります"
+    ],
+    "reading": "すべります",
+    "dictionary_form": "滑る",
+    "meaning_id": "tergelincir, licin",
+    "context_hint": null,
+    "word_type": "verb_1",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "滑"
+    ]
+  },
+  {
+    "id": "n4-l44-006",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 44,
+    "section": "kotoba",
+    "kanji": "起きます",
+    "kanji_variants": [
+      "起きます"
+    ],
+    "reading": "おきます",
+    "dictionary_form": "起きる",
+    "meaning_id": "terjadi [kecelakaan]",
+    "context_hint": "[事故が~]",
+    "word_type": "verb_2",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "起"
+    ]
+  },
+  {
+    "id": "n4-l44-007",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 44,
+    "section": "kotoba",
+    "kanji": "調節します",
+    "kanji_variants": [
+      "調節します"
+    ],
+    "reading": "ちょうせつします",
+    "dictionary_form": "調節する",
+    "meaning_id": "menyetel, mengatur",
+    "context_hint": null,
+    "word_type": "verb_3",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "調",
+      "節"
+    ]
+  },
+  {
+    "id": "n4-l44-008",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 44,
+    "section": "kotoba",
+    "kanji": "安全",
+    "kanji_variants": [
+      "安全"
+    ],
+    "reading": "あんぜん",
+    "dictionary_form": null,
+    "meaning_id": "aman",
+    "context_hint": "[な]",
+    "word_type": "adj_na",
+    "is_proper_noun": false,
+    "is_starred": true,
+    "kanji_chars": [
+      "安",
+      "全"
+    ]
+  },
+  {
+    "id": "n4-l44-009",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 44,
+    "section": "kotoba",
+    "kanji": "丁寧",
+    "kanji_variants": [
+      "丁寧"
+    ],
+    "reading": "ていねい",
+    "dictionary_form": null,
+    "meaning_id": "sopan, teliti",
+    "context_hint": "[な]",
+    "word_type": "adj_na",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "丁",
+      "寧"
+    ]
+  },
+  {
+    "id": "n4-l44-010",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 44,
+    "section": "kotoba",
+    "kanji": "細かい",
+    "kanji_variants": [
+      "細かい"
+    ],
+    "reading": "こまかい",
+    "dictionary_form": null,
+    "meaning_id": "kecil, rinci, receh",
+    "context_hint": null,
+    "word_type": "adj_i",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "細"
+    ]
+  },
+  {
+    "id": "n4-l44-011",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 44,
+    "section": "kotoba",
+    "kanji": "濃い",
+    "kanji_variants": [
+      "濃い"
+    ],
+    "reading": "こい",
+    "dictionary_form": null,
+    "meaning_id": "pekat, kental, tua (warna)",
+    "context_hint": null,
+    "word_type": "adj_i",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "濃"
+    ]
+  },
+  {
+    "id": "n4-l44-012",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 44,
+    "section": "kotoba",
+    "kanji": "薄い",
+    "kanji_variants": [
+      "薄い"
+    ],
+    "reading": "うすい",
+    "dictionary_form": null,
+    "meaning_id": "encer, hambar, muda (warna)",
+    "context_hint": null,
+    "word_type": "adj_i",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "薄"
+    ]
+  },
+  {
+    "id": "n4-l44-013",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 44,
+    "section": "kotoba",
+    "kanji": "空気",
+    "kanji_variants": [
+      "空気"
+    ],
+    "reading": "くうき",
+    "dictionary_form": null,
+    "meaning_id": "udara",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "空",
+      "気"
+    ]
+  },
+  {
+    "id": "n4-l44-014",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 44,
+    "section": "kotoba",
+    "kanji": "涙",
+    "kanji_variants": [
+      "涙"
+    ],
+    "reading": "なみだ",
+    "dictionary_form": null,
+    "meaning_id": "air mata",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "涙"
+    ]
+  },
+  {
+    "id": "n4-l44-015",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 44,
+    "section": "kotoba",
+    "kanji": "和食",
+    "kanji_variants": [
+      "和食"
+    ],
+    "reading": "わしょく",
+    "dictionary_form": null,
+    "meaning_id": "masakan Jepang",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "和",
+      "食"
+    ]
+  },
+  {
+    "id": "n4-l44-016",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 44,
+    "section": "kotoba",
+    "kanji": "洋食",
+    "kanji_variants": [
+      "洋食"
+    ],
+    "reading": "ようしょく",
+    "dictionary_form": null,
+    "meaning_id": "masakan Barat",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "洋",
+      "食"
+    ]
+  },
+  {
+    "id": "n4-l45-001",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 45,
+    "section": "kotoba",
+    "kanji": "謝ります",
+    "kanji_variants": [
+      "謝ります"
+    ],
+    "reading": "あやまります",
+    "dictionary_form": "謝る",
+    "meaning_id": "meminta maaf",
+    "context_hint": null,
+    "word_type": "verb_1",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "謝"
+    ]
+  },
+  {
+    "id": "n4-l45-002",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 45,
+    "section": "kotoba",
+    "kanji": "信じます",
+    "kanji_variants": [
+      "信じます"
+    ],
+    "reading": "しんじます",
+    "dictionary_form": "信じる",
+    "meaning_id": "percaya, mempercayai",
+    "context_hint": null,
+    "word_type": "verb_2",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "信"
+    ]
+  },
+  {
+    "id": "n4-l45-003",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 45,
+    "section": "kotoba",
+    "kanji": "用意します",
+    "kanji_variants": [
+      "用意します"
+    ],
+    "reading": "よういします",
+    "dictionary_form": "用意する",
+    "meaning_id": "menyiapkan",
+    "context_hint": null,
+    "word_type": "verb_3",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "用",
+      "意"
+    ]
+  },
+  {
+    "id": "n4-l45-004",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 45,
+    "section": "kotoba",
+    "kanji": "中止します",
+    "kanji_variants": [
+      "中止します"
+    ],
+    "reading": "ちゅうしします",
+    "dictionary_form": "中止する",
+    "meaning_id": "membatalkan",
+    "context_hint": null,
+    "word_type": "verb_3",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "中",
+      "止"
+    ]
+  },
+  {
+    "id": "n4-l45-005",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 45,
+    "section": "kotoba",
+    "kanji": "優勝します",
+    "kanji_variants": [
+      "優勝します"
+    ],
+    "reading": "ゆうしょうします",
+    "dictionary_form": "優勝する",
+    "meaning_id": "menjadi juara pertama",
+    "context_hint": null,
+    "word_type": "verb_3",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "優",
+      "勝"
+    ]
+  },
+  {
+    "id": "n4-l45-006",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 45,
+    "section": "kotoba",
+    "kanji": "悩み",
+    "kanji_variants": [
+      "悩み"
+    ],
+    "reading": "なやみ",
+    "dictionary_form": null,
+    "meaning_id": "kekhawatiran, masalah pribadi",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "悩"
+    ]
+  },
+  {
+    "id": "n4-l45-007",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 45,
+    "section": "kotoba",
+    "kanji": "目覚まし時計",
+    "kanji_variants": [
+      "目覚まし時計"
+    ],
+    "reading": "めざましどけい",
+    "dictionary_form": null,
+    "meaning_id": "jam weker",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "目",
+      "覚",
+      "時",
+      "計"
+    ]
+  },
+  {
+    "id": "n4-l45-008",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 45,
+    "section": "kotoba",
+    "kanji": "眠ります",
+    "kanji_variants": [
+      "眠ります"
+    ],
+    "reading": "ねむります",
+    "dictionary_form": "眠る",
+    "meaning_id": "tidur terlelap",
+    "context_hint": null,
+    "word_type": "verb_1",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "眠"
+    ]
+  },
+  {
+    "id": "n4-l45-009",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 45,
+    "section": "kotoba",
+    "kanji": "救急車",
+    "kanji_variants": [
+      "救急車"
+    ],
+    "reading": "きゅうきゅうしゃ",
+    "dictionary_form": null,
+    "meaning_id": "mobil ambulans",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "救",
+      "急",
+      "車"
+    ]
+  },
+  {
+    "id": "n4-l45-010",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 45,
+    "section": "kotoba",
+    "kanji": "係員",
+    "kanji_variants": [
+      "係員"
+    ],
+    "reading": "かかりいん",
+    "dictionary_form": null,
+    "meaning_id": "petugas",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "係",
+      "員"
+    ]
+  },
+  {
+    "id": "n4-l45-011",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 45,
+    "section": "kotoba",
+    "kanji": "無理に",
+    "kanji_variants": [
+      "無理に"
+    ],
+    "reading": "むりに",
+    "dictionary_form": null,
+    "meaning_id": "dengan paksa",
+    "context_hint": null,
+    "word_type": "adverb",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "無",
+      "理"
+    ]
+  },
+  {
+    "id": "n4-l45-012",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 45,
+    "section": "yomimono",
+    "kanji": "順調",
+    "kanji_variants": [
+      "順調"
+    ],
+    "reading": "じゅんちょう",
+    "dictionary_form": null,
+    "meaning_id": "lancar, berjalan baik",
+    "context_hint": "[な]",
+    "word_type": "adj_na",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "順",
+      "調"
+    ]
+  },
+  {
+    "id": "n4-l46-001",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 46,
+    "section": "kotoba",
+    "kanji": "焼きます",
+    "kanji_variants": [
+      "焼きます"
+    ],
+    "reading": "やきます",
+    "dictionary_form": "焼く",
+    "meaning_id": "membakar, memanggang",
+    "context_hint": null,
+    "word_type": "verb_1",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "焼"
+    ]
+  },
+  {
+    "id": "n4-l46-002",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 46,
+    "section": "kotoba",
+    "kanji": "渡します",
+    "kanji_variants": [
+      "渡します"
+    ],
+    "reading": "わたします",
+    "dictionary_form": "渡す",
+    "meaning_id": "menyerahkan",
+    "context_hint": null,
+    "word_type": "verb_1",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "渡"
+    ]
+  },
+  {
+    "id": "n4-l46-003",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 46,
+    "section": "kotoba",
+    "kanji": "帰って来ます",
+    "kanji_variants": [
+      "帰って来ます"
+    ],
+    "reading": "かえってきます",
+    "dictionary_form": "帰って来る",
+    "meaning_id": "pulang kembali",
+    "context_hint": null,
+    "word_type": "verb_3",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "帰",
+      "来"
+    ]
+  },
+  {
+    "id": "n4-l46-004",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 46,
+    "section": "kotoba",
+    "kanji": "留守",
+    "kanji_variants": [
+      "留守"
+    ],
+    "reading": "るす",
+    "dictionary_form": null,
+    "meaning_id": "tidak ada di rumah",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "留",
+      "守"
+    ]
+  },
+  {
+    "id": "n4-l46-005",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 46,
+    "section": "kotoba",
+    "kanji": "宅配便",
+    "kanji_variants": [
+      "宅配便"
+    ],
+    "reading": "たくはいびん",
+    "dictionary_form": null,
+    "meaning_id": "jasa pengiriman paket ke rumah",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "宅",
+      "配",
+      "便"
+    ]
+  },
+  {
+    "id": "n4-l46-006",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 46,
+    "section": "kotoba",
+    "kanji": "原因",
+    "kanji_variants": [
+      "原因"
+    ],
+    "reading": "げんいん",
+    "dictionary_form": null,
+    "meaning_id": "penyebab",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "原",
+      "因"
+    ]
+  },
+  {
+    "id": "n4-l46-007",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 46,
+    "section": "kotoba",
+    "kanji": "注射",
+    "kanji_variants": [
+      "注射"
+    ],
+    "reading": "ちゅうしゃ",
+    "dictionary_form": null,
+    "meaning_id": "suntikan",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "注",
+      "射"
+    ]
+  },
+  {
+    "id": "n4-l46-008",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 46,
+    "section": "kotoba",
+    "kanji": "食欲",
+    "kanji_variants": [
+      "食欲"
+    ],
+    "reading": "しょくよく",
+    "dictionary_form": null,
+    "meaning_id": "nafsu makan",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "食",
+      "欲"
+    ]
+  },
+  {
+    "id": "n4-l46-009",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 46,
+    "section": "kaiwa",
+    "kanji": "冷蔵庫",
+    "kanji_variants": [
+      "冷蔵庫"
+    ],
+    "reading": "れいぞうこ",
+    "dictionary_form": null,
+    "meaning_id": "kulkas",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": true,
+    "kanji_chars": [
+      "冷",
+      "蔵",
+      "庫"
+    ]
+  },
+  {
+    "id": "n4-l46-010",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 46,
+    "section": "kaiwa",
+    "kanji": "修理センター",
+    "kanji_variants": [
+      "修理センター"
+    ],
+    "reading": "しゅうりセンター",
+    "dictionary_form": null,
+    "meaning_id": "pusat perbaikan",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "修",
+      "理"
+    ]
+  },
+  {
+    "id": "n4-l47-001",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 47,
+    "section": "kotoba",
+    "kanji": "集まります",
+    "kanji_variants": [
+      "集まります"
+    ],
+    "reading": "あつまります",
+    "dictionary_form": "集まる",
+    "meaning_id": "berkumpul [orang]",
+    "context_hint": "[人が~]",
+    "word_type": "verb_1",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "集"
+    ]
+  },
+  {
+    "id": "n4-l47-002",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 47,
+    "section": "kotoba",
+    "kanji": "別れます",
+    "kanji_variants": [
+      "別れます"
+    ],
+    "reading": "わかれます",
+    "dictionary_form": "別れる",
+    "meaning_id": "berpisah [orang]",
+    "context_hint": "[人が~]",
+    "word_type": "verb_2",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "別"
+    ]
+  },
+  {
+    "id": "n4-l47-003",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 47,
+    "section": "kotoba",
+    "kanji": "長生きします",
+    "kanji_variants": [
+      "長生きします"
+    ],
+    "reading": "ながいきします",
+    "dictionary_form": "長生きする",
+    "meaning_id": "berumur panjang",
+    "context_hint": null,
+    "word_type": "verb_3",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "長",
+      "生"
+    ]
+  },
+  {
+    "id": "n4-l47-004",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 47,
+    "section": "kotoba",
+    "kanji": "厳しい",
+    "kanji_variants": [
+      "厳しい"
+    ],
+    "reading": "きびしい",
+    "dictionary_form": null,
+    "meaning_id": "ketat, tegas, keras",
+    "context_hint": null,
+    "word_type": "adj_i",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "厳"
+    ]
+  },
+  {
+    "id": "n4-l47-006",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 47,
+    "section": "kotoba",
+    "kanji": "怖い",
+    "kanji_variants": [
+      "怖い"
+    ],
+    "reading": "こわい",
+    "dictionary_form": null,
+    "meaning_id": "takut, menakutkan",
+    "context_hint": null,
+    "word_type": "adj_i",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "怖"
+    ]
+  },
+  {
+    "id": "n4-l47-007",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 47,
+    "section": "kotoba",
+    "kanji": "実験",
+    "kanji_variants": [
+      "実験"
+    ],
+    "reading": "じっけん",
+    "dictionary_form": null,
+    "meaning_id": "eksperimen, percobaan",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "実",
+      "験"
+    ]
+  },
+  {
+    "id": "n4-l47-008",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 47,
+    "section": "kotoba",
+    "kanji": "人口",
+    "kanji_variants": [
+      "人口"
+    ],
+    "reading": "じんこう",
+    "dictionary_form": null,
+    "meaning_id": "jumlah penduduk, populasi",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "人",
+      "口"
+    ]
+  },
+  {
+    "id": "n4-l47-009",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 47,
+    "section": "kotoba",
+    "kanji": "科学",
+    "kanji_variants": [
+      "科学"
+    ],
+    "reading": "かがく",
+    "dictionary_form": null,
+    "meaning_id": "ilmu pengetahuan, sains",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "科",
+      "学"
+    ]
+  },
+  {
+    "id": "n4-l47-010",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 47,
+    "section": "kotoba",
+    "kanji": "医学",
+    "kanji_variants": [
+      "医学"
+    ],
+    "reading": "いがく",
+    "dictionary_form": null,
+    "meaning_id": "ilmu kedokteran",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "医",
+      "学"
+    ]
+  },
+  {
+    "id": "n4-l47-011",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 47,
+    "section": "kotoba",
+    "kanji": "文学",
+    "kanji_variants": [
+      "文学"
+    ],
+    "reading": "ぶんがく",
+    "dictionary_form": null,
+    "meaning_id": "ilmu sastra",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "文",
+      "学"
+    ]
+  },
+  {
+    "id": "n4-l47-012",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 47,
+    "section": "kotoba",
+    "kanji": "婚約します",
+    "kanji_variants": [
+      "婚約します"
+    ],
+    "reading": "こんやくします",
+    "dictionary_form": "婚約する",
+    "meaning_id": "bertunangan",
+    "context_hint": null,
+    "word_type": "verb_3",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "婚",
+      "約"
+    ]
+  },
+  {
+    "id": "n4-l47-013",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 47,
+    "section": "kotoba",
+    "kanji": "相手",
+    "kanji_variants": [
+      "相手"
+    ],
+    "reading": "あいて",
+    "dictionary_form": null,
+    "meaning_id": "pasangan, lawan bicara",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "相",
+      "手"
+    ]
+  },
+  {
+    "id": "n4-l47-014",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 47,
+    "section": "kotoba",
+    "kanji": "知り合います",
+    "kanji_variants": [
+      "知り合います"
+    ],
+    "reading": "しりあいます",
+    "dictionary_form": "知り合う",
+    "meaning_id": "saling berkenalan",
+    "context_hint": null,
+    "word_type": "verb_1",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "知",
+      "合"
+    ]
+  },
+  {
+    "id": "n4-l48-001",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 48,
+    "section": "kotoba",
+    "kanji": "降ろします",
+    "kanji_variants": [
+      "降ろします"
+    ],
+    "reading": "おろします",
+    "dictionary_form": "降ろす",
+    "meaning_id": "menurunkan",
+    "context_hint": null,
+    "word_type": "verb_1",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "降"
+    ]
+  },
+  {
+    "id": "n4-l48-002",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 48,
+    "section": "kotoba",
+    "kanji": "届けます",
+    "kanji_variants": [
+      "届けます"
+    ],
+    "reading": "とどけます",
+    "dictionary_form": "届ける",
+    "meaning_id": "mengantarkan",
+    "context_hint": null,
+    "word_type": "verb_2",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "届"
+    ]
+  },
+  {
+    "id": "n4-l48-003",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 48,
+    "section": "kotoba",
+    "kanji": "世話をします",
+    "kanji_variants": [
+      "世話をします"
+    ],
+    "reading": "せわをします",
+    "dictionary_form": "世話をする",
+    "meaning_id": "merawat, mengurus",
+    "context_hint": null,
+    "word_type": "verb_3",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "世",
+      "話"
+    ]
+  },
+  {
+    "id": "n4-l48-004",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 48,
+    "section": "kotoba",
+    "kanji": "録音します",
+    "kanji_variants": [
+      "録音します"
+    ],
+    "reading": "ろくおんします",
+    "dictionary_form": "録音する",
+    "meaning_id": "merekam suara",
+    "context_hint": null,
+    "word_type": "verb_3",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "録",
+      "音"
+    ]
+  },
+  {
+    "id": "n4-l48-005",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 48,
+    "section": "kotoba",
+    "kanji": "楽しみます",
+    "kanji_variants": [
+      "楽しみます"
+    ],
+    "reading": "たのしみます",
+    "dictionary_form": "楽しむ",
+    "meaning_id": "menikmati",
+    "context_hint": null,
+    "word_type": "verb_1",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "楽"
+    ]
+  },
+  {
+    "id": "n4-l48-006",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 48,
+    "section": "kotoba",
+    "kanji": "自由",
+    "kanji_variants": [
+      "自由"
+    ],
+    "reading": "じゆう",
+    "dictionary_form": null,
+    "meaning_id": "bebas, kebebasan",
+    "context_hint": "[な]",
+    "word_type": "adj_na",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "自",
+      "由"
+    ]
+  },
+  {
+    "id": "n4-l48-007",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 48,
+    "section": "kotoba",
+    "kanji": "塾",
+    "kanji_variants": [
+      "塾"
+    ],
+    "reading": "じゅく",
+    "dictionary_form": null,
+    "meaning_id": "tempat les / bimbingan belajar",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "塾"
+    ]
+  },
+  {
+    "id": "n4-l48-008",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 48,
+    "section": "kotoba",
+    "kanji": "生徒",
+    "kanji_variants": [
+      "生徒"
+    ],
+    "reading": "せいと",
+    "dictionary_form": null,
+    "meaning_id": "murid, siswa",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "生",
+      "徒"
+    ]
+  },
+  {
+    "id": "n4-l48-009",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 48,
+    "section": "kotoba",
+    "kanji": "書道",
+    "kanji_variants": [
+      "書道"
+    ],
+    "reading": "しょどう",
+    "dictionary_form": null,
+    "meaning_id": "kaligrafi Jepang",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "書",
+      "道"
+    ]
+  },
+  {
+    "id": "n4-l48-010",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 48,
+    "section": "kotoba",
+    "kanji": "営業",
+    "kanji_variants": [
+      "営業"
+    ],
+    "reading": "えいぎょう",
+    "dictionary_form": null,
+    "meaning_id": "bisnis, penjualan",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "営",
+      "業"
+    ]
+  },
+  {
+    "id": "n4-l48-011",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 48,
+    "section": "kaiwa",
+    "kanji": "休暇",
+    "kanji_variants": [
+      "休暇"
+    ],
+    "reading": "きゅうか",
+    "dictionary_form": null,
+    "meaning_id": "cuti, liburan",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "休",
+      "暇"
+    ]
+  },
+  {
+    "id": "n4-l49-001",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 49,
+    "section": "kotoba",
+    "kanji": "利用します",
+    "kanji_variants": [
+      "利用します"
+    ],
+    "reading": "りようします",
+    "dictionary_form": "利用する",
+    "meaning_id": "memanfaatkan, menggunakan",
+    "context_hint": null,
+    "word_type": "verb_3",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "利",
+      "用"
+    ]
+  },
+  {
+    "id": "n4-l49-002",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 49,
+    "section": "kotoba",
+    "kanji": "勤めます",
+    "kanji_variants": [
+      "勤めます"
+    ],
+    "reading": "つとめます",
+    "dictionary_form": "勤める",
+    "meaning_id": "bekerja [di perusahaan]",
+    "context_hint": "[会社に~]",
+    "word_type": "verb_2",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "勤"
+    ]
+  },
+  {
+    "id": "n4-l49-003",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 49,
+    "section": "kotoba",
+    "kanji": "掛けます",
+    "kanji_variants": [
+      "掛けます"
+    ],
+    "reading": "かけます",
+    "dictionary_form": "掛ける",
+    "meaning_id": "duduk [di kursi] (sopan)",
+    "context_hint": "[いすに~]",
+    "word_type": "verb_2",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "掛"
+    ]
+  },
+  {
+    "id": "n4-l49-004",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 49,
+    "section": "kotoba",
+    "kanji": "過ごします",
+    "kanji_variants": [
+      "過ごします"
+    ],
+    "reading": "すごします",
+    "dictionary_form": "過ごす",
+    "meaning_id": "menghabiskan waktu",
+    "context_hint": null,
+    "word_type": "verb_1",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "過"
+    ]
+  },
+  {
+    "id": "n4-l49-005",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 49,
+    "section": "kotoba",
+    "kanji": "旅館",
+    "kanji_variants": [
+      "旅館"
+    ],
+    "reading": "りょかん",
+    "dictionary_form": null,
+    "meaning_id": "penginapan tradisional Jepang",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "旅",
+      "館"
+    ]
+  },
+  {
+    "id": "n4-l49-006",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 49,
+    "section": "kotoba",
+    "kanji": "会場",
+    "kanji_variants": [
+      "会場"
+    ],
+    "reading": "かいじょう",
+    "dictionary_form": null,
+    "meaning_id": "tempat acara, aula",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "会",
+      "場"
+    ]
+  },
+  {
+    "id": "n4-l49-007",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 49,
+    "section": "kotoba",
+    "kanji": "熱",
+    "kanji_variants": [
+      "熱"
+    ],
+    "reading": "ねつ",
+    "dictionary_form": null,
+    "meaning_id": "semangat / demam",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": true,
+    "kanji_chars": [
+      "熱"
+    ]
+  },
+  {
+    "id": "n4-l49-008",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 49,
+    "section": "kotoba",
+    "kanji": "奥様",
+    "kanji_variants": [
+      "奥様"
+    ],
+    "reading": "おくさま",
+    "dictionary_form": null,
+    "meaning_id": "istri (sangat sopan)",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "奥",
+      "様"
+    ]
+  },
+  {
+    "id": "n4-l49-009",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 49,
+    "section": "kotoba",
+    "kanji": "部長",
+    "kanji_variants": [
+      "部長"
+    ],
+    "reading": "ぶちょう",
+    "dictionary_form": null,
+    "meaning_id": "kepala bagian / manajer",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "部",
+      "長"
+    ]
+  },
+  {
+    "id": "n4-l49-010",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 49,
+    "section": "kotoba",
+    "kanji": "課長",
+    "kanji_variants": [
+      "課長"
+    ],
+    "reading": "かちょう",
+    "dictionary_form": null,
+    "meaning_id": "kepala seksi",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "課",
+      "長"
+    ]
+  },
+  {
+    "id": "n4-l49-011",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 49,
+    "section": "kotoba",
+    "kanji": "社長",
+    "kanji_variants": [
+      "社長"
+    ],
+    "reading": "しゃちょう",
+    "dictionary_form": null,
+    "meaning_id": "direktur utama",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "社",
+      "長"
+    ]
+  },
+  {
+    "id": "n4-l49-012",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 49,
+    "section": "yomimono",
+    "kanji": "研究者",
+    "kanji_variants": [
+      "研究者"
+    ],
+    "reading": "けんきゅうしゃ",
+    "dictionary_form": null,
+    "meaning_id": "peneliti",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": true,
+    "kanji_chars": [
+      "研",
+      "究",
+      "者"
+    ]
+  },
+  {
+    "id": "n4-l50-001",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 50,
+    "section": "kotoba",
+    "kanji": "参ります",
+    "kanji_variants": [
+      "参ります"
+    ],
+    "reading": "まいります",
+    "dictionary_form": "参る",
+    "meaning_id": "pergi, datang (merendah/kenjougo)",
+    "context_hint": null,
+    "word_type": "verb_1",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "参"
+    ]
+  },
+  {
+    "id": "n4-l50-002",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 50,
+    "section": "kotoba",
+    "kanji": "申します",
+    "kanji_variants": [
+      "申します"
+    ],
+    "reading": "もうします",
+    "dictionary_form": "申す",
+    "meaning_id": "bernama, berkata (merendah/kenjougo)",
+    "context_hint": null,
+    "word_type": "verb_1",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "申"
+    ]
+  },
+  {
+    "id": "n4-l50-003",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 50,
+    "section": "kotoba",
+    "kanji": "拝見します",
+    "kanji_variants": [
+      "拝見します"
+    ],
+    "reading": "はいけんします",
+    "dictionary_form": "拝見する",
+    "meaning_id": "melihat (merendah/kenjougo)",
+    "context_hint": null,
+    "word_type": "verb_3",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "拝",
+      "見"
+    ]
+  },
+  {
+    "id": "n4-l50-004",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 50,
+    "section": "kotoba",
+    "kanji": "伺います",
+    "kanji_variants": [
+      "伺います"
+    ],
+    "reading": "うかがいます",
+    "dictionary_form": "伺う",
+    "meaning_id": "bertanya, berkunjung (merendah/kenjougo)",
+    "context_hint": null,
+    "word_type": "verb_1",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "伺"
+    ]
+  },
+  {
+    "id": "n4-l50-005",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 50,
+    "section": "kotoba",
+    "kanji": "緊張します",
+    "kanji_variants": [
+      "緊張します"
+    ],
+    "reading": "きんちょうします",
+    "dictionary_form": "緊張する",
+    "meaning_id": "gugup, tegang",
+    "context_hint": null,
+    "word_type": "verb_3",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "緊",
+      "張"
+    ]
+  },
+  {
+    "id": "n4-l50-006",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 50,
+    "section": "kotoba",
+    "kanji": "放送します",
+    "kanji_variants": [
+      "放送します"
+    ],
+    "reading": "ほうそうします",
+    "dictionary_form": "放送する",
+    "meaning_id": "menyiarkan",
+    "context_hint": null,
+    "word_type": "verb_3",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "放",
+      "送"
+    ]
+  },
+  {
+    "id": "n4-l50-007",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 50,
+    "section": "kotoba",
+    "kanji": "賞金",
+    "kanji_variants": [
+      "賞金"
+    ],
+    "reading": "しょうきん",
+    "dictionary_form": null,
+    "meaning_id": "uang hadiah",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "賞",
+      "金"
+    ]
+  },
+  {
+    "id": "n4-l50-008",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 50,
+    "section": "kotoba",
+    "kanji": "自然",
+    "kanji_variants": [
+      "自然"
+    ],
+    "reading": "しぜん",
+    "dictionary_form": null,
+    "meaning_id": "alam",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "自",
+      "然"
+    ]
+  },
+  {
+    "id": "n4-l50-009",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 50,
+    "section": "kotoba",
+    "kanji": "夢",
+    "kanji_variants": [
+      "夢"
+    ],
+    "reading": "ゆめ",
+    "dictionary_form": null,
+    "meaning_id": "mimpi, cita-cita",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "夢"
+    ]
+  },
+  {
+    "id": "n4-l50-010",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 50,
+    "section": "yomimono",
+    "kanji": "感謝",
+    "kanji_variants": [
+      "感謝"
+    ],
+    "reading": "かんしゃ",
+    "dictionary_form": null,
+    "meaning_id": "rasa terima kasih",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "感",
+      "謝"
+    ]
+  },
+  {
+    "id": "n4-l50-011",
+    "book": 2,
+    "jlpt_level": "N4",
+    "lesson": 50,
+    "section": "yomimono",
+    "kanji": "卒業",
+    "kanji_variants": [
+      "卒業"
+    ],
+    "reading": "そつぎょう",
+    "dictionary_form": null,
+    "meaning_id": "kelulusan",
+    "context_hint": null,
+    "word_type": "noun",
+    "is_proper_noun": false,
+    "is_starred": false,
+    "kanji_chars": [
+      "卒",
+      "業"
+    ]
+  }
+]

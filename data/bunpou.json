@@ -1,0 +1,3948 @@
+{
+  "sentences": [
+    {
+      "id": "bs-01-1",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 1,
+      "pattern": "N1 は N2 です",
+      "jp": "私は会社員です。",
+      "kana": "わたしは かいしゃいんです。",
+      "id_text": "Saya adalah pegawai perusahaan.",
+      "chunks_jp": [
+        "私は",
+        "会社員",
+        "です"
+      ],
+      "chunks_id": [
+        "Saya",
+        "adalah",
+        "pegawai perusahaan"
+      ],
+      "note": "Pola dasar 「A は B です」 menyatakan identitas atau status subjek A."
+    },
+    {
+      "id": "bs-01-2",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 1,
+      "pattern": "N1 は N2 じゃありません",
+      "jp": "サントスさんは学生じゃありません。",
+      "kana": "サントスさんは がくせいじゃありません。",
+      "id_text": "Saudara Santos bukan mahasiswa.",
+      "chunks_jp": [
+        "サントスさんは",
+        "学生",
+        "じゃありません"
+      ],
+      "chunks_id": [
+        "Saudara Santos",
+        "bukan",
+        "mahasiswa"
+      ],
+      "note": "「じゃありません」 adalah bentuk negatif sopan dari 「です」."
+    },
+    {
+      "id": "bs-02-1",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 2,
+      "pattern": "これは N です",
+      "jp": "これは日本語の辞書です。",
+      "kana": "これは にほんごの じしょです。",
+      "id_text": "Ini adalah kamus bahasa Jepang.",
+      "chunks_jp": [
+        "これは",
+        "日本語の",
+        "辞書",
+        "です"
+      ],
+      "chunks_id": [
+        "Ini adalah",
+        "kamus",
+        "bahasa Jepang"
+      ],
+      "note": "「これ」 menunjuk benda dekat pembicara, dan 「の」 menghubungkan dua kata benda."
+    },
+    {
+      "id": "bs-02-2",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 2,
+      "pattern": "この N は 〜 です",
+      "jp": "この傘は私のです。",
+      "kana": "このかさは わたしのです。",
+      "id_text": "Payung ini milik saya.",
+      "chunks_jp": [
+        "この傘は",
+        "私の",
+        "です"
+      ],
+      "chunks_id": [
+        "Payung ini",
+        "milik",
+        "saya"
+      ],
+      "note": "「この + kata benda」 menunjuk benda spesifik di dekat pembicara; 「私の」 berarti milik saya."
+    },
+    {
+      "id": "bs-03-1",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 3,
+      "pattern": "ここは N です",
+      "jp": "ここは会議室です。",
+      "kana": "ここは かいぎしつです。",
+      "id_text": "Di sini adalah ruang rapat.",
+      "chunks_jp": [
+        "ここは",
+        "会議室",
+        "です"
+      ],
+      "chunks_id": [
+        "Di sini",
+        "adalah",
+        "ruang rapat"
+      ],
+      "note": "「ここ」 menunjuk tempat pembicara berada saat ini."
+    },
+    {
+      "id": "bs-03-2",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 3,
+      "pattern": "N は いくらですか",
+      "jp": "この靴はいくらですか。",
+      "kana": "このくつは いくらですか。",
+      "id_text": "Berapa harga sepatu ini?",
+      "chunks_jp": [
+        "この靴は",
+        "いくら",
+        "ですか"
+      ],
+      "chunks_id": [
+        "Berapa",
+        "harga",
+        "sepatu ini?"
+      ],
+      "note": "「いくらですか」 digunakan untuk menanyakan harga suatu barang."
+    },
+    {
+      "id": "bs-04-1",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 4,
+      "pattern": "V ます / 時間 に V",
+      "jp": "毎朝六時に起きます。",
+      "kana": "まいあさ ろくじに おきます。",
+      "id_text": "Setiap pagi saya bangun pukul enam.",
+      "chunks_jp": [
+        "毎朝",
+        "六時に",
+        "起きます"
+      ],
+      "chunks_id": [
+        "Setiap pagi",
+        "saya bangun",
+        "pukul enam"
+      ],
+      "note": "Partikel 「に」 menandai titik waktu pasti seperti jam."
+    },
+    {
+      "id": "bs-04-2",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 4,
+      "pattern": "N1 から N2 まで",
+      "jp": "銀行は九時から三時までです。",
+      "kana": "ぎんこうは くじから さんじまでです。",
+      "id_text": "Bank buka dari pukul sembilan sampai pukul tiga.",
+      "chunks_jp": [
+        "銀行は",
+        "九時から",
+        "三時まで",
+        "です"
+      ],
+      "chunks_id": [
+        "Bank buka",
+        "dari pukul sembilan",
+        "sampai pukul tiga"
+      ],
+      "note": "「から」 menyatakan titik mulai dan 「まで」 menyatakan titik akhir waktu."
+    },
+    {
+      "id": "bs-05-1",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 5,
+      "pattern": "場所 へ 行きます",
+      "jp": "明日京都へ行きます。",
+      "kana": "あした きょうとへ いきます。",
+      "id_text": "Besok saya pergi ke Kyoto.",
+      "chunks_jp": [
+        "明日",
+        "京都へ",
+        "行きます"
+      ],
+      "chunks_id": [
+        "Besok",
+        "saya pergi",
+        "ke Kyoto"
+      ],
+      "note": "Partikel 「へ」 menunjukkan arah tujuan dengan kata kerja perpindahan seperti 行きます."
+    },
+    {
+      "id": "bs-05-2",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 5,
+      "pattern": "交通手段 で 行きます",
+      "jp": "電車で会社へ行きます。",
+      "kana": "でんしゃで かいしゃへ いきます。",
+      "id_text": "Saya pergi ke kantor naik kereta.",
+      "chunks_jp": [
+        "電車で",
+        "会社へ",
+        "行きます"
+      ],
+      "chunks_id": [
+        "Saya pergi",
+        "ke kantor",
+        "naik kereta"
+      ],
+      "note": "Partikel 「で」 menyatakan alat transportasi yang dipakai."
+    },
+    {
+      "id": "bs-06-1",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 6,
+      "pattern": "N を V ます",
+      "jp": "毎朝パンを食べます。",
+      "kana": "まいあさ パンを たべます。",
+      "id_text": "Setiap pagi saya makan roti.",
+      "chunks_jp": [
+        "毎朝",
+        "パンを",
+        "食べます"
+      ],
+      "chunks_id": [
+        "Setiap pagi",
+        "saya makan",
+        "roti"
+      ],
+      "note": "Partikel 「を」 menandai objek langsung dari kata kerja transitif."
+    },
+    {
+      "id": "bs-06-2",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 6,
+      "pattern": "場所 で V ます",
+      "jp": "駅で新聞を買います。",
+      "kana": "えきで しんぶんを かいます。",
+      "id_text": "Saya membeli koran di stasiun.",
+      "chunks_jp": [
+        "駅で",
+        "新聞を",
+        "買います"
+      ],
+      "chunks_id": [
+        "Saya membeli",
+        "koran",
+        "di stasiun"
+      ],
+      "note": "Partikel 「で」 menunjukkan lokasi terjadinya suatu aktivitas."
+    },
+    {
+      "id": "bs-07-1",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 7,
+      "pattern": "道具 で V ます",
+      "jp": "はしでご飯を食べます。",
+      "kana": "はしで ごはんを たべます。",
+      "id_text": "Saya makan nasi dengan sumpit.",
+      "chunks_jp": [
+        "はしで",
+        "ご飯を",
+        "食べます"
+      ],
+      "chunks_id": [
+        "Saya makan",
+        "nasi",
+        "dengan sumpit"
+      ],
+      "note": "Partikel 「で」 juga dipakai untuk menyatakan alat atau cara melakukan tindakan."
+    },
+    {
+      "id": "bs-07-2",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 7,
+      "pattern": "人 に N を あげます",
+      "jp": "友達に花をあげました。",
+      "kana": "ともだちに はなを あげました。",
+      "id_text": "Saya memberi bunga kepada teman.",
+      "chunks_jp": [
+        "友達に",
+        "花を",
+        "あげました"
+      ],
+      "chunks_id": [
+        "Saya memberi",
+        "bunga",
+        "kepada teman"
+      ],
+      "note": "Partikel 「に」 menandai penerima pada kata kerja memberi 「あげます」."
+    },
+    {
+      "id": "bs-08-1",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 8,
+      "pattern": "い形容詞 です",
+      "jp": "日本の食べ物はとてもおいしいです。",
+      "kana": "にほんの たべものは とても おいしいです。",
+      "id_text": "Makanan Jepang sangat enak.",
+      "chunks_jp": [
+        "日本の",
+        "食べ物は",
+        "とても",
+        "おいしいです"
+      ],
+      "chunks_id": [
+        "Makanan Jepang",
+        "sangat",
+        "enak"
+      ],
+      "note": "Kata sifat-i langsung diikuti 「です」 dalam kalimat positif sopan."
+    },
+    {
+      "id": "bs-08-2",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 8,
+      "pattern": "な形容詞 じゃありません",
+      "jp": "この町はあまり静かじゃありません。",
+      "kana": "このまちは あまり しずかじゃありません。",
+      "id_text": "Kota ini tidak begitu tenang.",
+      "chunks_jp": [
+        "この町は",
+        "あまり",
+        "静か",
+        "じゃありません"
+      ],
+      "chunks_id": [
+        "Kota ini",
+        "tidak begitu",
+        "tenang"
+      ],
+      "note": "「あまり」 selalu berpasangan dengan bentuk negatif yang berarti 'tidak begitu'."
+    },
+    {
+      "id": "bs-09-1",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 9,
+      "pattern": "N が 好きです",
+      "jp": "私は日本料理が好きです。",
+      "kana": "わたしは にほんりょうりが すきです。",
+      "id_text": "Saya suka masakan Jepang.",
+      "chunks_jp": [
+        "私は",
+        "日本料理が",
+        "好きです"
+      ],
+      "chunks_id": [
+        "Saya suka",
+        "masakan",
+        "Jepang"
+      ],
+      "note": "Objek kesukaan atau kemampuan menggunakan partikel 「が」, bukan 「を」."
+    },
+    {
+      "id": "bs-09-2",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 9,
+      "pattern": "〜から (Alasan)",
+      "jp": "時間がありませんから、新聞を読みません。",
+      "kana": "じかんが ありませんから、しんぶんを よみません。",
+      "id_text": "Karena tidak ada waktu, saya tidak membaca koran.",
+      "chunks_jp": [
+        "時間が",
+        "ありませんから、",
+        "新聞を",
+        "読みません"
+      ],
+      "chunks_id": [
+        "Karena tidak ada waktu,",
+        "saya tidak",
+        "membaca koran"
+      ],
+      "note": "「から」 di akhir klausa pertama menyatakan alasan atau sebab."
+    },
+    {
+      "id": "bs-10-1",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 10,
+      "pattern": "場所 に 物 が あります",
+      "jp": "机の上に写真があります。",
+      "kana": "つくえの うえに しゃしんが あります。",
+      "id_text": "Di atas meja ada foto.",
+      "chunks_jp": [
+        "机の上に",
+        "写真が",
+        "あります"
+      ],
+      "chunks_id": [
+        "Di atas meja",
+        "ada",
+        "foto"
+      ],
+      "note": "「あります」 dipakai untuk keberadaan benda mati, dengan lokasi ditandai 「に」."
+    },
+    {
+      "id": "bs-10-2",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 10,
+      "pattern": "場所 に 人/動物 が います",
+      "jp": "庭に猫がいます。",
+      "kana": "にわに ねこが います。",
+      "id_text": "Di halaman ada kucing.",
+      "chunks_jp": [
+        "庭に",
+        "猫が",
+        "います"
+      ],
+      "chunks_id": [
+        "Di halaman",
+        "ada",
+        "kucing"
+      ],
+      "note": "「います」 dipakai untuk keberadaan makhluk hidup (orang dan hewan)."
+    },
+    {
+      "id": "bs-11-1",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 11,
+      "pattern": "数量詞 (Satuan)",
+      "jp": "りんごを四つ買いました。",
+      "kana": "りんごを よっつ かいました。",
+      "id_text": "Saya membeli empat buah apel.",
+      "chunks_jp": [
+        "りんごを",
+        "四つ",
+        "買いました"
+      ],
+      "chunks_id": [
+        "Saya membeli",
+        "empat buah",
+        "apel"
+      ],
+      "note": "Kata bilangan satuan seperti 「四つ」 diletakkan sebelum kata kerja tanpa partikel."
+    },
+    {
+      "id": "bs-11-2",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 11,
+      "pattern": "期間 ぐらい",
+      "jp": "日本に一年ぐらいいます。",
+      "kana": "にほんに いちねんぐらい います。",
+      "id_text": "Saya berada di Jepang kira-kira satu tahun.",
+      "chunks_jp": [
+        "日本に",
+        "一年ぐらい",
+        "います"
+      ],
+      "chunks_id": [
+        "Saya berada",
+        "di Jepang",
+        "kira-kira satu tahun"
+      ],
+      "note": "「ぐらい」 di belakang durasi menyatakan perkiraan ('kira-kira')."
+    },
+    {
+      "id": "bs-12-1",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 12,
+      "pattern": "N1 は N2 より Adj です",
+      "jp": "新幹線は飛行機より安いです。",
+      "kana": "しんかんせんは ひこうきより やすいです。",
+      "id_text": "Shinkansen lebih murah daripada pesawat.",
+      "chunks_jp": [
+        "新幹線は",
+        "飛行機より",
+        "安いです"
+      ],
+      "chunks_id": [
+        "Shinkansen",
+        "lebih murah",
+        "daripada pesawat"
+      ],
+      "note": "「A は B より Adj」 membandingkan dua hal: A lebih ... daripada B."
+    },
+    {
+      "id": "bs-12-2",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 12,
+      "pattern": "N の中で 何 が 一番 Adj",
+      "jp": "季節の中で春が一番好きです。",
+      "kana": "きせつの なかで はるが いちばん すきです。",
+      "id_text": "Di antara musim-musim, saya paling suka musim semi.",
+      "chunks_jp": [
+        "季節の中で",
+        "春が",
+        "一番",
+        "好きです"
+      ],
+      "chunks_id": [
+        "Di antara musim-musim,",
+        "saya paling suka",
+        "musim semi"
+      ],
+      "note": "「〜の中で ... が一番」 menyatakan tingkat paling (superlatif)."
+    },
+    {
+      "id": "bs-13-1",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 13,
+      "pattern": "N が 欲しいです",
+      "jp": "私は新しいカメラが欲しいです。",
+      "kana": "わたしは あたらしい カメラが ほしいです。",
+      "id_text": "Saya ingin kamera baru.",
+      "chunks_jp": [
+        "私は",
+        "新しい",
+        "カメラが",
+        "欲しいです"
+      ],
+      "chunks_id": [
+        "Saya ingin",
+        "kamera",
+        "baru"
+      ],
+      "note": "「欲しいです」 menyatakan keinginan memiliki benda; objeknya memakai 「が」."
+    },
+    {
+      "id": "bs-13-2",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 13,
+      "pattern": "V たいです",
+      "jp": "私は日本へ旅行に行きたいです。",
+      "kana": "わたしは にほんへ りょこうに いきたいです。",
+      "id_text": "Saya ingin pergi berwisata ke Jepang.",
+      "chunks_jp": [
+        "私は",
+        "日本へ",
+        "旅行に",
+        "行きたいです"
+      ],
+      "chunks_id": [
+        "Saya ingin",
+        "pergi berwisata",
+        "ke Jepang"
+      ],
+      "note": "「V-masu + たいです」 menyatakan keinginan melakukan aksi; 「に」 menandai tujuan pergi."
+    },
+    {
+      "id": "bs-14-1",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 14,
+      "pattern": "V てください",
+      "jp": "ここに名前を書いてください。",
+      "kana": "ここに なまえを かいてください。",
+      "id_text": "Tolong tulis nama di sini.",
+      "chunks_jp": [
+        "ここに",
+        "名前を",
+        "書いて",
+        "ください"
+      ],
+      "chunks_id": [
+        "Tolong",
+        "tulis nama",
+        "di sini"
+      ],
+      "note": "「V-て + ください」 dipakai untuk meminta atau mempersilakan secara sopan."
+    },
+    {
+      "id": "bs-14-2",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 14,
+      "pattern": "V ています (Sedang)",
+      "jp": "今雨が降っています。",
+      "kana": "いま あめが ふっています。",
+      "id_text": "Sekarang sedang turun hujan.",
+      "chunks_jp": [
+        "今",
+        "雨が",
+        "降っています"
+      ],
+      "chunks_id": [
+        "Sekarang",
+        "sedang",
+        "turun hujan"
+      ],
+      "note": "「V-て + います」 menyatakan aktivitas yang sedang berlangsung saat ini."
+    },
+    {
+      "id": "bs-15-1",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 15,
+      "pattern": "V てもいいですか",
+      "jp": "ここで写真を撮ってもいいですか。",
+      "kana": "ここで しゃしんを とってもいいですか。",
+      "id_text": "Bolehkah saya mengambil foto di sini?",
+      "chunks_jp": [
+        "ここで",
+        "写真を",
+        "撮っても",
+        "いいですか"
+      ],
+      "chunks_id": [
+        "Bolehkah saya",
+        "mengambil foto",
+        "di sini?"
+      ],
+      "note": "「V-て + もいいですか」 digunakan untuk meminta izin."
+    },
+    {
+      "id": "bs-15-2",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 15,
+      "pattern": "V てはいけません",
+      "jp": "ここでたばこを吸ってはいけません。",
+      "kana": "ここで たばこを すっては いけません。",
+      "id_text": "Di sini tidak boleh merokok.",
+      "chunks_jp": [
+        "ここで",
+        "たばこを",
+        "吸っては",
+        "いけません"
+      ],
+      "chunks_id": [
+        "Di sini",
+        "tidak boleh",
+        "merokok"
+      ],
+      "note": "「V-て + はいけません」 menyatakan larangan."
+    },
+    {
+      "id": "bs-16-1",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 16,
+      "pattern": "V1 て、V2 ます",
+      "jp": "朝起きて、コーヒーを飲みます。",
+      "kana": "あさ おきて、コーヒーを のみます。",
+      "id_text": "Pagi bangun tidur, lalu minum kopi.",
+      "chunks_jp": [
+        "朝",
+        "起きて、",
+        "コーヒーを",
+        "飲みます"
+      ],
+      "chunks_id": [
+        "Pagi bangun tidur,",
+        "lalu",
+        "minum kopi"
+      ],
+      "note": "Bentuk 「V-て」 menghubungkan dua atau lebih kegiatan secara berurutan."
+    },
+    {
+      "id": "bs-16-2",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 16,
+      "pattern": "V1 てから、V2",
+      "jp": "仕事が終わってから、食事に行きます。",
+      "kana": "しごとが おわってから、しょくじに いきます。",
+      "id_text": "Setelah pekerjaan selesai, saya pergi makan.",
+      "chunks_jp": [
+        "仕事が",
+        "終わってから、",
+        "食事に",
+        "行きます"
+      ],
+      "chunks_id": [
+        "Setelah pekerjaan selesai,",
+        "saya pergi",
+        "makan"
+      ],
+      "note": "「V-てから」 menegaskan aksi kedua dilakukan setelah aksi pertama tuntas."
+    },
+    {
+      "id": "bs-17-1",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 17,
+      "pattern": "V ないでください",
+      "jp": "ここで写真を撮らないでください。",
+      "kana": "ここで しゃしんを とらないでください。",
+      "id_text": "Tolong jangan mengambil foto di sini.",
+      "chunks_jp": [
+        "ここで",
+        "写真を",
+        "撮らないで",
+        "ください"
+      ],
+      "chunks_id": [
+        "Tolong jangan",
+        "mengambil foto",
+        "di sini"
+      ],
+      "note": "「V-ない + でください」 dipakai untuk meminta seseorang agar tidak melakukan sesuatu."
+    },
+    {
+      "id": "bs-17-2",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 17,
+      "pattern": "V なければなりません",
+      "jp": "毎日薬を飲まなければなりません。",
+      "kana": "まいにち くすりを のまなければ なりません。",
+      "id_text": "Setiap hari saya harus minum obat.",
+      "chunks_jp": [
+        "毎日",
+        "薬を",
+        "飲まなければ",
+        "なりません"
+      ],
+      "chunks_id": [
+        "Setiap hari",
+        "saya harus",
+        "minum obat"
+      ],
+      "note": "「V-ない (tanpa い) + ければなりません」 menyatakan kewajiban ('harus')."
+    },
+    {
+      "id": "bs-18-1",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 18,
+      "pattern": "V ることができます",
+      "jp": "私は漢字を読むことができます。",
+      "kana": "わたしは かんじを よむことが できます。",
+      "id_text": "Saya bisa membaca Kanji.",
+      "chunks_jp": [
+        "私は",
+        "漢字を",
+        "読むことが",
+        "できます"
+      ],
+      "chunks_id": [
+        "Saya bisa",
+        "membaca",
+        "Kanji"
+      ],
+      "note": "「V-kamus + ことができます」 menyatakan kemampuan melakukan suatu tindakan."
+    },
+    {
+      "id": "bs-18-2",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 18,
+      "pattern": "V る前に",
+      "jp": "寝る前に本を読みます。",
+      "kana": "ねるまえに ほんを よみます。",
+      "id_text": "Sebelum tidur saya membaca buku.",
+      "chunks_jp": [
+        "寝る前に",
+        "本を",
+        "読みます"
+      ],
+      "chunks_id": [
+        "Sebelum tidur",
+        "saya membaca",
+        "buku"
+      ],
+      "note": "「V-kamus + 前に」 berarti 'sebelum melakukan V'."
+    },
+    {
+      "id": "bs-19-1",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 19,
+      "pattern": "V たことがあります",
+      "jp": "私は日本へ行ったことがあります。",
+      "kana": "わたしは にほんへ いったことが あります。",
+      "id_text": "Saya pernah pergi ke Jepang.",
+      "chunks_jp": [
+        "私は",
+        "日本へ",
+        "行ったことが",
+        "あります"
+      ],
+      "chunks_id": [
+        "Saya pernah",
+        "pergi",
+        "ke Jepang"
+      ],
+      "note": "「V-た + ことがあります」 menyatakan pengalaman di masa lalu ('pernah')."
+    },
+    {
+      "id": "bs-19-2",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 19,
+      "pattern": "V たり V たりします",
+      "jp": "休みの日は本を読んだり映画を見たりします。",
+      "kana": "やすみの ひは ほんを よんだり えいがを みたり します。",
+      "id_text": "Pada hari libur saya membaca buku, menonton film, dan lain-lain.",
+      "chunks_jp": [
+        "休みの日は",
+        "本を読んだり",
+        "映画を見たり",
+        "します"
+      ],
+      "chunks_id": [
+        "Pada hari libur",
+        "saya membaca buku,",
+        "menonton film, dll."
+      ],
+      "note": "「V-たり V-たりします」 menyebutkan beberapa contoh kegiatan secara tidak berurutan."
+    },
+    {
+      "id": "bs-20-1",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 20,
+      "pattern": "普通形 (Bentuk Biasa)",
+      "jp": "明日東京へ行く。",
+      "kana": "あした とうきょうへ いく。",
+      "id_text": "Besok pergi ke Tokyo.",
+      "chunks_jp": [
+        "明日",
+        "東京へ",
+        "行く"
+      ],
+      "chunks_id": [
+        "Besok",
+        "pergi",
+        "ke Tokyo"
+      ],
+      "note": "Bentuk biasa (futsuukei) dipakai dalam percakapan akrab sesama teman."
+    },
+    {
+      "id": "bs-20-2",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 20,
+      "pattern": "普通形 過去",
+      "jp": "きのう映画を見なかった。",
+      "kana": "きのう えいがを みなかった。",
+      "id_text": "Kemarin tidak menonton film.",
+      "chunks_jp": [
+        "きのう",
+        "映画を",
+        "見なかった"
+      ],
+      "chunks_id": [
+        "Kemarin",
+        "tidak menonton",
+        "film"
+      ],
+      "note": "「見なかった」 adalah bentuk lampau negatif biasa dari 「見ます」."
+    },
+    {
+      "id": "bs-21-1",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 21,
+      "pattern": "〜と思います",
+      "jp": "明日は雨が降ると思います。",
+      "kana": "あしたは あめが ふる と おもいます。",
+      "id_text": "Saya kira besok akan turun hujan.",
+      "chunks_jp": [
+        "明日は",
+        "雨が降る",
+        "と",
+        "思います"
+      ],
+      "chunks_id": [
+        "Saya kira",
+        "besok akan",
+        "turun hujan"
+      ],
+      "note": "「Bentuk biasa + と思います」 menyatakan dugaan atau pendapat pribadi."
+    },
+    {
+      "id": "bs-21-2",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 21,
+      "pattern": "〜と言いました",
+      "jp": "田中さんは来週休むと言いました。",
+      "kana": "たなかさんは らいしゅう やすむと いいました。",
+      "id_text": "Saudara Tanaka berkata minggu depan akan libur.",
+      "chunks_jp": [
+        "田中さんは",
+        "来週休む",
+        "と",
+        "言いました"
+      ],
+      "chunks_id": [
+        "Saudara Tanaka berkata",
+        "minggu depan",
+        "akan libur"
+      ],
+      "note": "「Bentuk biasa + と言いました」 dipakai untuk kutipan tidak langsung."
+    },
+    {
+      "id": "bs-22-1",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 22,
+      "pattern": "名詞修飾 (Kalimat Modifikasi)",
+      "jp": "これは母が作ったケーキです。",
+      "kana": "これは ははが つくった ケーキです。",
+      "id_text": "Ini adalah kue yang dibuat oleh ibu.",
+      "chunks_jp": [
+        "これは",
+        "母が作った",
+        "ケーキ",
+        "です"
+      ],
+      "chunks_id": [
+        "Ini adalah kue",
+        "yang dibuat",
+        "oleh ibu"
+      ],
+      "note": "Klausa penjelas diletakkan tepat sebelum kata benda; subjek di dalamnya memakai 「が」."
+    },
+    {
+      "id": "bs-22-2",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 22,
+      "pattern": "V る時間",
+      "jp": "朝ご飯を食べる時間がありません。",
+      "kana": "あさごはんを たべる じかんが ありません。",
+      "id_text": "Tidak ada waktu untuk makan sarapan.",
+      "chunks_jp": [
+        "朝ご飯を",
+        "食べる",
+        "時間が",
+        "ありません"
+      ],
+      "chunks_id": [
+        "Tidak ada waktu",
+        "untuk makan",
+        "sarapan"
+      ],
+      "note": "Kata kerja bentuk biasa langsung menerangkan kata benda 「時間」 (waktu)."
+    },
+    {
+      "id": "bs-23-1",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 23,
+      "pattern": "〜とき、〜",
+      "jp": "道を渡るとき、車に気をつけます。",
+      "kana": "みちを わたるとき、くるまに きをつけます。",
+      "id_text": "Ketika menyeberang jalan, saya berhati-hati terhadap mobil.",
+      "chunks_jp": [
+        "道を渡るとき、",
+        "車に",
+        "気をつけます"
+      ],
+      "chunks_id": [
+        "Ketika menyeberang jalan,",
+        "saya berhati-hati",
+        "terhadap mobil"
+      ],
+      "note": "「V-kamus + とき」 berarti 'saat/ketika akan melakukan sesuatu'."
+    },
+    {
+      "id": "bs-23-2",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 23,
+      "pattern": "V ると、〜",
+      "jp": "このボタンを押すと、お釣りが出ます。",
+      "kana": "このボタンを おすと、おつりが でます。",
+      "id_text": "Kalau menekan tombol ini, uang kembaliannya keluar.",
+      "chunks_jp": [
+        "このボタンを",
+        "押すと、",
+        "お釣りが",
+        "出ます"
+      ],
+      "chunks_id": [
+        "Kalau menekan tombol ini,",
+        "uang kembaliannya",
+        "keluar"
+      ],
+      "note": "「V-kamus + と」 menyatakan hasil otomatis atau hukum sebab-akibat pasti."
+    },
+    {
+      "id": "bs-24-1",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 24,
+      "pattern": "V てくれます",
+      "jp": "友達が私に本を貸してくれました。",
+      "kana": "ともだちが わたしに ほんを かしてくれました。",
+      "id_text": "Teman meminjamkan buku kepada saya.",
+      "chunks_jp": [
+        "友達が",
+        "私に",
+        "本を",
+        "貸してくれました"
+      ],
+      "chunks_id": [
+        "Teman",
+        "meminjamkan buku",
+        "kepada saya"
+      ],
+      "note": "「V-て + くれます」 dipakai ketika orang lain melakukan kebaikan untuk kita."
+    },
+    {
+      "id": "bs-24-2",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 24,
+      "pattern": "V てもらいます",
+      "jp": "先生に日本語を教えてもらいました。",
+      "kana": "せんせいに にほんごを おしえてもらいました。",
+      "id_text": "Saya diajari bahasa Jepang oleh guru.",
+      "chunks_jp": [
+        "先生に",
+        "日本語を",
+        "教えて",
+        "もらいました"
+      ],
+      "chunks_id": [
+        "Saya diajari",
+        "bahasa Jepang",
+        "oleh guru"
+      ],
+      "note": "「V-て + もらいます」 menyatakan kita menerima bantuan/tindakan dari orang lain."
+    },
+    {
+      "id": "bs-25-1",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 25,
+      "pattern": "〜たら、〜",
+      "jp": "お金があったら、旅行したいです。",
+      "kana": "おかねが あったら、りょこうしたいです。",
+      "id_text": "Kalau punya uang, saya ingin berwisata.",
+      "chunks_jp": [
+        "お金が",
+        "あったら、",
+        "旅行",
+        "したいです"
+      ],
+      "chunks_id": [
+        "Kalau punya uang,",
+        "saya ingin",
+        "berwisata"
+      ],
+      "note": "「Bentuk た + ら」 menyatakan pengandaian ('kalau / apabila')."
+    },
+    {
+      "id": "bs-25-2",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 25,
+      "pattern": "〜ても、〜",
+      "jp": "雨が降っても、出かけます。",
+      "kana": "あめが ふっても、でかけます。",
+      "id_text": "Meskipun turun hujan, saya tetap pergi keluar.",
+      "chunks_jp": [
+        "雨が",
+        "降っても、",
+        "出かけます"
+      ],
+      "chunks_id": [
+        "Meskipun turun hujan,",
+        "saya tetap",
+        "pergi keluar"
+      ],
+      "note": "「V-て + も」 berarti 'meskipun / walaupun'."
+    },
+    {
+      "id": "bs-26-1",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 26,
+      "pattern": "〜んです",
+      "jp": "頭が痛いんです。",
+      "kana": "あたまが いたいんです。",
+      "id_text": "Kepala saya sakit (memberi alasan).",
+      "chunks_jp": [
+        "頭が",
+        "痛い",
+        "んです"
+      ],
+      "chunks_id": [
+        "Kepala saya",
+        "sakit"
+      ],
+      "note": "「Bentuk biasa + んです」 dipakai untuk menjelaskan keadaan atau alasan dengan nuansa penekanan."
+    },
+    {
+      "id": "bs-26-2",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 26,
+      "pattern": "V ていただけませんか",
+      "jp": "漢字の読み方を教えていただけませんか。",
+      "kana": "かんじの よみかたを おしえて いただけませんか。",
+      "id_text": "Bolehkah Anda mengajarkan cara baca Kanji?",
+      "chunks_jp": [
+        "漢字の",
+        "読み方を",
+        "教えて",
+        "いただけませんか"
+      ],
+      "chunks_id": [
+        "Bolehkah Anda",
+        "mengajarkan",
+        "cara baca Kanji?"
+      ],
+      "note": "「V-て + いただけませんか」 adalah permohonan yang lebih sopan daripada 「てください」."
+    },
+    {
+      "id": "bs-27-1",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 27,
+      "pattern": "可能形 (Bentuk Potensial)",
+      "jp": "私は日本語が少し話せます。",
+      "kana": "わたしは にほんごが すこし はなせます。",
+      "id_text": "Saya bisa berbicara bahasa Jepang sedikit.",
+      "chunks_jp": [
+        "私は",
+        "日本語が",
+        "少し",
+        "話せます"
+      ],
+      "chunks_id": [
+        "Saya bisa berbicara",
+        "bahasa Jepang",
+        "sedikit"
+      ],
+      "note": "Kata kerja bentuk potensial (話せます) menandai objeknya dengan partikel 「が」."
+    },
+    {
+      "id": "bs-27-2",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 27,
+      "pattern": "〜しか 〜ない",
+      "jp": "漢字が十しか書けません。",
+      "kana": "かんじが じゅうしか かけません。",
+      "id_text": "Saya hanya bisa menulis sepuluh Kanji.",
+      "chunks_jp": [
+        "漢字が",
+        "十しか",
+        "書けません"
+      ],
+      "chunks_id": [
+        "Saya hanya bisa",
+        "menulis",
+        "sepuluh Kanji"
+      ],
+      "note": "「〜しか + negatif」 berarti 'hanya' dengan nuansa jumlah yang terasa sedikit."
+    },
+    {
+      "id": "bs-28-1",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 28,
+      "pattern": "V ながら",
+      "jp": "音楽を聞きながら勉強します。",
+      "kana": "おんがくを ききながら べんきょうします。",
+      "id_text": "Saya belajar sambil mendengarkan musik.",
+      "chunks_jp": [
+        "音楽を",
+        "聞きながら",
+        "勉強します"
+      ],
+      "chunks_id": [
+        "Saya belajar",
+        "sambil",
+        "mendengarkan musik"
+      ],
+      "note": "「V1-masu + ながら V2」 menyatakan dua aksi dilakukan bersamaan (V2 aksi utama)."
+    },
+    {
+      "id": "bs-28-2",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 28,
+      "pattern": "〜し、〜し",
+      "jp": "この店は安いし、おいしいです。",
+      "kana": "このみせは やすいし、おいしいです。",
+      "id_text": "Toko ini sudah murah, enak pula.",
+      "chunks_jp": [
+        "この店は",
+        "安いし、",
+        "おいしいです"
+      ],
+      "chunks_id": [
+        "Toko ini",
+        "sudah murah,",
+        "enak pula"
+      ],
+      "note": "「〜し、〜」 dipakai untuk menyebutkan beberapa alasan atau sifat sekaligus."
+    },
+    {
+      "id": "bs-29-1",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 29,
+      "pattern": "自動詞 + ています",
+      "jp": "窓が開いています。",
+      "kana": "まどが あいています。",
+      "id_text": "Jendelanya dalam keadaan terbuka.",
+      "chunks_jp": [
+        "窓が",
+        "開いています"
+      ],
+      "chunks_id": [
+        "Jendelanya",
+        "dalam keadaan",
+        "terbuka"
+      ],
+      "note": "Kata kerja intransitif + 「ています」 menggambarkan kondisi hasil yang terlihat sekarang."
+    },
+    {
+      "id": "bs-29-2",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 29,
+      "pattern": "V てしまいました",
+      "jp": "電車に傘を忘れてしまいました。",
+      "kana": "でんしゃに かさを わすれて しまいました。",
+      "id_text": "Saya tidak sengaja melupakan payung di kereta.",
+      "chunks_jp": [
+        "電車に",
+        "傘を",
+        "忘れて",
+        "しまいました"
+      ],
+      "chunks_id": [
+        "Saya tidak sengaja",
+        "melupakan payung",
+        "di kereta"
+      ],
+      "note": "「V-て + しまいました」 menyatakan penyesalan atau tindakan yang telanjur selesai."
+    },
+    {
+      "id": "bs-30-1",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 30,
+      "pattern": "他動詞 + てあります",
+      "jp": "壁にカレンダーが掛けてあります。",
+      "kana": "かべに カレンダーが かけてあります。",
+      "id_text": "Di dinding sudah terpasang kalender.",
+      "chunks_jp": [
+        "壁に",
+        "カレンダーが",
+        "掛けてあります"
+      ],
+      "chunks_id": [
+        "Di dinding",
+        "sudah terpasang",
+        "kalender"
+      ],
+      "note": "Kata kerja transitif + 「てあります」 menyatakan kondisi hasil tindakan yang sengaja dilakukan."
+    },
+    {
+      "id": "bs-30-2",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 30,
+      "pattern": "V ておきます",
+      "jp": "旅行の前に切符を買っておきます。",
+      "kana": "りょこうの まえに きっぷを かっておきます。",
+      "id_text": "Sebelum wisata saya membeli tiket terlebih dahulu.",
+      "chunks_jp": [
+        "旅行の前に",
+        "切符を",
+        "買っておきます"
+      ],
+      "chunks_id": [
+        "Sebelum wisata",
+        "saya membeli tiket",
+        "terlebih dahulu"
+      ],
+      "note": "「V-て + おきます」 berarti melakukan sesuatu sebelumnya sebagai persiapan."
+    },
+    {
+      "id": "bs-31-1",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 31,
+      "pattern": "意向形 + と思っています",
+      "jp": "来年日本へ留学しようと思っています。",
+      "kana": "らいねん にほんへ りゅうがくしようと おもっています。",
+      "id_text": "Tahun depan saya berencana kuliah di Jepang.",
+      "chunks_jp": [
+        "来年",
+        "日本へ",
+        "留学しようと",
+        "思っています"
+      ],
+      "chunks_id": [
+        "Tahun depan",
+        "saya berencana",
+        "kuliah di Jepang"
+      ],
+      "note": "Bentuk ajakan/niat (意向形) + 「と思っています」 menyatakan rencana yang sudah dipikirkan."
+    },
+    {
+      "id": "bs-31-2",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 31,
+      "pattern": "V るつもりです",
+      "jp": "週末は家で休むつもりです。",
+      "kana": "しゅうまつは いえで やすむつもりです。",
+      "id_text": "Akhir pekan saya bermaksud istirahat di rumah.",
+      "chunks_jp": [
+        "週末は",
+        "家で",
+        "休む",
+        "つもりです"
+      ],
+      "chunks_id": [
+        "Akhir pekan",
+        "saya bermaksud",
+        "istirahat di rumah"
+      ],
+      "note": "「V-kamus + つもりです」 menyatakan niat atau rencana yang tegas."
+    },
+    {
+      "id": "bs-32-1",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 32,
+      "pattern": "V たほうがいいです",
+      "jp": "毎日運動したほうがいいです。",
+      "kana": "まいにち うんどうした ほうがいいです。",
+      "id_text": "Sebaiknya berolahraga setiap hari.",
+      "chunks_jp": [
+        "毎日",
+        "運動した",
+        "ほうが",
+        "いいです"
+      ],
+      "chunks_id": [
+        "Sebaiknya",
+        "berolahraga",
+        "setiap hari"
+      ],
+      "note": "「V-た + ほうがいいです」 dipakai untuk memberi saran atau anjuran."
+    },
+    {
+      "id": "bs-32-2",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 32,
+      "pattern": "〜かもしれません",
+      "jp": "明日は雪が降るかもしれません。",
+      "kana": "あしたは ゆきが ふるかも しれません。",
+      "id_text": "Besok mungkin akan turun salju.",
+      "chunks_jp": [
+        "明日は",
+        "雪が降る",
+        "かも",
+        "しれません"
+      ],
+      "chunks_id": [
+        "Besok",
+        "mungkin akan",
+        "turun salju"
+      ],
+      "note": "「Bentuk biasa + かもしれません」 menyatakan kemungkinan ('mungkin')."
+    },
+    {
+      "id": "bs-33-1",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 33,
+      "pattern": "命令形 / 禁止形",
+      "jp": "ここに車を止めるな。",
+      "kana": "ここに くるまを とめるな。",
+      "id_text": "Jangan parkir mobil di sini!",
+      "chunks_jp": [
+        "ここに",
+        "車を",
+        "止めるな"
+      ],
+      "chunks_id": [
+        "Jangan",
+        "parkir mobil",
+        "di sini!"
+      ],
+      "note": "「V-kamus + な」 adalah bentuk larangan tegas (misalnya pada rambu)."
+    },
+    {
+      "id": "bs-33-2",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 33,
+      "pattern": "〜という意味です",
+      "jp": "「立入禁止」は入ってはいけないという意味です。",
+      "kana": "「たちいりきんし」は はいっては いけないと いう いみです。",
+      "id_text": "'Tachiiri Kinshi' berarti tidak boleh masuk.",
+      "chunks_jp": [
+        "「立入禁止」は",
+        "入ってはいけない",
+        "という意味",
+        "です"
+      ],
+      "chunks_id": [
+        "'Tachiiri Kinshi'",
+        "berarti",
+        "tidak boleh masuk"
+      ],
+      "note": "「〜という意味です」 digunakan untuk menjelaskan makna kata atau tanda."
+    },
+    {
+      "id": "bs-34-1",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 34,
+      "pattern": "〜とおりに",
+      "jp": "私が言ったとおりに書いてください。",
+      "kana": "わたしが いった とおりに かいてください。",
+      "id_text": "Tolong tulis sesuai dengan yang saya katakan.",
+      "chunks_jp": [
+        "私が言った",
+        "とおりに",
+        "書いて",
+        "ください"
+      ],
+      "chunks_id": [
+        "Tolong tulis",
+        "sesuai dengan",
+        "yang saya katakan"
+      ],
+      "note": "「V-た + とおりに」 berarti 'sesuai dengan / sebagaimana'."
+    },
+    {
+      "id": "bs-34-2",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 34,
+      "pattern": "〜あとで",
+      "jp": "仕事が終わったあとで、飲みに行きます。",
+      "kana": "しごとが おわった あとで、のみに いきます。",
+      "id_text": "Setelah pekerjaan selesai, saya pergi minum.",
+      "chunks_jp": [
+        "仕事が",
+        "終わったあとで、",
+        "飲みに",
+        "行きます"
+      ],
+      "chunks_id": [
+        "Setelah pekerjaan selesai,",
+        "saya pergi",
+        "minum"
+      ],
+      "note": "「V-た + あとで」 menyatakan aksi kedua terjadi setelah aksi pertama."
+    },
+    {
+      "id": "bs-35-1",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 35,
+      "pattern": "条件形 (〜ば)",
+      "jp": "春になれば、桜が咲きます。",
+      "kana": "はるになれば、さくらが さきます。",
+      "id_text": "Kalau tiba musim semi, bunga sakura akan mekar.",
+      "chunks_jp": [
+        "春になれば、",
+        "桜が",
+        "咲きます"
+      ],
+      "chunks_id": [
+        "Kalau tiba musim semi,",
+        "bunga sakura",
+        "akan mekar"
+      ],
+      "note": "Bentuk syarat 「〜ば」 menyatakan kondisi yang wajar atau umum terjadi."
+    },
+    {
+      "id": "bs-35-2",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 35,
+      "pattern": "〜なら",
+      "jp": "安いなら、このパソコンを買います。",
+      "kana": "やすいなら、このパソコンを かいます。",
+      "id_text": "Kalau murah, saya beli laptop ini.",
+      "chunks_jp": [
+        "安いなら、",
+        "このパソコンを",
+        "買います"
+      ],
+      "chunks_id": [
+        "Kalau murah,",
+        "saya beli",
+        "laptop ini"
+      ],
+      "note": "「〜なら」 menanggapi topik atau kondisi tertentu ('kalau memang ...')."
+    },
+    {
+      "id": "bs-36-1",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 36,
+      "pattern": "〜ように (Agar)",
+      "jp": "忘れないようにメモを書きます。",
+      "kana": "わすれないように メモを かきます。",
+      "id_text": "Saya menulis catatan agar tidak lupa.",
+      "chunks_jp": [
+        "忘れないように",
+        "メモを",
+        "書きます"
+      ],
+      "chunks_id": [
+        "Saya menulis catatan",
+        "agar",
+        "tidak lupa"
+      ],
+      "note": "「V-ない / potensial + ように」 menyatakan tujuan yang tidak sepenuhnya di bawah kendali langsung."
+    },
+    {
+      "id": "bs-36-2",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 36,
+      "pattern": "〜ようになりました",
+      "jp": "日本語が話せるようになりました。",
+      "kana": "にほんごが はなせるように なりました。",
+      "id_text": "Saya sudah menjadi bisa berbicara bahasa Jepang.",
+      "chunks_jp": [
+        "日本語が",
+        "話せるように",
+        "なりました"
+      ],
+      "chunks_id": [
+        "Saya sudah menjadi bisa",
+        "berbicara",
+        "bahasa Jepang"
+      ],
+      "note": "「V-potensial + ようになりました」 menyatakan perubahan kemampuan dari tidak bisa menjadi bisa."
+    },
+    {
+      "id": "bs-37-1",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 37,
+      "pattern": "受身形 (Bentuk Pasif)",
+      "jp": "私は先生に褒められました。",
+      "kana": "わたしは せんせいに ほめられました。",
+      "id_text": "Saya dipuji oleh guru.",
+      "chunks_jp": [
+        "私は",
+        "先生に",
+        "褒められました"
+      ],
+      "chunks_id": [
+        "Saya",
+        "dipuji",
+        "oleh guru"
+      ],
+      "note": "Pada kalimat pasif, pelaku tindakan ditandai dengan partikel 「に」."
+    },
+    {
+      "id": "bs-37-2",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 37,
+      "pattern": "受身形 (Penemuan/Karya)",
+      "jp": "この建物は百年前に建てられました。",
+      "kana": "このたてものは ひゃくねんまえに たてられました。",
+      "id_text": "Bangunan ini didirikan seratus tahun lalu.",
+      "chunks_jp": [
+        "この建物は",
+        "百年前に",
+        "建てられました"
+      ],
+      "chunks_id": [
+        "Bangunan ini",
+        "didirikan",
+        "seratus tahun lalu"
+      ],
+      "note": "Bentuk pasif sering dipakai untuk fakta sejarah ketika pelaku tidak perlu disebut."
+    },
+    {
+      "id": "bs-38-1",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 38,
+      "pattern": "V るのは Adj です",
+      "jp": "漢字を覚えるのは難しいです。",
+      "kana": "かんじを おぼえるのは むずかしいです。",
+      "id_text": "Menghafal Kanji itu sulit.",
+      "chunks_jp": [
+        "漢字を",
+        "覚えるのは",
+        "難しいです"
+      ],
+      "chunks_id": [
+        "Menghafal Kanji",
+        "itu",
+        "sulit"
+      ],
+      "note": "Partikel 「の」 mengubah kata kerja bentuk biasa menjadi frasa benda (nominalisasi)."
+    },
+    {
+      "id": "bs-38-2",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 38,
+      "pattern": "V るのを忘れました",
+      "jp": "牛乳を買うのを忘れました。",
+      "kana": "ぎゅうにゅうを かうのを わすれました。",
+      "id_text": "Saya lupa membeli susu.",
+      "chunks_jp": [
+        "牛乳を",
+        "買うのを",
+        "忘れました"
+      ],
+      "chunks_id": [
+        "Saya lupa",
+        "membeli",
+        "susu"
+      ],
+      "note": "「V-kamus + のを忘れました」 berarti lupa melakukan suatu tindakan."
+    },
+    {
+      "id": "bs-39-1",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 39,
+      "pattern": "〜て / 〜で (Sebab)",
+      "jp": "ニュースを聞いて、驚きました。",
+      "kana": "ニュースを きいて、おどろきました。",
+      "id_text": "Saya terkejut setelah mendengar berita itu.",
+      "chunks_jp": [
+        "ニュースを",
+        "聞いて、",
+        "驚きました"
+      ],
+      "chunks_id": [
+        "Saya terkejut",
+        "setelah mendengar",
+        "berita itu"
+      ],
+      "note": "Bentuk 「V-て」 dapat menyatakan penyebab timbulnya perasaan atau reaksi."
+    },
+    {
+      "id": "bs-39-2",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 39,
+      "pattern": "〜ので",
+      "jp": "道が混んでいたので、遅れました。",
+      "kana": "みちが こんでいたので、おくれました。",
+      "id_text": "Karena jalanan macet, saya terlambat.",
+      "chunks_jp": [
+        "道が",
+        "混んでいたので、",
+        "遅れました"
+      ],
+      "chunks_id": [
+        "Karena jalanan macet,",
+        "saya",
+        "terlambat"
+      ],
+      "note": "「ので」 menyatakan alasan secara lebih halus dan objektif daripada 「から」."
+    },
+    {
+      "id": "bs-40-1",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 40,
+      "pattern": "〜かどうか",
+      "jp": "明日のパーティーに参加するかどうかまだ分かりません。",
+      "kana": "あしたの パーティーに さんかするかどうか まだ わかりません。",
+      "id_text": "Saya belum tahu apakah akan ikut pesta besok atau tidak.",
+      "chunks_jp": [
+        "明日のパーティーに",
+        "参加するかどうか",
+        "まだ",
+        "分かりません"
+      ],
+      "chunks_id": [
+        "Saya belum tahu",
+        "apakah akan ikut",
+        "pesta besok atau tidak"
+      ],
+      "note": "「Bentuk biasa + かどうか」 menyisipkan pertanyaan ya/tidak ('apakah ... atau tidak')."
+    },
+    {
+      "id": "bs-40-2",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 40,
+      "pattern": "V てみます",
+      "jp": "この服を着てみます。",
+      "kana": "このふくを きてみます。",
+      "id_text": "Saya akan mencoba memakai baju ini.",
+      "chunks_jp": [
+        "この服を",
+        "着てみます"
+      ],
+      "chunks_id": [
+        "Saya akan mencoba",
+        "memakai",
+        "baju ini"
+      ],
+      "note": "「V-て + みます」 berarti mencoba melakukan sesuatu untuk melihat hasilnya."
+    },
+    {
+      "id": "bs-41-1",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 41,
+      "pattern": "V ていただきました",
+      "jp": "部長に資料をチェックしていただきました。",
+      "kana": "ぶちょうに しりょうを チェックして いただきました。",
+      "id_text": "Dokumen saya diperiksa oleh kepala bagian (sopan).",
+      "chunks_jp": [
+        "部長に",
+        "資料を",
+        "チェックして",
+        "いただきました"
+      ],
+      "chunks_id": [
+        "Dokumen saya diperiksa",
+        "oleh",
+        "kepala bagian"
+      ],
+      "note": "「V-て + いただきました」 adalah bentuk merendah (sopan) dari 「てもらいました」."
+    },
+    {
+      "id": "bs-41-2",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 41,
+      "pattern": "V てくださいました",
+      "jp": "先生が私の作文を直してくださいました。",
+      "kana": "せんせいが わたしの さくぶんを なおして くださいました。",
+      "id_text": "Guru berkenan memperbaiki karangan saya.",
+      "chunks_jp": [
+        "先生が",
+        "私の作文を",
+        "直して",
+        "くださいました"
+      ],
+      "chunks_id": [
+        "Guru berkenan",
+        "memperbaiki",
+        "karangan saya"
+      ],
+      "note": "「V-て + くださいました」 adalah bentuk hormat dari 「てくれました」."
+    },
+    {
+      "id": "bs-42-1",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 42,
+      "pattern": "〜ために (Tujuan)",
+      "jp": "日本へ留学するために貯金しています。",
+      "kana": "にほんへ りゅうがくする ために ちょきんしています。",
+      "id_text": "Saya menabung demi kuliah di Jepang.",
+      "chunks_jp": [
+        "日本へ",
+        "留学するために",
+        "貯金しています"
+      ],
+      "chunks_id": [
+        "Saya menabung",
+        "demi",
+        "kuliah di Jepang"
+      ],
+      "note": "「V-kamus + ために」 menyatakan tujuan yang disadari dengan kehendak kuat."
+    },
+    {
+      "id": "bs-42-2",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 42,
+      "pattern": "〜のに (Kegunaan)",
+      "jp": "この辞書は漢字を調べるのに便利です。",
+      "kana": "このじしょは かんじを しらべるのに べんりです。",
+      "id_text": "Kamus ini praktis untuk mencari Kanji.",
+      "chunks_jp": [
+        "この辞書は",
+        "漢字を調べるのに",
+        "便利です"
+      ],
+      "chunks_id": [
+        "Kamus ini praktis",
+        "untuk",
+        "mencari Kanji"
+      ],
+      "note": "「V-kamus + のに」 menjelaskan fungsi atau kegunaan suatu benda."
+    },
+    {
+      "id": "bs-43-1",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 43,
+      "pattern": "〜そうです (Tampak akan)",
+      "jp": "今にも雨が降りそうです。",
+      "kana": "いまにも あめが ふりそうです。",
+      "id_text": "Sepertinya sebentar lagi akan turun hujan.",
+      "chunks_jp": [
+        "今にも",
+        "雨が",
+        "降りそうです"
+      ],
+      "chunks_id": [
+        "Sepertinya",
+        "sebentar lagi akan",
+        "turun hujan"
+      ],
+      "note": "「V-masu + そうです」 menyatakan perkiraan berdasarkan tanda visual saat ini."
+    },
+    {
+      "id": "bs-43-2",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 43,
+      "pattern": "V てきます",
+      "jp": "ちょっとコンビニへ行ってきます。",
+      "kana": "ちょっと コンビニへ いってきます。",
+      "id_text": "Saya pergi sebentar ke minimarket (lalu kembali).",
+      "chunks_jp": [
+        "ちょっと",
+        "コンビニへ",
+        "行ってきます"
+      ],
+      "chunks_id": [
+        "Saya pergi sebentar",
+        "ke minimarket"
+      ],
+      "note": "「V-て + きます」 berarti pergi melakukan sesuatu lalu kembali ke tempat semula."
+    },
+    {
+      "id": "bs-44-1",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 44,
+      "pattern": "V すぎます",
+      "jp": "きのうお酒を飲みすぎました。",
+      "kana": "きのう おさけを のみすぎました。",
+      "id_text": "Kemarin saya minum sake terlalu banyak.",
+      "chunks_jp": [
+        "きのう",
+        "お酒を",
+        "飲みすぎました"
+      ],
+      "chunks_id": [
+        "Kemarin saya",
+        "minum sake",
+        "terlalu banyak"
+      ],
+      "note": "「V-masu / Adj + すぎます」 menyatakan sesuatu dilakukan secara berlebihan."
+    },
+    {
+      "id": "bs-44-2",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 44,
+      "pattern": "V やすい / にくい",
+      "jp": "このペンはとても書きやすいです。",
+      "kana": "このペンは とても かきやすいです。",
+      "id_text": "Pena ini sangat mudah dipakai menulis.",
+      "chunks_jp": [
+        "このペンは",
+        "とても",
+        "書きやすいです"
+      ],
+      "chunks_id": [
+        "Pena ini",
+        "sangat mudah",
+        "dipakai menulis"
+      ],
+      "note": "「V-masu + やすい」 berarti mudah dilakukan; lawannya 「にくい」 (sulit)."
+    },
+    {
+      "id": "bs-45-1",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 45,
+      "pattern": "〜場合は",
+      "jp": "地震が起きた場合は、落ち着いてください。",
+      "kana": "じしんが おきた ばあいは、おちついてください。",
+      "id_text": "Apabila terjadi gempa, tolong tetap tenang.",
+      "chunks_jp": [
+        "地震が",
+        "起きた場合は、",
+        "落ち着いて",
+        "ください"
+      ],
+      "chunks_id": [
+        "Apabila terjadi gempa,",
+        "tolong tetap",
+        "tenang"
+      ],
+      "note": "「〜場合は」 dipakai untuk mengandaikan situasi khusus atau darurat."
+    },
+    {
+      "id": "bs-45-2",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 45,
+      "pattern": "〜のに (Padahal)",
+      "jp": "約束したのに、彼は来ませんでした。",
+      "kana": "やくそくしたのに、かれは きませんでした。",
+      "id_text": "Padahal sudah berjanji, dia tidak datang.",
+      "chunks_jp": [
+        "約束したのに、",
+        "彼は",
+        "来ませんでした"
+      ],
+      "chunks_id": [
+        "Padahal sudah berjanji,",
+        "dia tidak",
+        "datang"
+      ],
+      "note": "「〜のに」 menyatakan hasil yang bertolak belakang dengan harapan ('padahal')."
+    },
+    {
+      "id": "bs-46-1",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 46,
+      "pattern": "V たところです",
+      "jp": "今駅に着いたところです。",
+      "kana": "いま えきに ついたところです。",
+      "id_text": "Saya baru saja tiba di stasiun.",
+      "chunks_jp": [
+        "今",
+        "駅に",
+        "着いた",
+        "ところです"
+      ],
+      "chunks_id": [
+        "Saya baru saja",
+        "tiba",
+        "di stasiun"
+      ],
+      "note": "「V-た + ところです」 menegaskan suatu kejadian baru saja selesai detik/menit lalu."
+    },
+    {
+      "id": "bs-46-2",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 46,
+      "pattern": "〜はずです",
+      "jp": "彼はもう家に着いたはずです。",
+      "kana": "かれは もう いえに ついたはずです。",
+      "id_text": "Dia seharusnya sudah sampai di rumah.",
+      "chunks_jp": [
+        "彼は",
+        "もう家に",
+        "着いた",
+        "はずです"
+      ],
+      "chunks_id": [
+        "Dia seharusnya",
+        "sudah sampai",
+        "di rumah"
+      ],
+      "note": "「Bentuk biasa + はずです」 menyatakan keyakinan logis ('seharusnya')."
+    },
+    {
+      "id": "bs-47-1",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 47,
+      "pattern": "〜そうです (Kabarnya)",
+      "jp": "天気予報によると、明日は寒いそうです。",
+      "kana": "てんきよほうに よると、あしたは さむいそうです。",
+      "id_text": "Menurut prakiraan cuaca, kabarnya besok dingin.",
+      "chunks_jp": [
+        "天気予報によると、",
+        "明日は",
+        "寒い",
+        "そうです"
+      ],
+      "chunks_id": [
+        "Menurut prakiraan cuaca,",
+        "kabarnya",
+        "besok dingin"
+      ],
+      "note": "「Bentuk biasa + そうです」 menyampaikan informasi yang didengar dari sumber lain."
+    },
+    {
+      "id": "bs-47-2",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 47,
+      "pattern": "〜ようです",
+      "jp": "隣の部屋に誰かいるようです。",
+      "kana": "となりの へやに だれか いるようです。",
+      "id_text": "Sepertinya ada seseorang di kamar sebelah.",
+      "chunks_jp": [
+        "隣の部屋に",
+        "誰か",
+        "いる",
+        "ようです"
+      ],
+      "chunks_id": [
+        "Sepertinya",
+        "ada seseorang",
+        "di kamar sebelah"
+      ],
+      "note": "「Bentuk biasa + ようです」 menyatakan dugaan berdasarkan indra atau pengamatan."
+    },
+    {
+      "id": "bs-48-1",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 48,
+      "pattern": "使役形 (Bentuk Kausatif)",
+      "jp": "母は私に野菜を食べさせます。",
+      "kana": "ははは わたしに やさいを たべさせます。",
+      "id_text": "Ibu menyuruh saya makan sayuran.",
+      "chunks_jp": [
+        "母は",
+        "私に",
+        "野菜を",
+        "食べさせます"
+      ],
+      "chunks_id": [
+        "Ibu menyuruh saya",
+        "makan",
+        "sayuran"
+      ],
+      "note": "Bentuk kausatif (使役形) menyatakan menyuruh atau mengizinkan seseorang melakukan sesuatu."
+    },
+    {
+      "id": "bs-48-2",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 48,
+      "pattern": "V させていただけませんか",
+      "jp": "少し休ませていただけませんか。",
+      "kana": "すこし やすませて いただけませんか。",
+      "id_text": "Bolehkah saya meminta izin beristirahat sebentar?",
+      "chunks_jp": [
+        "少し",
+        "休ませて",
+        "いただけませんか"
+      ],
+      "chunks_id": [
+        "Bolehkah saya",
+        "meminta izin",
+        "beristirahat sebentar?"
+      ],
+      "note": "「V-kausatif て + いただけませんか」 adalah cara sangat sopan untuk meminta izin."
+    },
+    {
+      "id": "bs-49-1",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 49,
+      "pattern": "尊敬語 (Bahasa Hormat)",
+      "jp": "社長はもう帰られました。",
+      "kana": "しゃちょうは もう かえられました。",
+      "id_text": "Direktur sudah pulang (hormat).",
+      "chunks_jp": [
+        "社長は",
+        "もう",
+        "帰られました"
+      ],
+      "chunks_id": [
+        "Direktur",
+        "sudah pulang",
+        "(hormat)"
+      ],
+      "note": "「帰られました」 adalah bentuk hormat (sonkeigo) untuk tindakan atasan/orang yang dihormati."
+    },
+    {
+      "id": "bs-49-2",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 49,
+      "pattern": "お V になります",
+      "jp": "先生はもうお休みになりました。",
+      "kana": "せんせいは もう おやすみに なりました。",
+      "id_text": "Guru sudah beristirahat (hormat).",
+      "chunks_jp": [
+        "先生は",
+        "もう",
+        "お休みに",
+        "なりました"
+      ],
+      "chunks_id": [
+        "Guru sudah",
+        "beristirahat",
+        "(hormat)"
+      ],
+      "note": "「お + V-masu + になります」 adalah pola bahasa hormat untuk menghormati subjek."
+    },
+    {
+      "id": "bs-50-1",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 50,
+      "pattern": "謙譲語 (Bahasa Merendah)",
+      "jp": "私が荷物をお持ちします。",
+      "kana": "わたしが にもつを おもちします。",
+      "id_text": "Biar saya yang membawakan barang Anda.",
+      "chunks_jp": [
+        "私が",
+        "荷物を",
+        "お持ちします"
+      ],
+      "chunks_id": [
+        "Biar saya yang",
+        "membawakan",
+        "barang Anda"
+      ],
+      "note": "「お + V-masu + します」 adalah bahasa merendah (kenjougo) saat menawarkan bantuan."
+    },
+    {
+      "id": "bs-50-2",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 50,
+      "pattern": "謙譲語 Khusus (まいります)",
+      "jp": "明日そちらへまいります。",
+      "kana": "あした そちらへ まいります。",
+      "id_text": "Besok saya akan datang ke tempat Anda (sopan).",
+      "chunks_jp": [
+        "明日",
+        "そちらへ",
+        "まいります"
+      ],
+      "chunks_id": [
+        "Besok saya akan",
+        "datang ke",
+        "tempat Anda"
+      ],
+      "note": "「まいります」 adalah bentuk merendah khusus dari 「行きます / 来ます」."
+    }
+  ],
+  "particles": [
+    {
+      "id": "bp-01-1",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 1,
+      "before": "私",
+      "after": "学生です。",
+      "kana": "わたし（は） がくせいです。",
+      "meaning_id": "Saya adalah mahasiswa.",
+      "answer": "は",
+      "choices": [
+        "は",
+        "を",
+        "に",
+        "で"
+      ],
+      "note": "「は」 menandai topik utama kalimat."
+    },
+    {
+      "id": "bp-01-2",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 1,
+      "before": "ミラーさん",
+      "after": "会社員ですか。",
+      "kana": "ミラーさん（も） かいしゃいんですか。",
+      "meaning_id": "Apakah Saudara Miller juga pegawai perusahaan?",
+      "answer": "も",
+      "choices": [
+        "も",
+        "の",
+        "を",
+        "へ"
+      ],
+      "note": "「も」 berarti 'juga', menggantikan 「は」."
+    },
+    {
+      "id": "bp-02-1",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 2,
+      "before": "これは私",
+      "after": "本です。",
+      "kana": "これは わたし（の） ほんです。",
+      "meaning_id": "Ini adalah buku milik saya.",
+      "answer": "の",
+      "choices": [
+        "の",
+        "は",
+        "を",
+        "に"
+      ],
+      "note": "「の」 menyatakan kepemilikan di antara dua kata benda."
+    },
+    {
+      "id": "bp-02-2",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 2,
+      "before": "それは鉛筆です",
+      "after": "、ボールペンですか。",
+      "kana": "それは えんぴつです（か）、ボールペンですか。",
+      "meaning_id": "Apakah itu pensil atau bolpoin?",
+      "answer": "か",
+      "choices": [
+        "か",
+        "の",
+        "と",
+        "も"
+      ],
+      "note": "「A ですか、B ですか」 menggunakan 「か」 untuk kalimat tanya pilihan."
+    },
+    {
+      "id": "bp-03-1",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 3,
+      "before": "お手洗い",
+      "after": "どこですか。",
+      "kana": "おてあらい（は） どこですか。",
+      "meaning_id": "Toilet di mana?",
+      "answer": "は",
+      "choices": [
+        "は",
+        "が",
+        "を",
+        "へ"
+      ],
+      "note": "「は」 menandai topik yang ditanyakan lokasinya."
+    },
+    {
+      "id": "bp-03-2",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 3,
+      "before": "この時計はスイス",
+      "after": "です。",
+      "kana": "このとけいは スイス（の）です。",
+      "meaning_id": "Jam tangan ini buatan Swiss.",
+      "answer": "の",
+      "choices": [
+        "の",
+        "に",
+        "で",
+        "を"
+      ],
+      "note": "「の」 di sini menyatakan asal/buatan suatu benda."
+    },
+    {
+      "id": "bp-04-1",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 4,
+      "before": "毎晩十一時",
+      "after": "寝ます。",
+      "kana": "まいばん じゅういちじ（に） ねます。",
+      "meaning_id": "Setiap malam saya tidur pada pukul sebelas.",
+      "answer": "に",
+      "choices": [
+        "に",
+        "で",
+        "を",
+        "へ"
+      ],
+      "note": "「に」 dipakai setelah keterangan waktu pasti (jam/hari)."
+    },
+    {
+      "id": "bp-04-2",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 4,
+      "before": "勉強は九時",
+      "after": "始まります。",
+      "kana": "べんきょうは くじ（から） はじまります。",
+      "meaning_id": "Pelajaran dimulai dari pukul sembilan.",
+      "answer": "から",
+      "choices": [
+        "から",
+        "まで",
+        "へ",
+        "を"
+      ],
+      "note": "「から」 menyatakan titik awal waktu ('dari')."
+    },
+    {
+      "id": "bp-05-1",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 5,
+      "before": "日曜日スーパー",
+      "after": "行きます。",
+      "kana": "にちようび スーパー（へ） いきます。",
+      "meaning_id": "Hari Minggu saya pergi ke supermarket.",
+      "answer": "へ",
+      "choices": [
+        "へ",
+        "で",
+        "を",
+        "から"
+      ],
+      "note": "「へ」 menandai arah tujuan dengan kata kerja perpindahan."
+    },
+    {
+      "id": "bp-05-2",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 5,
+      "before": "友達",
+      "after": "映画館へ行きました。",
+      "kana": "ともだち（と） えいがかんへ いきました。",
+      "meaning_id": "Saya pergi ke bioskop bersama teman.",
+      "answer": "と",
+      "choices": [
+        "と",
+        "で",
+        "を",
+        "の"
+      ],
+      "note": "「と」 berarti 'bersama' orang yang melakukan aktivitas bersama."
+    },
+    {
+      "id": "bp-06-1",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 6,
+      "before": "毎朝コーヒー",
+      "after": "飲みます。",
+      "kana": "まいあさ コーヒー（を） のみます。",
+      "meaning_id": "Setiap pagi saya minum kopi.",
+      "answer": "を",
+      "choices": [
+        "を",
+        "に",
+        "で",
+        "へ"
+      ],
+      "note": "「を」 menandai objek langsung kata kerja 「飲みます」."
+    },
+    {
+      "id": "bp-06-2",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 6,
+      "before": "図書館",
+      "after": "本を読みます。",
+      "kana": "としょかん（で） ほんを よみます。",
+      "meaning_id": "Saya membaca buku di perpustakaan.",
+      "answer": "で",
+      "choices": [
+        "で",
+        "に",
+        "を",
+        "へ"
+      ],
+      "note": "「で」 menandai tempat berlangsungnya suatu kegiatan."
+    },
+    {
+      "id": "bp-07-1",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 7,
+      "before": "ナイフ",
+      "after": "パンを切ります。",
+      "kana": "ナイフ（で） パンを きります。",
+      "meaning_id": "Saya memotong roti dengan pisau.",
+      "answer": "で",
+      "choices": [
+        "で",
+        "に",
+        "を",
+        "と"
+      ],
+      "note": "「で」 menunjukkan alat atau cara yang dipakai."
+    },
+    {
+      "id": "bp-07-2",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 7,
+      "before": "母",
+      "after": "手紙を書きました。",
+      "kana": "はは（に） てがみを かきました。",
+      "meaning_id": "Saya menulis surat kepada ibu.",
+      "answer": "に",
+      "choices": [
+        "に",
+        "で",
+        "を",
+        "へ"
+      ],
+      "note": "「に」 menandai pihak penerima surat/tindakan."
+    },
+    {
+      "id": "bp-08-1",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 8,
+      "before": "京都は古くて静か",
+      "after": "町です。",
+      "kana": "きょうとは ふるくて しずか（な） まちです。",
+      "meaning_id": "Kyoto adalah kota yang tua dan tenang.",
+      "answer": "な",
+      "choices": [
+        "な",
+        "の",
+        "に",
+        "が"
+      ],
+      "note": "Kata sifat-na (静か) membutuhkan 「な」 saat menerangkan kata benda."
+    },
+    {
+      "id": "bp-08-2",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 8,
+      "before": "日本の生活はどうですか。— 楽しいです",
+      "after": "、少し忙しいです。",
+      "kana": "たのしいです（が）、すこし いそがしいです。",
+      "meaning_id": "Menyenangkan, tetapi agak sibuk.",
+      "answer": "が",
+      "choices": [
+        "が",
+        "を",
+        "に",
+        "で"
+      ],
+      "note": "「が」 di antara dua kalimat berarti 'tetapi'."
+    },
+    {
+      "id": "bp-09-1",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 9,
+      "before": "私はテニス",
+      "after": "上手です。",
+      "kana": "わたしは テニス（が） じょうずです。",
+      "meaning_id": "Saya pandai bermain tenis.",
+      "answer": "が",
+      "choices": [
+        "が",
+        "を",
+        "に",
+        "で"
+      ],
+      "note": "Kata sifat kemampuan (上手・下手) dan kesukaan memakai partikel 「が」."
+    },
+    {
+      "id": "bp-09-2",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 9,
+      "before": "私はひらがな",
+      "after": "分かります。",
+      "kana": "わたしは ひらがな（が） わかります。",
+      "meaning_id": "Saya mengerti hiragana.",
+      "answer": "が",
+      "choices": [
+        "が",
+        "を",
+        "に",
+        "へ"
+      ],
+      "note": "Kata kerja 「分かります」 menandai objeknya dengan 「が」."
+    },
+    {
+      "id": "bp-10-1",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 10,
+      "before": "箱の中",
+      "after": "手紙があります。",
+      "kana": "はこの なか（に） てがみが あります。",
+      "meaning_id": "Di dalam kotak ada surat.",
+      "answer": "に",
+      "choices": [
+        "に",
+        "で",
+        "を",
+        "へ"
+      ],
+      "note": "Dengan 「あります / います」, lokasi keberadaan ditandai dengan 「に」."
+    },
+    {
+      "id": "bp-10-2",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 10,
+      "before": "テーブルの上に本",
+      "after": "辞書などがあります。",
+      "kana": "テーブルの うえに ほん（や） じしょなどが あります。",
+      "meaning_id": "Di atas meja ada buku, kamus, dan lain-lain.",
+      "answer": "や",
+      "choices": [
+        "や",
+        "を",
+        "に",
+        "で"
+      ],
+      "note": "「A や B など」 menyebutkan contoh benda secara tidak lengkap."
+    },
+    {
+      "id": "bp-11-1",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 11,
+      "before": "一週間",
+      "after": "二回プールへ行きます。",
+      "kana": "いっしゅうかん（に） にかい プールへ いきます。",
+      "meaning_id": "Dalam seminggu saya pergi ke kolam renang dua kali.",
+      "answer": "に",
+      "choices": [
+        "に",
+        "で",
+        "を",
+        "から"
+      ],
+      "note": "「periode + に + frekuensi」 menyatakan kekerapan dalam rentang waktu."
+    },
+    {
+      "id": "bp-11-2",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 11,
+      "before": "会社までバス",
+      "after": "三十分かかります。",
+      "kana": "かいしゃまで バス（で） さんじゅっぷん かかります。",
+      "meaning_id": "Ke kantor naik bus memakan waktu 30 menit.",
+      "answer": "で",
+      "choices": [
+        "で",
+        "に",
+        "を",
+        "へ"
+      ],
+      "note": "「で」 menandai sarana transportasi yang digunakan."
+    },
+    {
+      "id": "bp-12-1",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 12,
+      "before": "大阪は東京",
+      "after": "小さいです。",
+      "kana": "おおさかは とうきょう（より） ちいさいです。",
+      "meaning_id": "Osaka lebih kecil daripada Tokyo.",
+      "answer": "より",
+      "choices": [
+        "より",
+        "から",
+        "まで",
+        "ほど"
+      ],
+      "note": "「より」 dipakai untuk perbandingan ('daripada')."
+    },
+    {
+      "id": "bp-12-2",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 12,
+      "before": "スポーツの中",
+      "after": "サッカーが一番好きです。",
+      "kana": "スポーツの なか（で） サッカーが いちばん すきです。",
+      "meaning_id": "Di antara olahraga, saya paling suka sepak bola.",
+      "answer": "で",
+      "choices": [
+        "で",
+        "に",
+        "を",
+        "へ"
+      ],
+      "note": "「〜の中で」 menentukan lingkup perbandingan superlatif."
+    },
+    {
+      "id": "bp-13-1",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 13,
+      "before": "夏休みは海へ泳ぎ",
+      "after": "行きます。",
+      "kana": "なつやすみは うみへ およぎ（に） いきます。",
+      "meaning_id": "Libur musim panas saya pergi ke laut untuk berenang.",
+      "answer": "に",
+      "choices": [
+        "に",
+        "で",
+        "を",
+        "へ"
+      ],
+      "note": "「V-masu / N + に 行きます」 menyatakan tujuan pergi."
+    },
+    {
+      "id": "bp-13-2",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 13,
+      "before": "冷たい水",
+      "after": "飲みたいです。",
+      "kana": "つめたい みず（が） のみたいです。",
+      "meaning_id": "Saya ingin minum air dingin.",
+      "answer": "が",
+      "choices": [
+        "が",
+        "に",
+        "で",
+        "へ"
+      ],
+      "note": "Dengan bentuk 「V-たい」, objek sering memakai 「が」 (atau 「を」)."
+    },
+    {
+      "id": "bp-14-1",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 14,
+      "before": "すみません、荷物を持ちましょう",
+      "after": "。",
+      "kana": "すみません、にもつを もちましょう（か）。",
+      "meaning_id": "Permisi, mari saya bantu bawakan barangnya?",
+      "answer": "か",
+      "choices": [
+        "か",
+        "ね",
+        "よ",
+        "の"
+      ],
+      "note": "「V-ましょうか」 dipakai saat menawarkan bantuan dengan sopan."
+    },
+    {
+      "id": "bp-14-2",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 14,
+      "before": "あそこにいる人",
+      "after": "ミラーさんです。",
+      "kana": "あそこに いる ひと（は） ミラーさんです。",
+      "meaning_id": "Orang yang ada di sana adalah Saudara Miller.",
+      "answer": "は",
+      "choices": [
+        "は",
+        "を",
+        "に",
+        "で"
+      ],
+      "note": "「は」 menandai subjek/topik yang sedang diperkenalkan."
+    },
+    {
+      "id": "bp-15-1",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 15,
+      "before": "私は大阪",
+      "after": "住んでいます。",
+      "kana": "わたしは おおさか（に） すんでいます。",
+      "meaning_id": "Saya tinggal di Osaka.",
+      "answer": "に",
+      "choices": [
+        "に",
+        "で",
+        "を",
+        "へ"
+      ],
+      "note": "Kata kerja 「住んでいます」 (tinggal) memakai 「に」 untuk menandai tempat tinggal."
+    },
+    {
+      "id": "bp-15-2",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 15,
+      "before": "私は日本の大学",
+      "after": "日本語を教えています。",
+      "kana": "わたしは にほんの だいがく（で） にほんごを おしえています。",
+      "meaning_id": "Saya mengajar bahasa Jepang di universitas Jepang.",
+      "answer": "で",
+      "choices": [
+        "で",
+        "に",
+        "を",
+        "へ"
+      ],
+      "note": "Aktivitas bekerja/mengajar di suatu lokasi menggunakan 「で」."
+    },
+    {
+      "id": "bp-16-1",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 16,
+      "before": "京都駅",
+      "after": "電車を降ります。",
+      "kana": "きょうとえき（で） でんしゃを おります。",
+      "meaning_id": "Saya turun kereta di Stasiun Kyoto.",
+      "answer": "で",
+      "choices": [
+        "で",
+        "に",
+        "を",
+        "へ"
+      ],
+      "note": "Lokasi titik aksi turun dari kendaraan ditandai dengan 「で」 (objek kendaraannya memakai 「を」)."
+    },
+    {
+      "id": "bp-16-2",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 16,
+      "before": "この駅でバス",
+      "after": "乗ります。",
+      "kana": "このえきで バス（に） のります。",
+      "meaning_id": "Saya naik bus di stasiun ini.",
+      "answer": "に",
+      "choices": [
+        "に",
+        "を",
+        "で",
+        "へ"
+      ],
+      "note": "Kata kerja 「乗ります」 (naik kendaraan) selalu berpasangan dengan 「に」."
+    },
+    {
+      "id": "bp-17-1",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 17,
+      "before": "土曜日",
+      "after": "この本を返さなければなりません。",
+      "kana": "どようび（までに） このほんを かえさなければ なりません。",
+      "meaning_id": "Saya harus mengembalikan buku ini paling lambat hari Sabtu.",
+      "answer": "までに",
+      "choices": [
+        "までに",
+        "まで",
+        "から",
+        "に"
+      ],
+      "note": "「までに」 menyatakan batas waktu terakhir ('paling lambat')."
+    },
+    {
+      "id": "bp-17-2",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 17,
+      "before": "ここで靴",
+      "after": "脱いでください。",
+      "kana": "ここで くつ（を） ぬいでください。",
+      "meaning_id": "Tolong lepas sepatu di sini.",
+      "answer": "を",
+      "choices": [
+        "を",
+        "に",
+        "で",
+        "が"
+      ],
+      "note": "「を」 menandai objek langsung kata kerja 「脱ぎます」."
+    },
+    {
+      "id": "bp-18-1",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 18,
+      "before": "私の趣味は写真",
+      "after": "撮ることです。",
+      "kana": "わたしの しゅみは しゃしん（を） とることです。",
+      "meaning_id": "Hobi saya adalah mengambil foto.",
+      "answer": "を",
+      "choices": [
+        "を",
+        "が",
+        "に",
+        "で"
+      ],
+      "note": "「写真を撮る」 adalah frasa verba objek-langsung dengan 「を」."
+    },
+    {
+      "id": "bp-18-2",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 18,
+      "before": "食事の前",
+      "after": "手を洗います。",
+      "kana": "しょくじの まえ（に） てを あらいます。",
+      "meaning_id": "Sebelum makan saya mencuci tangan.",
+      "answer": "に",
+      "choices": [
+        "に",
+        "で",
+        "を",
+        "へ"
+      ],
+      "note": "「〜の前に」 memakai 「に」 untuk menandai titik waktu sebelumnya."
+    },
+    {
+      "id": "bp-19-1",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 19,
+      "before": "部屋がきれい",
+      "after": "なりました。",
+      "kana": "へやが きれい（に） なりました。",
+      "meaning_id": "Kamarnya menjadi bersih.",
+      "answer": "に",
+      "choices": [
+        "に",
+        "を",
+        "で",
+        "が"
+      ],
+      "note": "Kata sifat-na + 「になります」 membutuhkan partikel 「に」."
+    },
+    {
+      "id": "bp-19-2",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 19,
+      "before": "私は馬",
+      "after": "乗ったことがあります。",
+      "kana": "わたしは うま（に） のったことが あります。",
+      "meaning_id": "Saya pernah menunggang kuda.",
+      "answer": "に",
+      "choices": [
+        "に",
+        "を",
+        "で",
+        "へ"
+      ],
+      "note": "「乗ります」 (naik/menunggang) selalu memakai partikel 「に」."
+    },
+    {
+      "id": "bp-20-1",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 20,
+      "before": "明日うちへ来ない？— うん、行く",
+      "after": "。",
+      "kana": "あした うちへ こない？— うん、いく（よ）。",
+      "meaning_id": "Besok mau datang ke rumah? — Ya, aku datang kok.",
+      "answer": "よ",
+      "choices": [
+        "よ",
+        "か",
+        "を",
+        "に"
+      ],
+      "note": "Partikel akhir 「よ」 memberi penekanan atau info baru kepada lawan bicara."
+    },
+    {
+      "id": "bp-20-2",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 20,
+      "before": "いい天気です",
+      "after": "。",
+      "kana": "いい てんきです（ね）。",
+      "meaning_id": "Cuacanya bagus ya.",
+      "answer": "ね",
+      "choices": [
+        "ね",
+        "を",
+        "に",
+        "で"
+      ],
+      "note": "Partikel akhir 「ね」 dipakai untuk mencari persetujuan atau simpati."
+    },
+    {
+      "id": "bp-21-1",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 21,
+      "before": "首相は来月アメリカへ行く",
+      "after": "言いました。",
+      "kana": "しゅしょうは らいげつ アメリカへ いく（と） いいました。",
+      "meaning_id": "Perdana menteri berkata bulan depan akan pergi ke Amerika.",
+      "answer": "と",
+      "choices": [
+        "と",
+        "に",
+        "を",
+        "が"
+      ],
+      "note": "「と」 menandai isi kutipan sebelum 「言いました」 atau 「思います」."
+    },
+    {
+      "id": "bp-21-2",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 21,
+      "before": "日本の物価",
+      "after": "ついてどう思いますか。",
+      "kana": "にほんの ぶっか（に）ついて どう おもいますか。",
+      "meaning_id": "Bagaimana pendapat Anda tentang harga barang di Jepang?",
+      "answer": "に",
+      "choices": [
+        "に",
+        "で",
+        "を",
+        "へ"
+      ],
+      "note": "Pola 「〜について」 berarti 'tentang / mengenai'."
+    },
+    {
+      "id": "bp-22-1",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 22,
+      "before": "これはミラーさん",
+      "after": "撮った写真です。",
+      "kana": "これは ミラーさん（が） とった しゃしんです。",
+      "meaning_id": "Ini adalah foto yang diambil oleh Saudara Miller.",
+      "answer": "が",
+      "choices": [
+        "が",
+        "は",
+        "を",
+        "で"
+      ],
+      "note": "Subjek di dalam klausa penjelas kata benda memakai 「が」, bukan 「は」."
+    },
+    {
+      "id": "bp-22-2",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 22,
+      "before": "めがね",
+      "after": "掛けている人が先生です。",
+      "kana": "めがね（を） かけている ひとが せんせいです。",
+      "meaning_id": "Orang yang memakai kacamata adalah guru.",
+      "answer": "を",
+      "choices": [
+        "を",
+        "に",
+        "で",
+        "へ"
+      ],
+      "note": "「めがねを掛ける」 memakai 「を」 sebagai objek langsung."
+    },
+    {
+      "id": "bp-23-1",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 23,
+      "before": "この角を右",
+      "after": "曲がってください。",
+      "kana": "このかどを みぎ（へ） まがってください。",
+      "meaning_id": "Tolong belok kanan di pojok ini.",
+      "answer": "へ",
+      "choices": [
+        "へ",
+        "を",
+        "で",
+        "から"
+      ],
+      "note": "Arah belokan ditandai dengan 「へ」 (atau 「に」)."
+    },
+    {
+      "id": "bp-23-2",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 23,
+      "before": "橋",
+      "after": "渡ると、右に病院があります。",
+      "kana": "はし（を） わたると、みぎに びょういんが あります。",
+      "meaning_id": "Kalau menyeberangi jembatan, di sebelah kanan ada rumah sakit.",
+      "answer": "を",
+      "choices": [
+        "を",
+        "に",
+        "で",
+        "へ"
+      ],
+      "note": "Tempat yang dilalui/diseberangi dengan kata kerja gerak seperti 「渡る」 memakai 「を」."
+    },
+    {
+      "id": "bp-24-1",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 24,
+      "before": "山田さんは私",
+      "after": "地図を書いてくれました。",
+      "kana": "やまださんは わたし（に） ちずを かいてくれました。",
+      "meaning_id": "Saudara Yamada menggambarkan peta untuk saya.",
+      "answer": "に",
+      "choices": [
+        "に",
+        "で",
+        "を",
+        "へ"
+      ],
+      "note": "Pihak penerima kebaikan pada 「てくれます」 ditandai dengan 「に」."
+    },
+    {
+      "id": "bp-24-2",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 24,
+      "before": "私は木村さん",
+      "after": "本を貸してあげました。",
+      "kana": "わたしは きむらさん（に） ほんを かしてあげました。",
+      "meaning_id": "Saya meminjamkan buku kepada Saudara Kimura.",
+      "answer": "に",
+      "choices": [
+        "に",
+        "を",
+        "で",
+        "が"
+      ],
+      "note": "Penerima pinjaman pada 「貸してあげます」 memakai 「に」."
+    },
+    {
+      "id": "bp-25-1",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 25,
+      "before": "いくら考えて",
+      "after": "、分かりません。",
+      "kana": "いくら かんがえて（も）、わかりません。",
+      "meaning_id": "Seberapa pun saya berpikir, tetap tidak mengerti.",
+      "answer": "も",
+      "choices": [
+        "も",
+        "と",
+        "が",
+        "に"
+      ],
+      "note": "「いくら + V-て + も」 berarti 'seberapa pun ..., tetap ...'."
+    },
+    {
+      "id": "bp-25-2",
+      "book": 1,
+      "jlpt_level": "N5",
+      "lesson": 25,
+      "before": "駅に着い",
+      "after": "、電話をください。",
+      "kana": "えきに つい（たら）、でんわを ください。",
+      "meaning_id": "Kalau sudah tiba di stasiun, tolong telepon saya.",
+      "answer": "たら",
+      "choices": [
+        "たら",
+        "ても",
+        "から",
+        "ので"
+      ],
+      "note": "「〜たら」 dipakai untuk syarat kejadian yang selesai lebih dulu ('kalau sudah')."
+    },
+    {
+      "id": "bp-26-1",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 26,
+      "before": "ごみはどこ",
+      "after": "出したらいいですか。",
+      "kana": "ごみは どこ（に） だしたら いいですか。",
+      "meaning_id": "Sampah sebaiknya dibuang ke mana?",
+      "answer": "に",
+      "choices": [
+        "に",
+        "で",
+        "を",
+        "から"
+      ],
+      "note": "Titik tujuan menaruh/membuang barang dengan 「出す」 memakai 「に」."
+    },
+    {
+      "id": "bp-26-2",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 26,
+      "before": "日本語の新聞が読める",
+      "after": "ですが、漢字がまだ難しいです。",
+      "kana": "にほんごの しんぶんが よめる（ん）ですが、かんじが まだ むずかしいです。",
+      "meaning_id": "Saya bisa membaca koran Jepang, tetapi Kanjinya masih sulit.",
+      "answer": "ん",
+      "choices": [
+        "ん",
+        "の",
+        "を",
+        "と"
+      ],
+      "note": "「〜んですが」 berfungsi sebagai kalimat pembuka sebelum menyampaikan inti."
+    },
+    {
+      "id": "bp-27-1",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 27,
+      "before": "この部屋から富士山",
+      "after": "見えます。",
+      "kana": "このへやから ふじさん（が） みえます。",
+      "meaning_id": "Dari kamar ini Gunung Fuji terlihat.",
+      "answer": "が",
+      "choices": [
+        "が",
+        "を",
+        "に",
+        "で"
+      ],
+      "note": "Kata kerja 「見えます / 聞こえます」 selalu menandai objeknya dengan 「が」."
+    },
+    {
+      "id": "bp-27-2",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 27,
+      "before": "駅の前に大きいスーパー",
+      "after": "できました。",
+      "kana": "えきの まえに おおきい スーパー（が） できました。",
+      "meaning_id": "Di depan stasiun telah berdiri supermarket besar.",
+      "answer": "が",
+      "choices": [
+        "が",
+        "を",
+        "に",
+        "で"
+      ],
+      "note": "「できます」 (selesai dibangun/terbentuk) menandai subjek barunya dengan 「が」."
+    },
+    {
+      "id": "bp-28-1",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 28,
+      "before": "コーヒーを飲み",
+      "after": "、友達と話しました。",
+      "kana": "コーヒーを のみ（ながら）、ともだちと はなしました。",
+      "meaning_id": "Saya berbicara dengan teman sambil minum kopi.",
+      "answer": "ながら",
+      "choices": [
+        "ながら",
+        "ても",
+        "たら",
+        "ので"
+      ],
+      "note": "「V-masu + ながら」 berarti 'sambil'."
+    },
+    {
+      "id": "bp-28-2",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 28,
+      "before": "この携帯は軽い",
+      "after": "、デザインもいいです。",
+      "kana": "このけいたいは かるい（し）、デザインも いいです。",
+      "meaning_id": "Ponsel ini ringan, desainnya juga bagus.",
+      "answer": "し",
+      "choices": [
+        "し",
+        "が",
+        "から",
+        "のに"
+      ],
+      "note": "「〜し」 menggabungkan beberapa keunggulan atau alasan."
+    },
+    {
+      "id": "bp-29-1",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 29,
+      "before": "会議室の電気",
+      "after": "消えています。",
+      "kana": "かいぎしつの でんき（が） きえています。",
+      "meaning_id": "Lampu ruang rapat dalam keadaan padam.",
+      "answer": "が",
+      "choices": [
+        "が",
+        "を",
+        "に",
+        "で"
+      ],
+      "note": "Kata kerja intransitif 「消えています」 menandai subjek keadaannya dengan 「が」."
+    },
+    {
+      "id": "bp-29-2",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 29,
+      "before": "あっ、コップ",
+      "after": "割れていますよ。",
+      "kana": "あっ、コップ（が） われていますよ。",
+      "meaning_id": "Ah, gelasnya pecah lho!",
+      "answer": "が",
+      "choices": [
+        "が",
+        "を",
+        "に",
+        "で"
+      ],
+      "note": "「割れています」 adalah intransitif (keadaan pecah), jadi memakai 「が」."
+    },
+    {
+      "id": "bp-30-1",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 30,
+      "before": "黒板に予定",
+      "after": "書いてあります。",
+      "kana": "こくばんに よてい（が） かいてあります。",
+      "meaning_id": "Di papan tulis sudah tertulis jadwal.",
+      "answer": "が",
+      "choices": [
+        "が",
+        "を",
+        "に",
+        "で"
+      ],
+      "note": "Pada pola 「V-transitif + てあります」, objek asalnya berubah menjadi 「が」."
+    },
+    {
+      "id": "bp-30-2",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 30,
+      "before": "会議の前に資料をコピーし",
+      "after": "おきます。",
+      "kana": "かいぎの まえに しりょうを コピーし（て） おきます。",
+      "meaning_id": "Sebelum rapat saya fotokopi dokumen terlebih dahulu.",
+      "answer": "て",
+      "choices": [
+        "て",
+        "た",
+        "に",
+        "で"
+      ],
+      "note": "Pola persiapan selalu menggunakan bentuk sambung 「V-て + おきます」."
+    },
+    {
+      "id": "bp-31-1",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 31,
+      "before": "会社を辞めて、自分の店を持とう",
+      "after": "思っています。",
+      "kana": "かいしゃを やめて、じぶんの みせを もとう（と） おもっています。",
+      "meaning_id": "Saya berencana keluar dari kantor dan membuka toko sendiri.",
+      "answer": "と",
+      "choices": [
+        "と",
+        "に",
+        "が",
+        "を"
+      ],
+      "note": "「意向形 + と思っています」 selalu menggunakan partikel kutipan 「と」."
+    },
+    {
+      "id": "bp-31-2",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 31,
+      "before": "日本語を勉強し",
+      "after": "日本へ行きます。",
+      "kana": "にほんごを べんきょうし（に） にほんへ いきます。",
+      "meaning_id": "Saya pergi ke Jepang untuk belajar bahasa Jepang.",
+      "answer": "に",
+      "choices": [
+        "に",
+        "で",
+        "を",
+        "へ"
+      ],
+      "note": "「に」 menyatakan tujuan dari kata kerja perpindahan 「行きます」."
+    },
+    {
+      "id": "bp-32-1",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 32,
+      "before": "今日は暖かいから、コートを着ないほう",
+      "after": "いいですよ。",
+      "kana": "きょうは あたたかいから、コートを きないほう（が） いいですよ。",
+      "meaning_id": "Karena hari ini hangat, sebaiknya tidak usah memakai mantel.",
+      "answer": "が",
+      "choices": [
+        "が",
+        "は",
+        "を",
+        "に"
+      ],
+      "note": "Pola saran 「〜ほうがいいです」 selalu menggunakan partikel 「が」."
+    },
+    {
+      "id": "bp-32-2",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 32,
+      "before": "道が混んでいるから、バスは遅れる",
+      "after": "しれません。",
+      "kana": "みちが こんでいるから、バスは おくれる（かも） しれません。",
+      "meaning_id": "Karena jalanan macet, bus mungkin akan terlambat.",
+      "answer": "かも",
+      "choices": [
+        "かも",
+        "から",
+        "ほど",
+        "まで"
+      ],
+      "note": "「かもしれません」 berarti 'mungkin'."
+    },
+    {
+      "id": "bp-33-1",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 33,
+      "before": "あの漢字はどう読む",
+      "after": "教えてください。",
+      "kana": "あのかんじは どう よむ（か） おしえてください。",
+      "meaning_id": "Tolong beri tahu bagaimana cara membaca Kanji itu.",
+      "answer": "か",
+      "choices": [
+        "か",
+        "と",
+        "を",
+        "に"
+      ],
+      "note": "Pertanyaan dengan kata tanya yang disisipkan dalam kalimat diakhiri 「か」."
+    },
+    {
+      "id": "bp-33-2",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 33,
+      "before": "部長は明日出張する",
+      "after": "言っていました。",
+      "kana": "ぶちょうは あした しゅっちょうする（と） いっていました。",
+      "meaning_id": "Kepala bagian tadi bilang besok akan dinas luar kota.",
+      "answer": "と",
+      "choices": [
+        "と",
+        "か",
+        "に",
+        "が"
+      ],
+      "note": "「と」 menandai isi pesan/ucapan yang disampaikan kembali."
+    },
+    {
+      "id": "bp-34-1",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 34,
+      "before": "説明書のとおり",
+      "after": "組み立てました。",
+      "kana": "せつめいしょの とおり（に） くみたてました。",
+      "meaning_id": "Saya merakitnya sesuai dengan buku petunjuk.",
+      "answer": "に",
+      "choices": [
+        "に",
+        "で",
+        "を",
+        "へ"
+      ],
+      "note": "Pola 「〜とおりに」 selalu memakai 「に」 sebelum kata kerja."
+    },
+    {
+      "id": "bp-34-2",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 34,
+      "before": "しょうゆをつけ",
+      "after": "食べます。",
+      "kana": "しょうゆを つけ（ないで） たべます。",
+      "meaning_id": "Saya makan tanpa memakai kecap asin.",
+      "answer": "ないで",
+      "choices": [
+        "ないで",
+        "なくて",
+        "ずに",
+        "ても"
+      ],
+      "note": "「V-ないで + V2」 berarti melakukan V2 tanpa melakukan V1."
+    },
+    {
+      "id": "bp-35-1",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 35,
+      "before": "辞書を引け",
+      "after": "、意味が分かります。",
+      "kana": "じしょを ひけ（ば）、いみが わかります。",
+      "meaning_id": "Kalau membuka kamus, artinya akan ketahuan.",
+      "answer": "ば",
+      "choices": [
+        "ば",
+        "て",
+        "と",
+        "も"
+      ],
+      "note": "Akhiran syarat 「〜ば」 pada kata kerja menyatakan kondisi ('jika')."
+    },
+    {
+      "id": "bp-35-2",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 35,
+      "before": "練習すればする",
+      "after": "、上手になります。",
+      "kana": "れんしゅうすれば する（ほど）、じょうずに なります。",
+      "meaning_id": "Semakin banyak berlatih, semakin mahir.",
+      "answer": "ほど",
+      "choices": [
+        "ほど",
+        "より",
+        "から",
+        "まで"
+      ],
+      "note": "「V-ば + V-kamus + ほど」 berarti 'semakin ..., semakin ...'."
+    },
+    {
+      "id": "bp-36-1",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 36,
+      "before": "後ろの席からも聞こえる",
+      "after": "大きい声で話します。",
+      "kana": "うしろの せきからも きこえる（ように） おおきい こえで はなします。",
+      "meaning_id": "Saya berbicara dengan suara keras agar terdengar dari kursi belakang.",
+      "answer": "ように",
+      "choices": [
+        "ように",
+        "ために",
+        "ので",
+        "のに"
+      ],
+      "note": "「ように」 dipakai untuk tujuan berupa keadaan/kemampuan (聞こえる)."
+    },
+    {
+      "id": "bp-36-2",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 36,
+      "before": "毎日野菜を食べるよう",
+      "after": "しています。",
+      "kana": "まいにち やさいを たべるよう（に） しています。",
+      "meaning_id": "Saya berusaha makan sayuran setiap hari.",
+      "answer": "に",
+      "choices": [
+        "に",
+        "で",
+        "を",
+        "へ"
+      ],
+      "note": "「〜ようにしています」 berarti membiasakan atau berusaha rutin melakukan sesuatu."
+    },
+    {
+      "id": "bp-37-1",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 37,
+      "before": "私は弟",
+      "after": "パソコンを壊されました。",
+      "kana": "わたしは おとうと（に） パソコンを こわされました。",
+      "meaning_id": "Laptop saya dirusak oleh adik laki-laki.",
+      "answer": "に",
+      "choices": [
+        "に",
+        "で",
+        "を",
+        "から"
+      ],
+      "note": "Dalam kalimat pasif penderitaan (meiwaku ukemi), pelakunya ditandai 「に」."
+    },
+    {
+      "id": "bp-37-2",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 37,
+      "before": "日本の家は木",
+      "after": "造られています。",
+      "kana": "にほんの いえは き（で） つくられています。",
+      "meaning_id": "Rumah Jepang dibuat dari kayu.",
+      "answer": "で",
+      "choices": [
+        "で",
+        "に",
+        "を",
+        "へ"
+      ],
+      "note": "Bahan baku yang masih terlihat wujud aslinya memakai 「で」 (kalau berubah total memakai 「から」)."
+    },
+    {
+      "id": "bp-38-1",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 38,
+      "before": "私は絵を描く",
+      "after": "が好きです。",
+      "kana": "わたしは えを かく（の）が すきです。",
+      "meaning_id": "Saya suka menggambar.",
+      "answer": "の",
+      "choices": [
+        "の",
+        "を",
+        "に",
+        "で"
+      ],
+      "note": "「の」 membedakan kata kerja 「描く」 menjadi kata benda agar bisa diikuti 「が好きです」."
+    },
+    {
+      "id": "bp-38-2",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 38,
+      "before": "窓を閉めるの",
+      "after": "忘れました。",
+      "kana": "まどを しめるの（を） わすれました。",
+      "meaning_id": "Saya lupa menutup jendela.",
+      "answer": "を",
+      "choices": [
+        "を",
+        "が",
+        "に",
+        "で"
+      ],
+      "note": "「〜のを忘れました」 memakai 「を」 sebagai objek kata kerja 「忘れました」."
+    },
+    {
+      "id": "bp-39-1",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 39,
+      "before": "事故",
+      "after": "電車が止まりました。",
+      "kana": "じこ（で） でんしゃが とまりました。",
+      "meaning_id": "Kereta berhenti karena kecelakaan.",
+      "answer": "で",
+      "choices": [
+        "で",
+        "に",
+        "を",
+        "へ"
+      ],
+      "note": "Kata benda penyebab kejadian/bencana ditandai dengan partikel 「で」."
+    },
+    {
+      "id": "bp-39-2",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 39,
+      "before": "風邪を引いた",
+      "after": "、会社を休みました。",
+      "kana": "かぜを ひいた（ので）、かいしゃを やすみました。",
+      "meaning_id": "Karena masuk angin, saya libur kerja.",
+      "answer": "ので",
+      "choices": [
+        "ので",
+        "のに",
+        "ても",
+        "なら"
+      ],
+      "note": "「ので」 menghubungkan sebab dan akibat secara alami dan sopan."
+    },
+    {
+      "id": "bp-40-1",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 40,
+      "before": "部屋が広いかどう",
+      "after": "見に行きます。",
+      "kana": "へやが ひろいかどう（か） みに いきます。",
+      "meaning_id": "Saya pergi melihat apakah kamarnya luas atau tidak.",
+      "answer": "か",
+      "choices": [
+        "か",
+        "が",
+        "と",
+        "を"
+      ],
+      "note": "Pola 「〜かどうか」 berarti 'apakah ... atau tidak'."
+    },
+    {
+      "id": "bp-40-2",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 40,
+      "before": "この箱の重さ",
+      "after": "測ってみてください。",
+      "kana": "このはこの おもさ（を） はかってみてください。",
+      "meaning_id": "Tolong coba ukur berat kotak ini.",
+      "answer": "を",
+      "choices": [
+        "を",
+        "が",
+        "に",
+        "で"
+      ],
+      "note": "「重さを測る」 memakai 「を」 sebagai objek langsung kata kerja mengukur."
+    },
+    {
+      "id": "bp-41-1",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 41,
+      "before": "私は課長",
+      "after": "本をいただきました。",
+      "kana": "わたしは かちょう（に） ほんを いただきました。",
+      "meaning_id": "Saya menerima buku dari kepala seksi (sopan).",
+      "answer": "に",
+      "choices": [
+        "に",
+        "を",
+        "で",
+        "へ"
+      ],
+      "note": "Sumber pemberi pada 「いただきました」 ditandai dengan 「に」 (atau 「から」)."
+    },
+    {
+      "id": "bp-41-2",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 41,
+      "before": "花",
+      "after": "水をやります。",
+      "kana": "はな（に） みずを やります。",
+      "meaning_id": "Saya menyiram (memberi air kepada) bunga.",
+      "answer": "に",
+      "choices": [
+        "に",
+        "を",
+        "で",
+        "へ"
+      ],
+      "note": "「やります」 dipakai saat memberi sesuatu kepada tumbuhan, hewan, atau yang lebih muda; penerimanya memakai 「に」."
+    },
+    {
+      "id": "bp-42-1",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 42,
+      "before": "家族",
+      "after": "ために一生懸命働きます。",
+      "kana": "かぞく（の） ために いっしょうけんめい はたらきます。",
+      "meaning_id": "Saya bekerja keras demi keluarga.",
+      "answer": "の",
+      "choices": [
+        "の",
+        "に",
+        "を",
+        "で"
+      ],
+      "note": "Kata benda sebelum 「ために」 dihubungkan dengan partikel 「の」."
+    },
+    {
+      "id": "bp-42-2",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 42,
+      "before": "このはさみは花を切る",
+      "after": "使います。",
+      "kana": "このはさみは はなを きる（のに） つかいます。",
+      "meaning_id": "Gunting ini digunakan untuk memotong bunga.",
+      "answer": "のに",
+      "choices": [
+        "のに",
+        "ので",
+        "から",
+        "まで"
+      ],
+      "note": "「V-kamus + のに 使います」 menjelaskan kegunaan suatu alat."
+    },
+    {
+      "id": "bp-43-1",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 43,
+      "before": "ボタンが取れそう",
+      "after": "なっています。",
+      "kana": "ボタンが とれそう（に） なっています。",
+      "meaning_id": "Kancingnya terlihat hampir lepas.",
+      "answer": "に",
+      "choices": [
+        "に",
+        "を",
+        "で",
+        "へ"
+      ],
+      "note": "Bentuk 「〜そう」 berfungsi seperti kata sifat-na, sehingga diikuti 「に」 sebelum kata kerja."
+    },
+    {
+      "id": "bp-43-2",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 43,
+      "before": "荷物が重いですから、気をつけ",
+      "after": "運んでください。",
+      "kana": "にもつが おもいですから、きをつけ（て） はこんでください。",
+      "meaning_id": "Karena barangnya berat, tolong angkut dengan hati-hati.",
+      "answer": "て",
+      "choices": [
+        "て",
+        "に",
+        "で",
+        "を"
+      ],
+      "note": "「気をつけて」 menerangkan cara melakukan tindakan berikutnya."
+    },
+    {
+      "id": "bp-44-1",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 44,
+      "before": "この靴は少し大きすぎる",
+      "after": "、小さいのをください。",
+      "kana": "このくつは すこし おおきすぎる（ので）、ちいさいのを ください。",
+      "meaning_id": "Karena sepatu ini agak terlalu besar, tolong berikan yang kecil.",
+      "answer": "ので",
+      "choices": [
+        "ので",
+        "のに",
+        "ても",
+        "より"
+      ],
+      "note": "「ので」 menyatakan alasan permintaan secara sopan."
+    },
+    {
+      "id": "bp-44-2",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 44,
+      "before": "部屋の電気を暗くし",
+      "after": "寝ます。",
+      "kana": "へやの でんきを くらくし（て） ねます。",
+      "meaning_id": "Saya meredupkan lampu kamar lalu tidur.",
+      "answer": "て",
+      "choices": [
+        "て",
+        "に",
+        "を",
+        "が"
+      ],
+      "note": "「V-て」 menyambungkan dua tindakan berurutan."
+    },
+    {
+      "id": "bp-45-1",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 45,
+      "before": "時間に遅れる場合",
+      "after": "、必ず連絡してください。",
+      "kana": "じかんに おくれる ばあい（は）、かならず れんらくしてください。",
+      "meaning_id": "Apabila terlambat, harap pastikan menghubungi kami.",
+      "answer": "は",
+      "choices": [
+        "は",
+        "を",
+        "が",
+        "へ"
+      ],
+      "note": "「〜場合は」 sering diikuti 「は」 untuk menegaskan kondisi topik."
+    },
+    {
+      "id": "bp-45-2",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 45,
+      "before": "一生懸命勉強した",
+      "after": "、試験に落ちました。",
+      "kana": "いっしょうけんめい べんきょうした（のに）、しけんに おちました。",
+      "meaning_id": "Padahal sudah belajar mati-matian, saya gagal ujian.",
+      "answer": "のに",
+      "choices": [
+        "のに",
+        "ので",
+        "から",
+        "たら"
+      ],
+      "note": "「のに」 mengungkapkan rasa kecewa atau hasil yang bertentangan ('padahal')."
+    },
+    {
+      "id": "bp-46-1",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 46,
+      "before": "バスはたった今出たところ",
+      "after": "。",
+      "kana": "バスは たったいま でたところ（です）。",
+      "meaning_id": "Busnya baru saja berangkat.",
+      "answer": "です",
+      "choices": [
+        "です",
+        "ます",
+        "に",
+        "を"
+      ],
+      "note": "Pola 「V-た + ところです」 ditutup dengan kopula 「です」."
+    },
+    {
+      "id": "bp-46-2",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 46,
+      "before": "鍵を掛けたはず",
+      "after": "、開いています。",
+      "kana": "かぎを かけたはず（なのに）、あいています。",
+      "meaning_id": "Seharusnya sudah dikunci, padahal terbuka.",
+      "answer": "なのに",
+      "choices": [
+        "なのに",
+        "なので",
+        "から",
+        "ても"
+      ],
+      "note": "「はず」 berfungsi seperti kata benda, jadi membutuhkan 「なのに」 untuk arti 'padahal'."
+    },
+    {
+      "id": "bp-47-1",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 47,
+      "before": "ニュース",
+      "after": "よると、明日台風が来るそうです。",
+      "kana": "ニュース（に）よると、あした たいふうが くるそうです。",
+      "meaning_id": "Menurut berita, kabarnya besok topan akan datang.",
+      "answer": "に",
+      "choices": [
+        "に",
+        "で",
+        "を",
+        "へ"
+      ],
+      "note": "Pola sumber informasi selalu 「〜によると」."
+    },
+    {
+      "id": "bp-47-2",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 47,
+      "before": "台所からいいにおい",
+      "after": "します。",
+      "kana": "だいどころから いい におい（が） します。",
+      "meaning_id": "Tercium aroma sedap dari dapur.",
+      "answer": "が",
+      "choices": [
+        "が",
+        "を",
+        "に",
+        "で"
+      ],
+      "note": "Sensasi indra (音・声・におい・味) selalu memakai 「〜がします」."
+    },
+    {
+      "id": "bp-48-1",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 48,
+      "before": "部長は田中さん",
+      "after": "大阪へ出張させました。",
+      "kana": "ぶちょうは たなかさん（を） おおさかへ しゅっちょうさせました。",
+      "meaning_id": "Kepala bagian menugaskan Saudara Tanaka dinas ke Osaka.",
+      "answer": "を",
+      "choices": [
+        "を",
+        "に",
+        "で",
+        "が"
+      ],
+      "note": "Pada kausatif kata kerja intransitif (出張する), orang yang disuruh ditandai dengan 「を」."
+    },
+    {
+      "id": "bp-48-2",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 48,
+      "before": "先生は学生",
+      "after": "自由に意見を言わせました。",
+      "kana": "せんせいは がくせい（に） じゆうに いけんを いわせました。",
+      "meaning_id": "Guru membiarkan mahasiswa menyampaikan pendapat dengan bebas.",
+      "answer": "に",
+      "choices": [
+        "に",
+        "を",
+        "で",
+        "へ"
+      ],
+      "note": "Pada kausatif kata kerja transitif (意見を言う), orang yang disuruh/diizinkan memakai 「に」."
+    },
+    {
+      "id": "bp-49-1",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 49,
+      "before": "どちら",
+      "after": "いらっしゃいますか。",
+      "kana": "どちら（へ） いらっしゃいますか。",
+      "meaning_id": "Anda hendak pergi ke mana? (sopan)",
+      "answer": "へ",
+      "choices": [
+        "へ",
+        "を",
+        "で",
+        "から"
+      ],
+      "note": "「いらっしゃいます」 adalah bentuk hormat dari 「行きます」, sehingga arah memakai 「へ」."
+    },
+    {
+      "id": "bp-49-2",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 49,
+      "before": "先生はもうお帰り",
+      "after": "なりました。",
+      "kana": "せんせいは もう おかえり（に） なりました。",
+      "meaning_id": "Guru sudah pulang (hormat).",
+      "answer": "に",
+      "choices": [
+        "に",
+        "を",
+        "で",
+        "が"
+      ],
+      "note": "Pola hormat 「お + V-masu + になります」 selalu memakai 「に」."
+    },
+    {
+      "id": "bp-50-1",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 50,
+      "before": "私が空港までお送り",
+      "after": "ます。",
+      "kana": "わたしが くうこうまで おおくり（し）ます。",
+      "meaning_id": "Biar saya yang mengantar Anda sampai bandara (sopan).",
+      "answer": "し",
+      "choices": [
+        "し",
+        "に",
+        "を",
+        "て"
+      ],
+      "note": "Pola merendah 「お + V-masu + します」 menggunakan 「します」."
+    },
+    {
+      "id": "bp-50-2",
+      "book": 2,
+      "jlpt_level": "N4",
+      "lesson": 50,
+      "before": "明日十時にそちら",
+      "after": "うかがいます。",
+      "kana": "あした じゅうじに そちら（へ） うかがいます。",
+      "meaning_id": "Besok pukul sepuluh saya akan berkunjung ke tempat Anda.",
+      "answer": "へ",
+      "choices": [
+        "へ",
+        "を",
+        "で",
+        "が"
+      ],
+      "note": "「うかがいます」 (berkunjung — merendah) memakai 「へ」 atau 「に」 untuk tujuan."
+    }
+  ]
+}
