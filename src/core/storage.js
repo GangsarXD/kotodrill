@@ -38,6 +38,16 @@ export const DEFAULT_BUNPOU = {
   count: 10,
 };
 
+export const DEFAULT_KOTOBA = {
+  bookTab: 1,
+  selectedLessons: [1, 2, 3, 4, 5],
+  scope: "all",
+  mode: "mc",
+  direction: "jp_to_id",
+  showFurigana: true,
+  count: 15,
+};
+
 export function getTodayKey(date = new Date()) {
   const y = date.getFullYear();
   const m = String(date.getMonth() + 1).padStart(2, "0");
@@ -53,6 +63,7 @@ export function loadState() {
     return {
       progress: parsed.progress || {},
       bunpouDone: parsed.bunpouDone || {},
+      kotobaDone: parsed.kotobaDone || {},
       dailyLog: parsed.dailyLog || {},
       customDeck: Array.isArray(parsed.customDeck) ? parsed.customDeck : [],
       settings: { ...DEFAULT_SETTINGS, ...(parsed.settings || {}) },
@@ -69,6 +80,10 @@ export function loadState() {
         ...DEFAULT_BUNPOU,
         ...(parsed.bunpou || {}),
       },
+      kotoba: {
+        ...DEFAULT_KOTOBA,
+        ...(parsed.kotoba || {}),
+      },
     };
   } catch {
     return createDefaultState();
@@ -79,6 +94,7 @@ export function createDefaultState() {
   return {
     progress: {},
     bunpouDone: {},
+    kotobaDone: {},
     dailyLog: {},
     customDeck: [],
     settings: { ...DEFAULT_SETTINGS },
@@ -87,6 +103,7 @@ export function createDefaultState() {
       sections: { ...DEFAULT_PICKER.sections },
     },
     bunpou: { ...DEFAULT_BUNPOU },
+    kotoba: { ...DEFAULT_KOTOBA },
   };
 }
 

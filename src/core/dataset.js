@@ -16,26 +16,32 @@ export const SECTION_LABELS = {
 };
 
 export async function loadDatasets(customDeck = []) {
-  const [resN5, resN4, resDict, resBunpou] = await Promise.all([
+  const [resN5, resN4, resDict, resBunpou, resKotobaExtra] = await Promise.all([
     fetch("./data/vocab_n5.json"),
     fetch("./data/vocab_n4.json"),
     fetch("./data/kanji_dict.json").catch(() => null),
     fetch("./data/bunpou.json").catch(() => null),
+    fetch("./data/kotoba_extra.json").catch(() => null),
   ]);
 
   if (!resN5.ok || !resN4.ok) {
     throw new Error("Gagal memuat file JSON dataset kosakata.");
   }
 
-  const [n5, n4, kanjiDict, bunpouData] = await Promise.all([
+  const [n5, n4, kanjiDict, bunpouData, kotobaExtra] = await Promise.all([
     resN5.json(),
     resN4.json(),
     resDict && resDict.ok ? resDict.json() : Promise.resolve({}),
     resBunpou && resBunpou.ok ? resBunpou.json() : Promise.resolve({ sentences: [], particles: [] }),
+    resKotobaExtra && resKotobaExtra.ok ? resKotobaExtra.json() : Promise.resolve([]),
   ]);
   const merged = [...n5, ...n4, ...(customDeck || [])];
+  const kotobaCards = [...merged, ...(kotobaExtra || [])].sort(
+    (a, b) => a.lesson - b.lesson || String(a.id).localeCompare(String(b.id))
+  );
   return {
     allCards: merged,
+    kotobaCards,
     kanjiIndex: buildKanjiIndex(merged),
     kanjiDict: kanjiDict || {},
     bunpouData: bunpouData || { sentences: [], particles: [] },

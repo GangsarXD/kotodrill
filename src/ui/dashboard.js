@@ -1,4 +1,4 @@
-import { getBookStats } from "../core/dataset.js";
+import { getBookStats, WORD_TYPE_LABELS } from "../core/dataset.js";
 import { fisherYatesShuffle } from "../core/shuffle.js";
 import { buildSrsQueue, getCardStatus, isLeechCard } from "../core/srs.js";
 import {
@@ -11,14 +11,26 @@ import { escapeHtml, ICONS, openKanjiModal } from "./utils.js";
 let specimenTab = "kanji";
 
 export function renderDashboard(container, ctx) {
-  const { allCards, kanjiIndex, kanjiDict, bunpouData = { sentences: [], particles: [] }, state, actions } = ctx;
+  const {
+    allCards,
+    kotobaCards = [],
+    kanjiIndex,
+    kanjiDict,
+    bunpouData = { sentences: [], particles: [] },
+    state,
+    actions,
+  } = ctx;
   const { progress, dailyLog, settings } = state;
   const bunpouDone = state.bunpouDone || {};
+  const kotobaDone = state.kotobaDone || {};
 
   const book1 = getBookStats(allCards, progress, 1, getCardStatus);
   const book2 = getBookStats(allCards, progress, 2, getCardStatus);
   const totalMastered = book1.mastered + book2.mastered;
   const totalLearning = book1.learning + book2.learning;
+
+  const totalKotoba = kotobaCards.length;
+  const kotobaMastered = kotobaCards.filter((x) => kotobaDone[x.id]).length;
 
   const sentences = bunpouData.sentences || [];
   const particles = bunpouData.particles || [];
@@ -43,6 +55,16 @@ export function renderDashboard(container, ctx) {
     allCards[0];
   const specimenChar = specimenCard?.kanji_chars?.[0] || "練";
 
+  const activeKtLessons = state.kotoba?.selectedLessons?.length
+    ? state.kotoba.selectedLessons
+    : [1, 2, 3, 4, 5];
+  const activeKtSet = new Set(activeKtLessons);
+  const specimenKotoba =
+    kotobaCards.find((k) => activeKtSet.has(k.lesson) && k.is_kana_only && !kotobaDone[k.id]) ||
+    kotobaCards.find((k) => activeKtSet.has(k.lesson) && !kotobaDone[k.id]) ||
+    kotobaCards.find((k) => activeKtSet.has(k.lesson)) ||
+    kotobaCards[0];
+
   const activeBpLessons = state.bunpou?.selectedLessons?.length
     ? state.bunpou.selectedLessons
     : [1, 2, 3, 4, 5];
@@ -66,8 +88,18 @@ export function renderDashboard(container, ctx) {
 
   const reviewDaysCount = heatmap.filter((d) => d.reviews > 0).length;
 
-  const specimenLesson = specimenTab === "bunpou" && specimenBunpou ? specimenBunpou.lesson : specimenCard?.lesson || 1;
-  const specimenLevel = specimenTab === "bunpou" && specimenBunpou ? specimenBunpou.jlpt_level : specimenCard?.jlpt_level || "N5";
+  const specimenLesson =
+    specimenTab === "bunpou" && specimenBunpou
+      ? specimenBunpou.lesson
+      : specimenTab === "kotoba" && specimenKotoba
+        ? specimenKotoba.lesson
+        : specimenCard?.lesson || 1;
+  const specimenLevel =
+    specimenTab === "bunpou" && specimenBunpou
+      ? specimenBunpou.jlpt_level
+      : specimenTab === "kotoba" && specimenKotoba
+        ? specimenKotoba.jlpt_level
+        : specimenCard?.jlpt_level || "N5";
 
   const renderSpecimenContent = () => {
     if (specimenTab === "bunpou" && specimenBunpou) {
@@ -80,6 +112,22 @@ export function renderDashboard(container, ctx) {
             <span class="specimen-meaning">${escapeHtml(specimenBunpou.id_text)}</span>
             <button type="button" id="specimen-bp-go" class="btn-link">
               Latih Bab ${specimenBunpou.lesson} ${ICONS.arrowRight}
+            </button>
+          </div>
+        </div>
+      `;
+    }
+    if (specimenTab === "kotoba" && specimenKotoba) {
+      const hasDiffReading = specimenKotoba.kanji !== specimenKotoba.reading;
+      return `
+        <div class="specimen-bunpou">
+          <div class="specimen-pattern">${escapeHtml(WORD_TYPE_LABELS[specimenKotoba.word_type] || specimenKotoba.word_type)}</div>
+          <div class="specimen-bp-jp jp-text">${escapeHtml(specimenKotoba.kanji)}</div>
+          ${hasDiffReading ? `<div class="specimen-reading jp-text">${escapeHtml(specimenKotoba.reading)}</div>` : ""}
+          <div class="specimen-bp-foot">
+            <span class="specimen-meaning">${escapeHtml(specimenKotoba.meaning_id)}</span>
+            <button type="button" id="specimen-kt-go" class="btn-link">
+              Latih Bab ${specimenKotoba.lesson} ${ICONS.arrowRight}
             </button>
           </div>
         </div>
@@ -106,7 +154,7 @@ export function renderDashboard(container, ctx) {
       <div class="editorial-lead">
         <div class="lead-copy">
           <h1>Latihan Hari Ini</h1>
-          <p class="lead-desc">JLPT N5 &amp; N4 · Kanji &amp; Bunpou</p>
+          <p class="lead-desc">JLPT N5 &amp; N4 · Kanji, Kotoba &amp; Bunpou</p>
 
           <div class="lead-actions">
             <button id="dash-start-srs" class="btn btn-primary btn-lg" ${settings.vacationMode ? "disabled" : ""}>
@@ -117,6 +165,9 @@ export function renderDashboard(container, ctx) {
               }
               ${srsSummary.queue.length > 0 ? ICONS.arrowRight : ICONS.check}
             </button>
+            <button id="dash-go-kotoba" class="btn btn-outline btn-lg">
+              Latih Kotoba
+            </button>
             <button id="dash-go-bunpou" class="btn btn-outline btn-lg">
               Latih Bunpou
             </button>
@@ -125,7 +176,7 @@ export function renderDashboard(container, ctx) {
           <p class="lead-footnote">
             ${
               settings.vacationMode
-                ? `Mode Liburan aktif — matikan jeda untuk SRS, atau pakai Latihan Bebas di menu Kanji.`
+                ? `Mode Liburan aktif — matikan jeda untuk SRS, atau pakai Latihan Bebas.`
                 : `Jatuh tempo <strong>${srsSummary.dueCount}</strong> · Baru <strong>${newCardsDoneToday}/${settings.dailyNewLimit}</strong>`
             }
           </p>
@@ -135,6 +186,7 @@ export function renderDashboard(container, ctx) {
           <div class="specimen-top">
             <div class="specimen-tabs" role="tablist" aria-label="Cuplikan latihan">
               <button type="button" class="specimen-tab ${specimenTab === "kanji" ? "active" : ""}" data-specimen-tab="kanji" role="tab" aria-selected="${specimenTab === "kanji"}">KANJI</button>
+              <button type="button" class="specimen-tab ${specimenTab === "kotoba" ? "active" : ""}" data-specimen-tab="kotoba" role="tab" aria-selected="${specimenTab === "kotoba"}">KOTOBA</button>
               <button type="button" class="specimen-tab ${specimenTab === "bunpou" ? "active" : ""}" data-specimen-tab="bunpou" role="tab" aria-selected="${specimenTab === "bunpou"}">BUNPOU</button>
             </div>
             <span class="mono-tag">BAB ${String(specimenLesson).padStart(2, "0")} · ${specimenLevel}</span>
@@ -147,17 +199,17 @@ export function renderDashboard(container, ctx) {
         <div class="ledger-cell">
           <dt>Jatuh Tempo</dt>
           <dd class="accent-indigo">${srsSummary.dueCount}</dd>
-          <span class="ledger-sub">kartu kanji</span>
-        </div>
-        <div class="ledger-cell">
-          <dt>Ulasan Hari Ini</dt>
-          <dd>${todayReviews}</dd>
-          <span class="ledger-sub">kanji &amp; bunpou</span>
+          <span class="ledger-sub">${todayReviews} ulasan hari ini</span>
         </div>
         <div class="ledger-cell">
           <dt>Kanji Dikuasai</dt>
           <dd class="accent-matcha">${totalMastered}</dd>
           <span class="ledger-sub">${totalLearning} sedang belajar</span>
+        </div>
+        <div class="ledger-cell">
+          <dt>Kotoba Selesai</dt>
+          <dd class="accent-indigo">${kotobaMastered}</dd>
+          <span class="ledger-sub">dari ${totalKotoba} kata</span>
         </div>
         <div class="ledger-cell">
           <dt>Bunpou Selesai</dt>
@@ -185,31 +237,39 @@ export function renderDashboard(container, ctx) {
 
       <div class="section-block">
         <div class="section-head">
-          <h2>Latihan Cepat Bunpou</h2>
-          <button type="button" id="dash-open-bunpou-all" class="btn-link">Atur Bab &amp; Mode ${ICONS.arrowRight}</button>
+          <h2>Latihan Cepat Kotoba &amp; Bunpou</h2>
+          <div class="book-links">
+            <button type="button" id="dash-open-kotoba-all" class="btn-link">Atur Kotoba ${ICONS.arrowRight}</button>
+            <button type="button" id="dash-open-bunpou-all" class="btn-link">Atur Bunpou ${ICONS.arrowRight}</button>
+          </div>
         </div>
 
         <div class="bunpou-quick-grid">
           <article class="quick-card">
             <div>
-              <span class="mono-tag">TERJEMAHAN · ${sentences.length} KALIMAT</span>
-              <h3>Indonesia ↔ Jepang</h3>
-              <p class="muted small-note">Pilihan ganda, susun kata, atau ketik langsung.</p>
+              <span class="mono-tag">KOTOBA · ${totalKotoba} KATA</span>
+              <h3>Kuis Kosakata Cepat</h3>
+              <p class="muted small-note">Hiragana, Katakana, &amp; kata ber-Kanji Bab 1–50.</p>
             </div>
-            <button type="button" id="dash-quick-translate" class="btn btn-outline btn-sm">
-              Mulai Terjemahan ${ICONS.arrowRight}
+            <button type="button" id="dash-quick-kotoba" class="btn btn-outline btn-sm">
+              Mulai Kotoba ${ICONS.arrowRight}
             </button>
           </article>
 
           <article class="quick-card">
             <div>
-              <span class="mono-tag">PARTIKEL · ${particles.length} SOAL</span>
-              <h3>Isi Partikel</h3>
-              <p class="muted small-note">は・が・を・に・で・へ・と・から・ので</p>
+              <span class="mono-tag">BUNPOU · ${totalBunpou} SOAL</span>
+              <h3>Terjemahan &amp; Partikel</h3>
+              <p class="muted small-note">Latihan pola kalimat &amp; partikelは・が・を・に・で.</p>
             </div>
-            <button type="button" id="dash-quick-particle" class="btn btn-outline btn-sm">
-              Mulai Partikel ${ICONS.arrowRight}
-            </button>
+            <div class="book-links">
+              <button type="button" id="dash-quick-translate" class="btn btn-outline btn-sm">
+                Terjemahan ${ICONS.arrowRight}
+              </button>
+              <button type="button" id="dash-quick-particle" class="btn btn-outline btn-sm">
+                Partikel ${ICONS.arrowRight}
+              </button>
+            </div>
           </article>
         </div>
       </div>
@@ -226,7 +286,7 @@ export function renderDashboard(container, ctx) {
               <div>
                 <span class="volume-label">DASAR · JLPT N5</span>
                 <h3>Tingkat N5</h3>
-                <p class="muted">Bab 01–25 · ${book1.total} kosakata</p>
+                <p class="muted">Bab 01–25 · ${book1.total} kata ber-Kanji</p>
               </div>
               <div class="book-pct-wrap">
                 <strong class="book-pct">${book1.masteredPct}<small>%</small></strong>
@@ -249,6 +309,9 @@ export function renderDashboard(container, ctx) {
                 <button class="btn-link" data-quick-lesson="${nextN5Lesson}" data-quick-book="1">
                   Kanji Bab ${nextN5Lesson} ${ICONS.arrowRight}
                 </button>
+                <button class="btn-link" data-quick-kt-lesson="${nextN5Lesson}" data-quick-kt-book="1">
+                  Kotoba Bab ${nextN5Lesson} ${ICONS.arrowRight}
+                </button>
                 <button class="btn-link" data-quick-bp-lesson="${nextN5Lesson}" data-quick-bp-book="1">
                   Bunpou Bab ${nextN5Lesson} ${ICONS.arrowRight}
                 </button>
@@ -261,7 +324,7 @@ export function renderDashboard(container, ctx) {
               <div>
                 <span class="volume-label">LANJUTAN · JLPT N4</span>
                 <h3>Tingkat N4</h3>
-                <p class="muted">Bab 26–50 · ${book2.total} kosakata</p>
+                <p class="muted">Bab 26–50 · ${book2.total} kata ber-Kanji</p>
               </div>
               <div class="book-pct-wrap">
                 <strong class="book-pct">${book2.masteredPct}<small>%</small></strong>
@@ -283,6 +346,9 @@ export function renderDashboard(container, ctx) {
               <div class="book-links">
                 <button class="btn-link" data-quick-lesson="${nextN4Lesson}" data-quick-book="2">
                   Kanji Bab ${nextN4Lesson} ${ICONS.arrowRight}
+                </button>
+                <button class="btn-link" data-quick-kt-lesson="${nextN4Lesson}" data-quick-kt-book="2">
+                  Kotoba Bab ${nextN4Lesson} ${ICONS.arrowRight}
                 </button>
                 <button class="btn-link" data-quick-bp-lesson="${nextN4Lesson}" data-quick-bp-book="2">
                   Bunpou Bab ${nextN4Lesson} ${ICONS.arrowRight}
@@ -340,8 +406,16 @@ export function renderDashboard(container, ctx) {
     });
   });
 
+  container.querySelector("#dash-go-kotoba")?.addEventListener("click", () => {
+    actions.navigate("kotoba");
+  });
+
   container.querySelector("#dash-go-bunpou")?.addEventListener("click", () => {
     actions.navigate("bunpou");
+  });
+
+  container.querySelector("#dash-open-kotoba-all")?.addEventListener("click", () => {
+    actions.navigate("kotoba", { forceSetup: true });
   });
 
   container.querySelector("#dash-open-bunpou-all")?.addEventListener("click", () => {
@@ -369,12 +443,34 @@ export function renderDashboard(container, ctx) {
     if (ch) openKanjiModal(ch, kanjiIndex, progress, kanjiDict);
   });
 
+  container.querySelector("#specimen-kt-go")?.addEventListener("click", () => {
+    if (!specimenKotoba) return;
+    state.kotoba.bookTab = specimenKotoba.book;
+    state.kotoba.selectedLessons = [specimenKotoba.lesson];
+    actions.persistState();
+    actions.navigate("kotoba", { forceSetup: true });
+  });
+
   container.querySelector("#specimen-bp-go")?.addEventListener("click", () => {
     if (!specimenBunpou) return;
     state.bunpou.bookTab = specimenBunpou.book;
     state.bunpou.selectedLessons = [specimenBunpou.lesson];
     actions.persistState();
     actions.navigate("bunpou", { forceSetup: true });
+  });
+
+  container.querySelector("#dash-quick-kotoba")?.addEventListener("click", () => {
+    const filtered = kotobaCards.filter((x) => activeKtSet.has(x.lesson));
+    const source = filtered.length ? filtered : kotobaCards;
+    const picked = fisherYatesShuffle(source).slice(0, Math.min(15, source.length));
+    actions.startKotobaSession({
+      items: picked,
+      allPool: kotobaCards,
+      mode: state.kotoba?.mode || "mc",
+      direction: state.kotoba?.direction || "jp_to_id",
+      showFurigana: state.kotoba?.showFurigana !== false,
+      title: "Kotoba Cepat",
+    });
   });
 
   const launchQuickBunpou = (type) => {
@@ -409,6 +505,17 @@ export function renderDashboard(container, ctx) {
       state.picker.selectedLessons = [lesson];
       actions.persistState();
       actions.navigate("decks", { forceSetup: true });
+    });
+  });
+
+  container.querySelectorAll("[data-quick-kt-lesson]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const lesson = Number(btn.dataset.quickKtLesson);
+      const book = Number(btn.dataset.quickKtBook);
+      state.kotoba.bookTab = book;
+      state.kotoba.selectedLessons = [lesson];
+      actions.persistState();
+      actions.navigate("kotoba", { forceSetup: true });
     });
   });
 
