@@ -19,7 +19,13 @@
         "adalah",
         "pegawai perusahaan"
       ],
-      "note": "Pola dasar 「A は B です」 menyatakan identitas atau status subjek A."
+      "note": "Pola dasar 「A は B です」 menyatakan identitas atau status subjek A.",
+      "alt_jp": [
+        {
+          "jp": "私は会社員だ。",
+          "kana": "わたしは かいしゃいんだ。"
+        }
+      ]
     },
     {
       "id": "bs-01-2",
@@ -40,7 +46,21 @@
         "bukan",
         "mahasiswa"
       ],
-      "note": "「じゃありません」 adalah bentuk negatif sopan dari 「です」."
+      "note": "「じゃありません」 adalah bentuk negatif sopan dari 「です」.",
+      "alt_jp": [
+        {
+          "jp": "サントスさんは学生じゃない。",
+          "kana": "サントスさんは がくせいじゃない。"
+        },
+        {
+          "jp": "サントスさんは学生ではない。",
+          "kana": "サントスさんは がくせいではない。"
+        },
+        {
+          "jp": "サントスさんは学生ではありません。",
+          "kana": "サントスさんは がくせいではありません。"
+        }
+      ]
     },
     {
       "id": "bs-02-1",
@@ -62,7 +82,13 @@
         "kamus",
         "bahasa Jepang"
       ],
-      "note": "「これ」 menunjuk benda dekat pembicara, dan 「の」 menghubungkan dua kata benda."
+      "note": "「これ」 menunjuk benda dekat pembicara, dan 「の」 menghubungkan dua kata benda.",
+      "alt_jp": [
+        {
+          "jp": "これは日本語の辞書だ。",
+          "kana": "これは にほんごの じしょだ。"
+        }
+      ]
     },
     {
       "id": "bs-02-2",
@@ -83,7 +109,13 @@
         "milik",
         "saya"
       ],
-      "note": "「この + kata benda」 menunjuk benda spesifik di dekat pembicara; 「私の」 berarti milik saya."
+      "note": "「この + kata benda」 menunjuk benda spesifik di dekat pembicara; 「私の」 berarti milik saya.",
+      "alt_jp": [
+        {
+          "jp": "この傘は私のだ。",
+          "kana": "このかさは わたしのだ。"
+        }
+      ]
     },
     {
       "id": "bs-03-1",
@@ -104,7 +136,13 @@
         "adalah",
         "ruang rapat"
       ],
-      "note": "「ここ」 menunjuk tempat pembicara berada saat ini."
+      "note": "「ここ」 menunjuk tempat pembicara berada saat ini.",
+      "alt_jp": [
+        {
+          "jp": "ここは会議室だ。",
+          "kana": "ここは かいぎしつだ。"
+        }
+      ]
     },
     {
       "id": "bs-03-2",
@@ -125,7 +163,17 @@
         "harga",
         "sepatu ini?"
       ],
-      "note": "「いくらですか」 digunakan untuk menanyakan harga suatu barang."
+      "note": "「いくらですか」 digunakan untuk menanyakan harga suatu barang.",
+      "alt_jp": [
+        {
+          "jp": "この靴はいくら？",
+          "kana": "このくつは いくら？"
+        },
+        {
+          "jp": "この靴はいくらか。",
+          "kana": "このくつは いくらか。"
+        }
+      ]
     },
     {
       "id": "bs-04-1",
@@ -146,7 +194,13 @@
         "saya bangun",
         "pukul enam"
       ],
-      "note": "Partikel 「に」 menandai titik waktu pasti seperti jam."
+      "note": "Partikel 「に」 menandai titik waktu pasti seperti jam.",
+      "alt_jp": [
+        {
+          "jp": "毎朝六時に起きる。",
+          "kana": "まいあさ ろくじに おきる。"
+        }
+      ]
     },
     {
       "id": "bs-04-2",
@@ -168,7 +222,13 @@
         "dari pukul sembilan",
         "sampai pukul tiga"
       ],
-      "note": "「から」 menyatakan titik mulai dan 「まで」 menyatakan titik akhir waktu."
+      "note": "「から」 menyatakan titik mulai dan 「まで」 menyatakan titik akhir waktu.",
+      "alt_jp": [
+        {
+          "jp": "銀行は九時から三時までだ。",
+          "kana": "ぎんこうは くじから さんじまでだ。"
+        }
+      ]
     },
     {
       "id": "bs-05-1",
@@ -189,7 +249,21 @@
         "saya pergi",
         "ke Kyoto"
       ],
-      "note": "Partikel 「へ」 menunjukkan arah tujuan dengan kata kerja perpindahan seperti 行きます."
+      "note": "Partikel 「へ」 menunjukkan arah tujuan dengan kata kerja perpindahan seperti 行きます.",
+      "alt_jp": [
+        {
+          "jp": "明日京都へ行く。",
+          "kana": "あした きょうとへ いく。"
+        },
+        {
+          "jp": "明日京都に行く。",
+          "kana": "あした きょうとに いく。"
+        },
+        {
+          "jp": "明日京都に行きます。",
+          "kana": "あした きょうとに いきます。"
+        }
+      ]
     },
     {
       "id": "bs-05-2",
@@ -210,7 +284,21 @@
         "ke kantor",
         "naik kereta"
       ],
-      "note": "Partikel 「で」 menyatakan alat transportasi yang dipakai."
+      "note": "Partikel 「で」 menyatakan alat transportasi yang dipakai.",
+      "alt_jp": [
+        {
+          "jp": "電車で会社へ行く。",
+          "kana": "でんしゃで かいしゃへ いく。"
+        },
+        {
+          "jp": "電車で会社に行く。",
+          "kana": "でんしゃで かいしゃに いく。"
+        },
+        {
+          "jp": "電車で会社に行きます。",
+          "kana": "でんしゃで かいしゃに いきます。"
+        }
+      ]
     },
     {
       "id": "bs-06-1",
@@ -231,7 +319,13 @@
         "saya makan",
         "roti"
       ],
-      "note": "Partikel 「を」 menandai objek langsung dari kata kerja transitif."
+      "note": "Partikel 「を」 menandai objek langsung dari kata kerja transitif.",
+      "alt_jp": [
+        {
+          "jp": "毎朝パンを食べる。",
+          "kana": "まいあさ パンを たべる。"
+        }
+      ]
     },
     {
       "id": "bs-06-2",
@@ -252,7 +346,13 @@
         "koran",
         "di stasiun"
       ],
-      "note": "Partikel 「で」 menunjukkan lokasi terjadinya suatu aktivitas."
+      "note": "Partikel 「で」 menunjukkan lokasi terjadinya suatu aktivitas.",
+      "alt_jp": [
+        {
+          "jp": "駅で新聞を買う。",
+          "kana": "えきで しんぶんを かう。"
+        }
+      ]
     },
     {
       "id": "bs-07-1",
@@ -273,7 +373,21 @@
         "nasi",
         "dengan sumpit"
       ],
-      "note": "Partikel 「で」 juga dipakai untuk menyatakan alat atau cara melakukan tindakan."
+      "note": "Partikel 「で」 juga dipakai untuk menyatakan alat atau cara melakukan tindakan.",
+      "alt_jp": [
+        {
+          "jp": "はしでご飯を食べる。",
+          "kana": "はしで ごはんを たべる。"
+        },
+        {
+          "jp": "箸でご飯を食べます。",
+          "kana": "はしで ごはんを たべます。"
+        },
+        {
+          "jp": "箸でご飯を食べる。",
+          "kana": "はしで ごはんを たべる。"
+        }
+      ]
     },
     {
       "id": "bs-07-2",
@@ -294,7 +408,13 @@
         "bunga",
         "kepada teman"
       ],
-      "note": "Partikel 「に」 menandai penerima pada kata kerja memberi 「あげます」."
+      "note": "Partikel 「に」 menandai penerima pada kata kerja memberi 「あげます」.",
+      "alt_jp": [
+        {
+          "jp": "友達に花をあげた。",
+          "kana": "ともだちに はなを あげた。"
+        }
+      ]
     },
     {
       "id": "bs-08-1",
@@ -316,7 +436,13 @@
         "sangat",
         "enak"
       ],
-      "note": "Kata sifat-i langsung diikuti 「です」 dalam kalimat positif sopan."
+      "note": "Kata sifat-i langsung diikuti 「です」 dalam kalimat positif sopan.",
+      "alt_jp": [
+        {
+          "jp": "日本の食べ物はとてもおいしい。",
+          "kana": "にほんの たべものは とても おいしい。"
+        }
+      ]
     },
     {
       "id": "bs-08-2",
@@ -338,7 +464,21 @@
         "tidak begitu",
         "tenang"
       ],
-      "note": "「あまり」 selalu berpasangan dengan bentuk negatif yang berarti 'tidak begitu'."
+      "note": "「あまり」 selalu berpasangan dengan bentuk negatif yang berarti 'tidak begitu'.",
+      "alt_jp": [
+        {
+          "jp": "この町はあまり静かじゃない。",
+          "kana": "このまちは あまり しずかじゃない。"
+        },
+        {
+          "jp": "この町はあまり静かではない。",
+          "kana": "このまちは あまり しずかではない。"
+        },
+        {
+          "jp": "この町はあまり静かではありません。",
+          "kana": "このまちは あまり しずかではありません。"
+        }
+      ]
     },
     {
       "id": "bs-09-1",
@@ -359,7 +499,13 @@
         "masakan",
         "Jepang"
       ],
-      "note": "Objek kesukaan atau kemampuan menggunakan partikel 「が」, bukan 「を」."
+      "note": "Objek kesukaan atau kemampuan menggunakan partikel 「が」, bukan 「を」.",
+      "alt_jp": [
+        {
+          "jp": "私は日本料理が好きだ。",
+          "kana": "わたしは にほんりょうりが すきだ。"
+        }
+      ]
     },
     {
       "id": "bs-09-2",
@@ -381,7 +527,13 @@
         "saya tidak",
         "membaca koran"
       ],
-      "note": "「から」 di akhir klausa pertama menyatakan alasan atau sebab."
+      "note": "「から」 di akhir klausa pertama menyatakan alasan atau sebab.",
+      "alt_jp": [
+        {
+          "jp": "時間がないから、新聞を読まない。",
+          "kana": "じかんが ないから、しんぶんを よまない。"
+        }
+      ]
     },
     {
       "id": "bs-10-1",
@@ -402,7 +554,13 @@
         "ada",
         "foto"
       ],
-      "note": "「あります」 dipakai untuk keberadaan benda mati, dengan lokasi ditandai 「に」."
+      "note": "「あります」 dipakai untuk keberadaan benda mati, dengan lokasi ditandai 「に」.",
+      "alt_jp": [
+        {
+          "jp": "机の上に写真がある。",
+          "kana": "つくえの うえに しゃしんが ある。"
+        }
+      ]
     },
     {
       "id": "bs-10-2",
@@ -423,7 +581,13 @@
         "ada",
         "kucing"
       ],
-      "note": "「います」 dipakai untuk keberadaan makhluk hidup (orang dan hewan)."
+      "note": "「います」 dipakai untuk keberadaan makhluk hidup (orang dan hewan).",
+      "alt_jp": [
+        {
+          "jp": "庭に猫がいる。",
+          "kana": "にわに ねこが いる。"
+        }
+      ]
     },
     {
       "id": "bs-11-1",
@@ -444,7 +608,13 @@
         "empat buah",
         "apel"
       ],
-      "note": "Kata bilangan satuan seperti 「四つ」 diletakkan sebelum kata kerja tanpa partikel."
+      "note": "Kata bilangan satuan seperti 「四つ」 diletakkan sebelum kata kerja tanpa partikel.",
+      "alt_jp": [
+        {
+          "jp": "りんごを四つ買った。",
+          "kana": "りんごを よっつ かった。"
+        }
+      ]
     },
     {
       "id": "bs-11-2",
@@ -465,7 +635,13 @@
         "di Jepang",
         "kira-kira satu tahun"
       ],
-      "note": "「ぐらい」 di belakang durasi menyatakan perkiraan ('kira-kira')."
+      "note": "「ぐらい」 di belakang durasi menyatakan perkiraan ('kira-kira').",
+      "alt_jp": [
+        {
+          "jp": "日本に一年ぐらいいる。",
+          "kana": "にほんに いちねんぐらい いる。"
+        }
+      ]
     },
     {
       "id": "bs-12-1",
@@ -486,7 +662,13 @@
         "lebih murah",
         "daripada pesawat"
       ],
-      "note": "「A は B より Adj」 membandingkan dua hal: A lebih ... daripada B."
+      "note": "「A は B より Adj」 membandingkan dua hal: A lebih ... daripada B.",
+      "alt_jp": [
+        {
+          "jp": "新幹線は飛行機より安い。",
+          "kana": "しんかんせんは ひこうきより やすい。"
+        }
+      ]
     },
     {
       "id": "bs-12-2",
@@ -508,7 +690,13 @@
         "saya paling suka",
         "musim semi"
       ],
-      "note": "「〜の中で ... が一番」 menyatakan tingkat paling (superlatif)."
+      "note": "「〜の中で ... が一番」 menyatakan tingkat paling (superlatif).",
+      "alt_jp": [
+        {
+          "jp": "季節の中で春が一番好きだ。",
+          "kana": "きせつの なかで はるが いちばん すきだ。"
+        }
+      ]
     },
     {
       "id": "bs-13-1",
@@ -530,7 +718,13 @@
         "kamera",
         "baru"
       ],
-      "note": "「欲しいです」 menyatakan keinginan memiliki benda; objeknya memakai 「が」."
+      "note": "「欲しいです」 menyatakan keinginan memiliki benda; objeknya memakai 「が」.",
+      "alt_jp": [
+        {
+          "jp": "私は新しいカメラが欲しい。",
+          "kana": "わたしは あたらしい カメラが ほしい。"
+        }
+      ]
     },
     {
       "id": "bs-13-2",
@@ -552,7 +746,17 @@
         "pergi berwisata",
         "ke Jepang"
       ],
-      "note": "「V-masu + たいです」 menyatakan keinginan melakukan aksi; 「に」 menandai tujuan pergi."
+      "note": "「V-masu + たいです」 menyatakan keinginan melakukan aksi; 「に」 menandai tujuan pergi.",
+      "alt_jp": [
+        {
+          "jp": "私は日本へ旅行に行きたい。",
+          "kana": "わたしは にほんへ りょこうに いきたい。"
+        },
+        {
+          "jp": "私は日本に旅行に行きたい。",
+          "kana": "わたしは にほんに りょこうに いきたい。"
+        }
+      ]
     },
     {
       "id": "bs-14-1",
@@ -595,7 +799,13 @@
         "sedang",
         "turun hujan"
       ],
-      "note": "「V-て + います」 menyatakan aktivitas yang sedang berlangsung saat ini."
+      "note": "「V-て + います」 menyatakan aktivitas yang sedang berlangsung saat ini.",
+      "alt_jp": [
+        {
+          "jp": "今雨が降っている。",
+          "kana": "いま あめが ふっている。"
+        }
+      ]
     },
     {
       "id": "bs-15-1",
@@ -617,7 +827,17 @@
         "mengambil foto",
         "di sini?"
       ],
-      "note": "「V-て + もいいですか」 digunakan untuk meminta izin."
+      "note": "「V-て + もいいですか」 digunakan untuk meminta izin.",
+      "alt_jp": [
+        {
+          "jp": "ここで写真を撮ってもいい？",
+          "kana": "ここで しゃしんを とってもいい？"
+        },
+        {
+          "jp": "ここで写真を撮ってもいいか。",
+          "kana": "ここで しゃしんを とってもいいか。"
+        }
+      ]
     },
     {
       "id": "bs-15-2",
@@ -639,7 +859,17 @@
         "tidak boleh",
         "merokok"
       ],
-      "note": "「V-て + はいけません」 menyatakan larangan."
+      "note": "「V-て + はいけません」 menyatakan larangan.",
+      "alt_jp": [
+        {
+          "jp": "ここでたばこを吸ってはいけない。",
+          "kana": "ここで たばこを すっては いけない。"
+        },
+        {
+          "jp": "ここでたばこを吸っちゃだめ。",
+          "kana": "ここで たばこを すっちゃだめ。"
+        }
+      ]
     },
     {
       "id": "bs-16-1",
@@ -661,7 +891,13 @@
         "lalu",
         "minum kopi"
       ],
-      "note": "Bentuk 「V-て」 menghubungkan dua atau lebih kegiatan secara berurutan."
+      "note": "Bentuk 「V-て」 menghubungkan dua atau lebih kegiatan secara berurutan.",
+      "alt_jp": [
+        {
+          "jp": "朝起きて、コーヒーを飲む。",
+          "kana": "あさ おきて、コーヒーを のむ。"
+        }
+      ]
     },
     {
       "id": "bs-16-2",
@@ -683,7 +919,13 @@
         "saya pergi",
         "makan"
       ],
-      "note": "「V-てから」 menegaskan aksi kedua dilakukan setelah aksi pertama tuntas."
+      "note": "「V-てから」 menegaskan aksi kedua dilakukan setelah aksi pertama tuntas.",
+      "alt_jp": [
+        {
+          "jp": "仕事が終わってから、食事に行く。",
+          "kana": "しごとが おわってから、しょくじに いく。"
+        }
+      ]
     },
     {
       "id": "bs-17-1",
@@ -727,7 +969,17 @@
         "saya harus",
         "minum obat"
       ],
-      "note": "「V-ない (tanpa い) + ければなりません」 menyatakan kewajiban ('harus')."
+      "note": "「V-ない (tanpa い) + ければなりません」 menyatakan kewajiban ('harus').",
+      "alt_jp": [
+        {
+          "jp": "毎日薬を飲まなければならない。",
+          "kana": "まいにち くすりを のまなければ ならない。"
+        },
+        {
+          "jp": "毎日薬を飲まないといけない。",
+          "kana": "まいにち くすりを のまないと いけない。"
+        }
+      ]
     },
     {
       "id": "bs-18-1",
@@ -749,7 +1001,13 @@
         "membaca",
         "Kanji"
       ],
-      "note": "「V-kamus + ことができます」 menyatakan kemampuan melakukan suatu tindakan."
+      "note": "「V-kamus + ことができます」 menyatakan kemampuan melakukan suatu tindakan.",
+      "alt_jp": [
+        {
+          "jp": "私は漢字を読むことができる。",
+          "kana": "わたしは かんじを よむことが できる。"
+        }
+      ]
     },
     {
       "id": "bs-18-2",
@@ -770,7 +1028,13 @@
         "saya membaca",
         "buku"
       ],
-      "note": "「V-kamus + 前に」 berarti 'sebelum melakukan V'."
+      "note": "「V-kamus + 前に」 berarti 'sebelum melakukan V'.",
+      "alt_jp": [
+        {
+          "jp": "寝る前に本を読む。",
+          "kana": "ねるまえに ほんを よむ。"
+        }
+      ]
     },
     {
       "id": "bs-19-1",
@@ -792,7 +1056,21 @@
         "pergi",
         "ke Jepang"
       ],
-      "note": "「V-た + ことがあります」 menyatakan pengalaman di masa lalu ('pernah')."
+      "note": "「V-た + ことがあります」 menyatakan pengalaman di masa lalu ('pernah').",
+      "alt_jp": [
+        {
+          "jp": "私は日本へ行ったことがある。",
+          "kana": "わたしは にほんへ いったことが ある。"
+        },
+        {
+          "jp": "私は日本に行ったことがある。",
+          "kana": "わたしは にほんに いったことが ある。"
+        },
+        {
+          "jp": "私は日本に行ったことがあります。",
+          "kana": "わたしは にほんに いったことが あります。"
+        }
+      ]
     },
     {
       "id": "bs-19-2",
@@ -814,7 +1092,13 @@
         "saya membaca buku,",
         "menonton film, dll."
       ],
-      "note": "「V-たり V-たりします」 menyebutkan beberapa contoh kegiatan secara tidak berurutan."
+      "note": "「V-たり V-たりします」 menyebutkan beberapa contoh kegiatan secara tidak berurutan.",
+      "alt_jp": [
+        {
+          "jp": "休みの日は本を読んだり映画を見たりする。",
+          "kana": "やすみの ひは ほんを よんだり えいがを みたり する。"
+        }
+      ]
     },
     {
       "id": "bs-20-1",
@@ -856,7 +1140,13 @@
         "tidak menonton",
         "film"
       ],
-      "note": "「見なかった」 adalah bentuk lampau negatif biasa dari 「見ます」."
+      "note": "「見なかった」 adalah bentuk lampau negatif biasa dari 「見ます」.",
+      "alt_jp": [
+        {
+          "jp": "昨日映画を見なかった。",
+          "kana": "きのう えいがを みなかった。"
+        }
+      ]
     },
     {
       "id": "bs-21-1",
@@ -878,7 +1168,13 @@
         "besok akan",
         "turun hujan"
       ],
-      "note": "「Bentuk biasa + と思います」 menyatakan dugaan atau pendapat pribadi."
+      "note": "「Bentuk biasa + と思います」 menyatakan dugaan atau pendapat pribadi.",
+      "alt_jp": [
+        {
+          "jp": "明日は雨が降ると思う。",
+          "kana": "あしたは あめが ふる と おもう。"
+        }
+      ]
     },
     {
       "id": "bs-21-2",
@@ -900,7 +1196,13 @@
         "minggu depan",
         "akan libur"
       ],
-      "note": "「Bentuk biasa + と言いました」 dipakai untuk kutipan tidak langsung."
+      "note": "「Bentuk biasa + と言いました」 dipakai untuk kutipan tidak langsung.",
+      "alt_jp": [
+        {
+          "jp": "田中さんは来週休むと言った。",
+          "kana": "たなかさんは らいしゅう やすむと いった。"
+        }
+      ]
     },
     {
       "id": "bs-22-1",
@@ -922,7 +1224,13 @@
         "yang dibuat",
         "oleh ibu"
       ],
-      "note": "Klausa penjelas diletakkan tepat sebelum kata benda; subjek di dalamnya memakai 「が」."
+      "note": "Klausa penjelas diletakkan tepat sebelum kata benda; subjek di dalamnya memakai 「が」.",
+      "alt_jp": [
+        {
+          "jp": "これは母が作ったケーキだ。",
+          "kana": "これは ははが つくった ケーキだ。"
+        }
+      ]
     },
     {
       "id": "bs-22-2",
@@ -944,7 +1252,13 @@
         "untuk makan",
         "sarapan"
       ],
-      "note": "Kata kerja bentuk biasa langsung menerangkan kata benda 「時間」 (waktu)."
+      "note": "Kata kerja bentuk biasa langsung menerangkan kata benda 「時間」 (waktu).",
+      "alt_jp": [
+        {
+          "jp": "朝ご飯を食べる時間がない。",
+          "kana": "あさごはんを たべる じかんが ない。"
+        }
+      ]
     },
     {
       "id": "bs-23-1",
@@ -965,7 +1279,13 @@
         "saya berhati-hati",
         "terhadap mobil"
       ],
-      "note": "「V-kamus + とき」 berarti 'saat/ketika akan melakukan sesuatu'."
+      "note": "「V-kamus + とき」 berarti 'saat/ketika akan melakukan sesuatu'.",
+      "alt_jp": [
+        {
+          "jp": "道を渡るとき、車に気をつける。",
+          "kana": "みちを わたるとき、くるまに きをつける。"
+        }
+      ]
     },
     {
       "id": "bs-23-2",
@@ -987,7 +1307,13 @@
         "uang kembaliannya",
         "keluar"
       ],
-      "note": "「V-kamus + と」 menyatakan hasil otomatis atau hukum sebab-akibat pasti."
+      "note": "「V-kamus + と」 menyatakan hasil otomatis atau hukum sebab-akibat pasti.",
+      "alt_jp": [
+        {
+          "jp": "このボタンを押すと、お釣りが出る。",
+          "kana": "このボタンを おすと、おつりが でる。"
+        }
+      ]
     },
     {
       "id": "bs-24-1",
@@ -1009,7 +1335,13 @@
         "meminjamkan buku",
         "kepada saya"
       ],
-      "note": "「V-て + くれます」 dipakai ketika orang lain melakukan kebaikan untuk kita."
+      "note": "「V-て + くれます」 dipakai ketika orang lain melakukan kebaikan untuk kita.",
+      "alt_jp": [
+        {
+          "jp": "友達が私に本を貸してくれた。",
+          "kana": "ともだちが わたしに ほんを かしてくれた。"
+        }
+      ]
     },
     {
       "id": "bs-24-2",
@@ -1031,7 +1363,13 @@
         "bahasa Jepang",
         "oleh guru"
       ],
-      "note": "「V-て + もらいます」 menyatakan kita menerima bantuan/tindakan dari orang lain."
+      "note": "「V-て + もらいます」 menyatakan kita menerima bantuan/tindakan dari orang lain.",
+      "alt_jp": [
+        {
+          "jp": "先生に日本語を教えてもらった。",
+          "kana": "せんせいに にほんごを おしえてもらった。"
+        }
+      ]
     },
     {
       "id": "bs-25-1",
@@ -1053,7 +1391,13 @@
         "saya ingin",
         "berwisata"
       ],
-      "note": "「Bentuk た + ら」 menyatakan pengandaian ('kalau / apabila')."
+      "note": "「Bentuk た + ら」 menyatakan pengandaian ('kalau / apabila').",
+      "alt_jp": [
+        {
+          "jp": "お金があったら、旅行したい。",
+          "kana": "おかねが あったら、りょこうしたい。"
+        }
+      ]
     },
     {
       "id": "bs-25-2",
@@ -1074,7 +1418,13 @@
         "saya tetap",
         "pergi keluar"
       ],
-      "note": "「V-て + も」 berarti 'meskipun / walaupun'."
+      "note": "「V-て + も」 berarti 'meskipun / walaupun'.",
+      "alt_jp": [
+        {
+          "jp": "雨が降っても、出かける。",
+          "kana": "あめが ふっても、でかける。"
+        }
+      ]
     },
     {
       "id": "bs-26-1",
@@ -1094,7 +1444,21 @@
         "Kepala saya",
         "sakit"
       ],
-      "note": "「Bentuk biasa + んです」 dipakai untuk menjelaskan keadaan atau alasan dengan nuansa penekanan."
+      "note": "「Bentuk biasa + んです」 dipakai untuk menjelaskan keadaan atau alasan dengan nuansa penekanan.",
+      "alt_jp": [
+        {
+          "jp": "頭が痛いんだ。",
+          "kana": "あたまが いたいんだ。"
+        },
+        {
+          "jp": "頭が痛いのです。",
+          "kana": "あたまが いたいのです。"
+        },
+        {
+          "jp": "頭が痛いのだ。",
+          "kana": "あたまが いたいのだ。"
+        }
+      ]
     },
     {
       "id": "bs-26-2",
@@ -1138,7 +1502,13 @@
         "bahasa Jepang",
         "sedikit"
       ],
-      "note": "Kata kerja bentuk potensial (話せます) menandai objeknya dengan partikel 「が」."
+      "note": "Kata kerja bentuk potensial (話せます) menandai objeknya dengan partikel 「が」.",
+      "alt_jp": [
+        {
+          "jp": "私は日本語が少し話せる。",
+          "kana": "わたしは にほんごが すこし はなせる。"
+        }
+      ]
     },
     {
       "id": "bs-27-2",
@@ -1159,7 +1529,13 @@
         "menulis",
         "sepuluh Kanji"
       ],
-      "note": "「〜しか + negatif」 berarti 'hanya' dengan nuansa jumlah yang terasa sedikit."
+      "note": "「〜しか + negatif」 berarti 'hanya' dengan nuansa jumlah yang terasa sedikit.",
+      "alt_jp": [
+        {
+          "jp": "漢字が十しか書けない。",
+          "kana": "かんじが じゅうしか かけない。"
+        }
+      ]
     },
     {
       "id": "bs-28-1",
@@ -1180,7 +1556,13 @@
         "sambil",
         "mendengarkan musik"
       ],
-      "note": "「V1-masu + ながら V2」 menyatakan dua aksi dilakukan bersamaan (V2 aksi utama)."
+      "note": "「V1-masu + ながら V2」 menyatakan dua aksi dilakukan bersamaan (V2 aksi utama).",
+      "alt_jp": [
+        {
+          "jp": "音楽を聞きながら勉強する。",
+          "kana": "おんがくを ききながら べんきょうする。"
+        }
+      ]
     },
     {
       "id": "bs-28-2",
@@ -1201,7 +1583,13 @@
         "sudah murah,",
         "enak pula"
       ],
-      "note": "「〜し、〜」 dipakai untuk menyebutkan beberapa alasan atau sifat sekaligus."
+      "note": "「〜し、〜」 dipakai untuk menyebutkan beberapa alasan atau sifat sekaligus.",
+      "alt_jp": [
+        {
+          "jp": "この店は安いし、おいしい。",
+          "kana": "このみせは やすいし、おいしい。"
+        }
+      ]
     },
     {
       "id": "bs-29-1",
@@ -1221,7 +1609,13 @@
         "dalam keadaan",
         "terbuka"
       ],
-      "note": "Kata kerja intransitif + 「ています」 menggambarkan kondisi hasil yang terlihat sekarang."
+      "note": "Kata kerja intransitif + 「ています」 menggambarkan kondisi hasil yang terlihat sekarang.",
+      "alt_jp": [
+        {
+          "jp": "窓が開いている。",
+          "kana": "まどが あいている。"
+        }
+      ]
     },
     {
       "id": "bs-29-2",
@@ -1243,7 +1637,13 @@
         "melupakan payung",
         "di kereta"
       ],
-      "note": "「V-て + しまいました」 menyatakan penyesalan atau tindakan yang telanjur selesai."
+      "note": "「V-て + しまいました」 menyatakan penyesalan atau tindakan yang telanjur selesai.",
+      "alt_jp": [
+        {
+          "jp": "電車に傘を忘れてしまった。",
+          "kana": "でんしゃに かさを わすれて しまった。"
+        }
+      ]
     },
     {
       "id": "bs-30-1",
@@ -1264,7 +1664,13 @@
         "sudah terpasang",
         "kalender"
       ],
-      "note": "Kata kerja transitif + 「てあります」 menyatakan kondisi hasil tindakan yang sengaja dilakukan."
+      "note": "Kata kerja transitif + 「てあります」 menyatakan kondisi hasil tindakan yang sengaja dilakukan.",
+      "alt_jp": [
+        {
+          "jp": "壁にカレンダーが掛けてある。",
+          "kana": "かべに カレンダーが かけてある。"
+        }
+      ]
     },
     {
       "id": "bs-30-2",
@@ -1285,7 +1691,13 @@
         "saya membeli tiket",
         "terlebih dahulu"
       ],
-      "note": "「V-て + おきます」 berarti melakukan sesuatu sebelumnya sebagai persiapan."
+      "note": "「V-て + おきます」 berarti melakukan sesuatu sebelumnya sebagai persiapan.",
+      "alt_jp": [
+        {
+          "jp": "旅行の前に切符を買っておく。",
+          "kana": "りょこうの まえに きっぷを かっておく。"
+        }
+      ]
     },
     {
       "id": "bs-31-1",
@@ -1307,7 +1719,21 @@
         "saya berencana",
         "kuliah di Jepang"
       ],
-      "note": "Bentuk ajakan/niat (意向形) + 「と思っています」 menyatakan rencana yang sudah dipikirkan."
+      "note": "Bentuk ajakan/niat (意向形) + 「と思っています」 menyatakan rencana yang sudah dipikirkan.",
+      "alt_jp": [
+        {
+          "jp": "来年日本へ留学しようと思っている。",
+          "kana": "らいねん にほんへ りゅうがくしようと おもっている。"
+        },
+        {
+          "jp": "来年日本に留学しようと思っている。",
+          "kana": "らいねん にほんに りゅうがくしようと おもっている。"
+        },
+        {
+          "jp": "来年日本に留学しようと思っています。",
+          "kana": "らいねん にほんに りゅうがくしようと おもっています。"
+        }
+      ]
     },
     {
       "id": "bs-31-2",
@@ -1329,7 +1755,13 @@
         "saya bermaksud",
         "istirahat di rumah"
       ],
-      "note": "「V-kamus + つもりです」 menyatakan niat atau rencana yang tegas."
+      "note": "「V-kamus + つもりです」 menyatakan niat atau rencana yang tegas.",
+      "alt_jp": [
+        {
+          "jp": "週末は家で休むつもりだ。",
+          "kana": "しゅうまつは いえで やすむつもりだ。"
+        }
+      ]
     },
     {
       "id": "bs-32-1",
@@ -1351,7 +1783,13 @@
         "berolahraga",
         "setiap hari"
       ],
-      "note": "「V-た + ほうがいいです」 dipakai untuk memberi saran atau anjuran."
+      "note": "「V-た + ほうがいいです」 dipakai untuk memberi saran atau anjuran.",
+      "alt_jp": [
+        {
+          "jp": "毎日運動したほうがいい。",
+          "kana": "まいにち うんどうした ほうがいい。"
+        }
+      ]
     },
     {
       "id": "bs-32-2",
@@ -1373,7 +1811,13 @@
         "mungkin akan",
         "turun salju"
       ],
-      "note": "「Bentuk biasa + かもしれません」 menyatakan kemungkinan ('mungkin')."
+      "note": "「Bentuk biasa + かもしれません」 menyatakan kemungkinan ('mungkin').",
+      "alt_jp": [
+        {
+          "jp": "明日は雪が降るかもしれない。",
+          "kana": "あしたは ゆきが ふるかも しれない。"
+        }
+      ]
     },
     {
       "id": "bs-33-1",
@@ -1416,7 +1860,13 @@
         "berarti",
         "tidak boleh masuk"
       ],
-      "note": "「〜という意味です」 digunakan untuk menjelaskan makna kata atau tanda."
+      "note": "「〜という意味です」 digunakan untuk menjelaskan makna kata atau tanda.",
+      "alt_jp": [
+        {
+          "jp": "「立入禁止」は入ってはいけないという意味だ。",
+          "kana": "「たちいりきんし」は はいっては いけないと いう いみだ。"
+        }
+      ]
     },
     {
       "id": "bs-34-1",
@@ -1460,7 +1910,13 @@
         "saya pergi",
         "minum"
       ],
-      "note": "「V-た + あとで」 menyatakan aksi kedua terjadi setelah aksi pertama."
+      "note": "「V-た + あとで」 menyatakan aksi kedua terjadi setelah aksi pertama.",
+      "alt_jp": [
+        {
+          "jp": "仕事が終わったあとで、飲みに行く。",
+          "kana": "しごとが おわった あとで、のみに いく。"
+        }
+      ]
     },
     {
       "id": "bs-35-1",
@@ -1481,7 +1937,13 @@
         "bunga sakura",
         "akan mekar"
       ],
-      "note": "Bentuk syarat 「〜ば」 menyatakan kondisi yang wajar atau umum terjadi."
+      "note": "Bentuk syarat 「〜ば」 menyatakan kondisi yang wajar atau umum terjadi.",
+      "alt_jp": [
+        {
+          "jp": "春になれば、桜が咲く。",
+          "kana": "はるになれば、さくらが さく。"
+        }
+      ]
     },
     {
       "id": "bs-35-2",
@@ -1502,7 +1964,13 @@
         "saya beli",
         "laptop ini"
       ],
-      "note": "「〜なら」 menanggapi topik atau kondisi tertentu ('kalau memang ...')."
+      "note": "「〜なら」 menanggapi topik atau kondisi tertentu ('kalau memang ...').",
+      "alt_jp": [
+        {
+          "jp": "安いなら、このパソコンを買う。",
+          "kana": "やすいなら、このパソコンを かう。"
+        }
+      ]
     },
     {
       "id": "bs-36-1",
@@ -1523,7 +1991,13 @@
         "agar",
         "tidak lupa"
       ],
-      "note": "「V-ない / potensial + ように」 menyatakan tujuan yang tidak sepenuhnya di bawah kendali langsung."
+      "note": "「V-ない / potensial + ように」 menyatakan tujuan yang tidak sepenuhnya di bawah kendali langsung.",
+      "alt_jp": [
+        {
+          "jp": "忘れないようにメモを書く。",
+          "kana": "わすれないように メモを かく。"
+        }
+      ]
     },
     {
       "id": "bs-36-2",
@@ -1544,7 +2018,13 @@
         "berbicara",
         "bahasa Jepang"
       ],
-      "note": "「V-potensial + ようになりました」 menyatakan perubahan kemampuan dari tidak bisa menjadi bisa."
+      "note": "「V-potensial + ようになりました」 menyatakan perubahan kemampuan dari tidak bisa menjadi bisa.",
+      "alt_jp": [
+        {
+          "jp": "日本語が話せるようになった。",
+          "kana": "にほんごが はなせるように なった。"
+        }
+      ]
     },
     {
       "id": "bs-37-1",
@@ -1565,7 +2045,13 @@
         "dipuji",
         "oleh guru"
       ],
-      "note": "Pada kalimat pasif, pelaku tindakan ditandai dengan partikel 「に」."
+      "note": "Pada kalimat pasif, pelaku tindakan ditandai dengan partikel 「に」.",
+      "alt_jp": [
+        {
+          "jp": "私は先生に褒められた。",
+          "kana": "わたしは せんせいに ほめられた。"
+        }
+      ]
     },
     {
       "id": "bs-37-2",
@@ -1586,7 +2072,13 @@
         "didirikan",
         "seratus tahun lalu"
       ],
-      "note": "Bentuk pasif sering dipakai untuk fakta sejarah ketika pelaku tidak perlu disebut."
+      "note": "Bentuk pasif sering dipakai untuk fakta sejarah ketika pelaku tidak perlu disebut.",
+      "alt_jp": [
+        {
+          "jp": "この建物は百年前に建てられた。",
+          "kana": "このたてものは ひゃくねんまえに たてられた。"
+        }
+      ]
     },
     {
       "id": "bs-38-1",
@@ -1607,7 +2099,13 @@
         "itu",
         "sulit"
       ],
-      "note": "Partikel 「の」 mengubah kata kerja bentuk biasa menjadi frasa benda (nominalisasi)."
+      "note": "Partikel 「の」 mengubah kata kerja bentuk biasa menjadi frasa benda (nominalisasi).",
+      "alt_jp": [
+        {
+          "jp": "漢字を覚えるのは難しい。",
+          "kana": "かんじを おぼえるのは むずかしい。"
+        }
+      ]
     },
     {
       "id": "bs-38-2",
@@ -1628,7 +2126,13 @@
         "membeli",
         "susu"
       ],
-      "note": "「V-kamus + のを忘れました」 berarti lupa melakukan suatu tindakan."
+      "note": "「V-kamus + のを忘れました」 berarti lupa melakukan suatu tindakan.",
+      "alt_jp": [
+        {
+          "jp": "牛乳を買うのを忘れた。",
+          "kana": "ぎゅうにゅうを かうのを わすれた。"
+        }
+      ]
     },
     {
       "id": "bs-39-1",
@@ -1649,7 +2153,13 @@
         "setelah mendengar",
         "berita itu"
       ],
-      "note": "Bentuk 「V-て」 dapat menyatakan penyebab timbulnya perasaan atau reaksi."
+      "note": "Bentuk 「V-て」 dapat menyatakan penyebab timbulnya perasaan atau reaksi.",
+      "alt_jp": [
+        {
+          "jp": "ニュースを聞いて、驚いた。",
+          "kana": "ニュースを きいて、おどろいた。"
+        }
+      ]
     },
     {
       "id": "bs-39-2",
@@ -1670,7 +2180,13 @@
         "saya",
         "terlambat"
       ],
-      "note": "「ので」 menyatakan alasan secara lebih halus dan objektif daripada 「から」."
+      "note": "「ので」 menyatakan alasan secara lebih halus dan objektif daripada 「から」.",
+      "alt_jp": [
+        {
+          "jp": "道が混んでいたので、遅れた。",
+          "kana": "みちが こんでいたので、おくれた。"
+        }
+      ]
     },
     {
       "id": "bs-40-1",
@@ -1692,7 +2208,13 @@
         "apakah akan ikut",
         "pesta besok atau tidak"
       ],
-      "note": "「Bentuk biasa + かどうか」 menyisipkan pertanyaan ya/tidak ('apakah ... atau tidak')."
+      "note": "「Bentuk biasa + かどうか」 menyisipkan pertanyaan ya/tidak ('apakah ... atau tidak').",
+      "alt_jp": [
+        {
+          "jp": "明日のパーティーに参加するかどうかまだ分からない。",
+          "kana": "あしたの パーティーに さんかするかどうか まだ わからない。"
+        }
+      ]
     },
     {
       "id": "bs-40-2",
@@ -1712,7 +2234,13 @@
         "memakai",
         "baju ini"
       ],
-      "note": "「V-て + みます」 berarti mencoba melakukan sesuatu untuk melihat hasilnya."
+      "note": "「V-て + みます」 berarti mencoba melakukan sesuatu untuk melihat hasilnya.",
+      "alt_jp": [
+        {
+          "jp": "この服を着てみる。",
+          "kana": "このふくを きてみる。"
+        }
+      ]
     },
     {
       "id": "bs-41-1",
@@ -1777,7 +2305,21 @@
         "demi",
         "kuliah di Jepang"
       ],
-      "note": "「V-kamus + ために」 menyatakan tujuan yang disadari dengan kehendak kuat."
+      "note": "「V-kamus + ために」 menyatakan tujuan yang disadari dengan kehendak kuat.",
+      "alt_jp": [
+        {
+          "jp": "日本へ留学するために貯金している。",
+          "kana": "にほんへ りゅうがくする ために ちょきんしている。"
+        },
+        {
+          "jp": "日本に留学するために貯金している。",
+          "kana": "にほんに りゅうがくする ために ちょきんしている。"
+        },
+        {
+          "jp": "日本に留学するために貯金しています。",
+          "kana": "にほんに りゅうがくする ために ちょきんしています。"
+        }
+      ]
     },
     {
       "id": "bs-42-2",
@@ -1798,7 +2340,13 @@
         "untuk",
         "mencari Kanji"
       ],
-      "note": "「V-kamus + のに」 menjelaskan fungsi atau kegunaan suatu benda."
+      "note": "「V-kamus + のに」 menjelaskan fungsi atau kegunaan suatu benda.",
+      "alt_jp": [
+        {
+          "jp": "この辞書は漢字を調べるのに便利だ。",
+          "kana": "このじしょは かんじを しらべるのに べんりだ。"
+        }
+      ]
     },
     {
       "id": "bs-43-1",
@@ -1819,7 +2367,13 @@
         "sebentar lagi akan",
         "turun hujan"
       ],
-      "note": "「V-masu + そうです」 menyatakan perkiraan berdasarkan tanda visual saat ini."
+      "note": "「V-masu + そうです」 menyatakan perkiraan berdasarkan tanda visual saat ini.",
+      "alt_jp": [
+        {
+          "jp": "今にも雨が降りそうだ。",
+          "kana": "いまにも あめが ふりそうだ。"
+        }
+      ]
     },
     {
       "id": "bs-43-2",
@@ -1839,7 +2393,21 @@
         "Saya pergi sebentar",
         "ke minimarket"
       ],
-      "note": "「V-て + きます」 berarti pergi melakukan sesuatu lalu kembali ke tempat semula."
+      "note": "「V-て + きます」 berarti pergi melakukan sesuatu lalu kembali ke tempat semula.",
+      "alt_jp": [
+        {
+          "jp": "ちょっとコンビニへ行ってくる。",
+          "kana": "ちょっと コンビニへ いってくる。"
+        },
+        {
+          "jp": "ちょっとコンビニに行ってくる。",
+          "kana": "ちょっと コンビニに いってくる。"
+        },
+        {
+          "jp": "ちょっとコンビニに行ってきます。",
+          "kana": "ちょっと コンビニに いってきます。"
+        }
+      ]
     },
     {
       "id": "bs-44-1",
@@ -1860,7 +2428,21 @@
         "minum sake",
         "terlalu banyak"
       ],
-      "note": "「V-masu / Adj + すぎます」 menyatakan sesuatu dilakukan secara berlebihan."
+      "note": "「V-masu / Adj + すぎます」 menyatakan sesuatu dilakukan secara berlebihan.",
+      "alt_jp": [
+        {
+          "jp": "きのうお酒を飲みすぎた。",
+          "kana": "きのう おさけを のみすぎた。"
+        },
+        {
+          "jp": "昨日お酒を飲みすぎました。",
+          "kana": "きのう おさけを のみすぎました。"
+        },
+        {
+          "jp": "昨日お酒を飲みすぎた。",
+          "kana": "きのう おさけを のみすぎた。"
+        }
+      ]
     },
     {
       "id": "bs-44-2",
@@ -1881,7 +2463,13 @@
         "sangat mudah",
         "dipakai menulis"
       ],
-      "note": "「V-masu + やすい」 berarti mudah dilakukan; lawannya 「にくい」 (sulit)."
+      "note": "「V-masu + やすい」 berarti mudah dilakukan; lawannya 「にくい」 (sulit).",
+      "alt_jp": [
+        {
+          "jp": "このペンはとても書きやすい。",
+          "kana": "このペンは とても かきやすい。"
+        }
+      ]
     },
     {
       "id": "bs-45-1",
@@ -1924,7 +2512,13 @@
         "dia tidak",
         "datang"
       ],
-      "note": "「〜のに」 menyatakan hasil yang bertolak belakang dengan harapan ('padahal')."
+      "note": "「〜のに」 menyatakan hasil yang bertolak belakang dengan harapan ('padahal').",
+      "alt_jp": [
+        {
+          "jp": "約束したのに、彼は来なかった。",
+          "kana": "やくそくしたのに、かれは こなかった。"
+        }
+      ]
     },
     {
       "id": "bs-46-1",
@@ -1946,7 +2540,13 @@
         "tiba",
         "di stasiun"
       ],
-      "note": "「V-た + ところです」 menegaskan suatu kejadian baru saja selesai detik/menit lalu."
+      "note": "「V-た + ところです」 menegaskan suatu kejadian baru saja selesai detik/menit lalu.",
+      "alt_jp": [
+        {
+          "jp": "今駅に着いたところだ。",
+          "kana": "いま えきに ついたところだ。"
+        }
+      ]
     },
     {
       "id": "bs-46-2",
@@ -1968,7 +2568,13 @@
         "sudah sampai",
         "di rumah"
       ],
-      "note": "「Bentuk biasa + はずです」 menyatakan keyakinan logis ('seharusnya')."
+      "note": "「Bentuk biasa + はずです」 menyatakan keyakinan logis ('seharusnya').",
+      "alt_jp": [
+        {
+          "jp": "彼はもう家に着いたはずだ。",
+          "kana": "かれは もう いえに ついたはずだ。"
+        }
+      ]
     },
     {
       "id": "bs-47-1",
@@ -1990,7 +2596,13 @@
         "kabarnya",
         "besok dingin"
       ],
-      "note": "「Bentuk biasa + そうです」 menyampaikan informasi yang didengar dari sumber lain."
+      "note": "「Bentuk biasa + そうです」 menyampaikan informasi yang didengar dari sumber lain.",
+      "alt_jp": [
+        {
+          "jp": "天気予報によると、明日は寒いそうだ。",
+          "kana": "てんきよほうに よると、あしたは さむいそうだ。"
+        }
+      ]
     },
     {
       "id": "bs-47-2",
@@ -2012,7 +2624,13 @@
         "ada seseorang",
         "di kamar sebelah"
       ],
-      "note": "「Bentuk biasa + ようです」 menyatakan dugaan berdasarkan indra atau pengamatan."
+      "note": "「Bentuk biasa + ようです」 menyatakan dugaan berdasarkan indra atau pengamatan.",
+      "alt_jp": [
+        {
+          "jp": "隣の部屋に誰かいるようだ。",
+          "kana": "となりの へやに だれか いるようだ。"
+        }
+      ]
     },
     {
       "id": "bs-48-1",
@@ -2034,7 +2652,13 @@
         "makan",
         "sayuran"
       ],
-      "note": "Bentuk kausatif (使役形) menyatakan menyuruh atau mengizinkan seseorang melakukan sesuatu."
+      "note": "Bentuk kausatif (使役形) menyatakan menyuruh atau mengizinkan seseorang melakukan sesuatu.",
+      "alt_jp": [
+        {
+          "jp": "母は私に野菜を食べさせる。",
+          "kana": "ははは わたしに やさいを たべさせる。"
+        }
+      ]
     },
     {
       "id": "bs-48-2",

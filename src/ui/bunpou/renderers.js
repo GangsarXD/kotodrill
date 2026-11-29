@@ -300,8 +300,10 @@ export function renderTypeCard(item, session, direction, showKana) {
               ${renderSentenceDetails(item)}
               <div class="feedback-action-row">
                 ${
-                  !session.typeResult.correct && !isIdToJp
-                    ? `<button type="button" id="bp-override-ok" class="btn btn-outline btn-sm">Arti Saya Sama (Tandai Benar)</button>`
+                  !session.typeResult.correct
+                    ? `<button type="button" id="bp-override-ok" class="btn btn-outline btn-sm">${
+                        isIdToJp ? "Jawaban Saya Benar (Tandai Benar)" : "Arti Saya Sama (Tandai Benar)"
+                      }</button>`
                     : ""
                 }
                 <button type="button" id="bp-next-btn" class="btn btn-primary btn-block">

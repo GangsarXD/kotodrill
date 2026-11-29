@@ -1,4 +1,4 @@
-import { normalizeReading } from "../../core/romaji.js";
+import { matchesKanjiKanaPair, normalizeArabicDigitsToKanji, normalizeReading } from "../../core/romaji.js";
 import { fisherYatesShuffle } from "../../core/shuffle.js";
 
 export const RANGE_PRESETS = {
@@ -55,11 +55,14 @@ export function buildKotobaChoices(correct, allPool, count = 4) {
 }
 
 export function isKotobaJpMatch(userRaw, item) {
-  const u = normalizeReading(userRaw).replace(/[\s　]/g, "");
+  const u = normalizeArabicDigitsToKanji(normalizeReading(userRaw)).replace(/[\s　]/g, "");
   if (!u) return false;
-  const targetReading = normalizeReading(item.reading).replace(/[\s　]/g, "");
-  const targetWord = normalizeReading(item.kanji).replace(/[\s　]/g, "");
-  return u === targetReading || u === targetWord;
+  const targetReading = normalizeArabicDigitsToKanji(normalizeReading(item.reading)).replace(/[\s　]/g, "");
+  const variants = item.kanji_variants?.length ? item.kanji_variants : [item.kanji];
+  return variants.some((v) => {
+    const targetWord = normalizeArabicDigitsToKanji(normalizeReading(v)).replace(/[\s　]/g, "");
+    return matchesKanjiKanaPair(u, targetWord, targetReading);
+  });
 }
 
 export function isKotobaIdMatch(userRaw, meaningId) {

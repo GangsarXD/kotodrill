@@ -1,4 +1,8 @@
-import { normalizeReading } from "../../core/romaji.js";
+import {
+  matchesKanjiKanaPair,
+  normalizeArabicDigitsToKanji,
+  normalizeReading,
+} from "../../core/romaji.js";
 import { fisherYatesShuffle } from "../../core/shuffle.js";
 
 export const RANGE_PRESETS = {
@@ -34,9 +38,29 @@ export function formatLessonSummary(lessons) {
 }
 
 export function normalizeJpSentence(str) {
-  return normalizeReading(str)
+  return normalizeArabicDigitsToKanji(normalizeReading(str))
     .replace(/[。、.,!?！？「」『』()（）\s　]/g, "")
     .trim();
+}
+
+export function isBunpouJpMatch(rawInput, item) {
+  const userNorm = normalizeJpSentence(rawInput);
+  if (!userNorm) return false;
+
+  const candidates = [{ jp: item.jp, kana: item.kana }, ...(item.alt_jp || [])];
+
+  for (const cand of candidates) {
+    const jpNorm = normalizeJpSentence(cand.jp);
+    const kanaNorm = normalizeJpSentence(cand.kana);
+    if (matchesKanjiKanaPair(userNorm, jpNorm, kanaNorm)) return true;
+
+    if (jpNorm.startsWith("私は") && kanaNorm.startsWith("わたしは")) {
+      const jpNoSubj = jpNorm.slice(2);
+      const kanaNoSubj = kanaNorm.slice(4);
+      if (matchesKanjiKanaPair(userNorm, jpNoSubj, kanaNoSubj)) return true;
+    }
+  }
+  return false;
 }
 
 export function normalizeIdSentence(str) {

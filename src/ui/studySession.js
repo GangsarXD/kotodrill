@@ -1,5 +1,5 @@
 import { SECTION_LABELS, WORD_TYPE_LABELS } from "../core/dataset.js";
-import { normalizeReading, romajiToHiragana } from "../core/romaji.js";
+import { attachRomajiInput, normalizeReading } from "../core/romaji.js";
 import { fisherYatesShuffle, generateMultipleChoices } from "../core/shuffle.js";
 import { calculateNextState, previewRatings, RATING } from "../core/srs.js";
 import { calculateStreak, recordActivity } from "../core/storage.js";
@@ -498,14 +498,10 @@ export function createStudySessionController(container, ctx, config) {
     const typeInput = container.querySelector("#type-quiz-input");
     if (typeInput) {
       typeInput.focus();
-      typeInput.addEventListener("input", () => {
-        const converted = romajiToHiragana(typeInput.value, false);
-        if (converted !== typeInput.value) {
-          typeInput.value = converted;
-        }
-      });
+      attachRomajiInput(typeInput);
       container.querySelector("#type-quiz-form")?.addEventListener("submit", (e) => {
         e.preventDefault();
+        if (typeInput.dataset.composing === "1") return;
         handleTypeSubmit(typeInput.value, false);
       });
       container.querySelector("#type-giveup-btn")?.addEventListener("click", () => {
@@ -611,6 +607,7 @@ export function createStudySessionController(container, ctx, config) {
   };
 
   const onKeyDown = (e) => {
+    if (e.isComposing || e.keyCode === 229) return;
     const modal = document.getElementById("modal-backdrop");
     if (modal && !modal.classList.contains("hidden")) return;
     if (session.finished) return;

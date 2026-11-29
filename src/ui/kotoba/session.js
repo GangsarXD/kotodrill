@@ -1,4 +1,4 @@
-import { romajiToHiragana } from "../../core/romaji.js";
+import { attachRomajiInput } from "../../core/romaji.js";
 import { fisherYatesShuffle } from "../../core/shuffle.js";
 import { recordActivity } from "../../core/storage.js";
 import { escapeHtml, ICONS } from "../utils.js";
@@ -204,15 +204,11 @@ export function createKotobaSessionController(container, ctx, config) {
     if (typeInput) {
       typeInput.focus();
       if (direction === "id_to_jp") {
-        typeInput.addEventListener("input", () => {
-          const converted = romajiToHiragana(typeInput.value, false);
-          if (converted !== typeInput.value) {
-            typeInput.value = converted;
-          }
-        });
+        attachRomajiInput(typeInput);
       }
       container.querySelector("#kt-type-form")?.addEventListener("submit", (e) => {
         e.preventDefault();
+        if (typeInput.dataset.composing === "1") return;
         handleTypeSubmit(typeInput.value, false);
       });
       container.querySelector("#kt-type-giveup")?.addEventListener("click", () => {
@@ -254,6 +250,7 @@ export function createKotobaSessionController(container, ctx, config) {
   };
 
   const onKeyDown = (e) => {
+    if (e.isComposing || e.keyCode === 229) return;
     const modal = document.getElementById("modal-backdrop");
     if (modal && !modal.classList.contains("hidden")) return;
     if (session.finished) return;

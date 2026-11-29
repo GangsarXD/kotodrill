@@ -258,8 +258,10 @@ export function renderKotobaTypeCard(item, session, direction, showFurigana) {
               ${renderKotobaDetails(item)}
               <div class="feedback-action-row">
                 ${
-                  !session.typeResult.correct && isJpToId
-                    ? `<button type="button" id="kt-override-ok" class="btn btn-outline btn-sm">Arti Saya Sama (Tandai Benar)</button>`
+                  !session.typeResult.correct
+                    ? `<button type="button" id="kt-override-ok" class="btn btn-outline btn-sm">${
+                        isJpToId ? "Arti Saya Sama (Tandai Benar)" : "Jawaban Saya Benar (Tandai Benar)"
+                      }</button>`
                     : ""
                 }
                 <button type="button" id="kt-next-btn" class="btn btn-primary btn-block">
